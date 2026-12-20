@@ -1,0 +1,276 @@
+{
+  "synced": "2026-12-20",
+  "sources": {
+    "careers.walmart.ca": 11,
+    "careers.accor.com": 9,
+    "jobs.scotiabank.com": 6
+  },
+  "jobs": [
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "烘焙与熟食区店员",
+      "city": "Brossard",
+      "id": "104786998912",
+      "url": "https://careers.walmart.ca/job/brossard/can-associe-equipe-de-la-boulangerie-et-de-la-charcuterie/4853/104786998912",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "食品区组长",
+      "city": "Pointe-Claire",
+      "id": "104775392192",
+      "url": "https://careers.walmart.ca/job/pointe-claire/can-leader-d-equipe-alimentation-et-produits-consommables/4853/104775392192",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "仓库",
+      "company": "Walmart",
+      "title": "库存组长",
+      "city": "Montréal",
+      "id": "104763468832",
+      "url": "https://careers.walmart.ca/job/montreal/can-leader-d-equipe-stockage-2/4853/104763468832",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "服饰区店员",
+      "city": "Montréal",
+      "id": "104732943856",
+      "url": "https://careers.walmart.ca/job/montreal/can-associe-des-rayons-de-la-mode/4853/104732943856",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "收银区组长",
+      "city": "Laval",
+      "id": "104720822816",
+      "url": "https://careers.walmart.ca/job/laval/can-front-end-team-lead/4853/104720822816",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "仓库",
+      "company": "Walmart",
+      "title": "卸货员",
+      "city": "Montréal",
+      "id": "104699014624",
+      "url": "https://careers.walmart.ca/job/montreal/can-prepose-au-dechargement/4853/104699014624",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "补货岗位",
+      "city": "Montréal",
+      "id": "104699014576",
+      "url": "https://careers.walmart.ca/job/montreal/can-associe-d-equipe-stocking-1/4853/104699014576",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "顾客服务岗位",
+      "city": "Longueuil",
+      "id": "104699006560",
+      "url": "https://careers.walmart.ca/job/longueuil/can-associe-au-comptoir-du-service-a-la-clientele/4853/104699006560",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "日用百货店员",
+      "city": "Laval",
+      "id": "104699000496",
+      "url": "https://careers.walmart.ca/job/laval/can-associe-marchandise-generale/4853/104699000496",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "补货岗位",
+      "city": "Laval",
+      "id": "104685712288",
+      "url": "https://careers.walmart.ca/job/laval/can-associe-d-equipe-stocking-1/4853/104685712288",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "补货岗位",
+      "city": "Laval",
+      "id": "104685712256",
+      "url": "https://careers.walmart.ca/job/laval/can-associe-d-equipe-stocking-1/4853/104685712256",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "行政",
+      "company": "Accor · Fairmont",
+      "title": "前台副经理",
+      "city": "Montréal",
+      "id": "115276",
+      "url": "https://careers.accor.com/global/en/job/directeur-trice-adjoint-e-de-la-reception-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-115276",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Sofitel",
+      "title": "餐厅收台与传菜",
+      "city": "Montréal",
+      "id": "115963",
+      "url": "https://careers.accor.com/global/en/job/commis-e-debarrasseur-suiteur-temps-plein-in-sofitel-montreal-golden-mile-montreal-canada-jid-115963",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Sofitel",
+      "title": "餐饮总监",
+      "city": "Montréal",
+      "id": "116953",
+      "url": "https://careers.accor.com/global/en/job/directeur-trice-de-la-restauration-in-sofitel-montreal-golden-mile-montreal-canada-jid-116953",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "行政",
+      "company": "Accor · Sofitel",
+      "title": "酒店前台主管",
+      "city": "Montréal",
+      "id": "117091",
+      "url": "https://careers.accor.com/global/en/job/superviseur-e-de-la-reception-temps-plein-in-sofitel-montreal-golden-mile-montreal-canada-jid-117091",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Fairmont",
+      "title": "厨房分区主厨",
+      "city": "Montréal",
+      "id": "117265",
+      "url": "https://careers.accor.com/global/en/job/premier-ere-chef-fe-de-partie-roselys-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-117265",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Fairmont",
+      "title": "餐厅收台与传菜",
+      "city": "Montréal",
+      "id": "119157",
+      "url": "https://careers.accor.com/global/en/job/commis-e-debarrasseur-roselys-temps-partiel-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-119157",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Fairmont",
+      "title": "西点主厨",
+      "city": "Montréal",
+      "id": "119432",
+      "url": "https://careers.accor.com/global/en/job/chef-fe-patissier-ere-executif-ve-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-119432",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Fairmont",
+      "title": "西点助理",
+      "city": "Montréal",
+      "id": "120706",
+      "url": "https://careers.accor.com/global/en/job/commis-patissier-ere-temporaire-temps-plein-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-120706",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "餐饮",
+      "company": "Accor · Fairmont",
+      "title": "客房送餐领班",
+      "city": "Montréal",
+      "id": "120709",
+      "url": "https://careers.accor.com/global/en/job/capitaine-service-aux-chambres-temps-partiel-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-120709",
+      "checked": "2026-12-20",
+      "auto": true
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "行政助理",
+      "city": "Westmount",
+      "id": "272195",
+      "url": "https://jobs.scotiabank.com/job/Westmount-ScotiaMcLeod-Administrative-Support-Assistant%2C-Westmount%2CQC-QC-H3Z2A3/608900217/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "行政助理",
+      "city": "Laval",
+      "id": "277656",
+      "url": "https://jobs.scotiabank.com/job/Laval-ScotiaMcLeod-Administrative-Associate%2C-Laval-QC-H7N0H7/607414917/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "投资组合行政专员",
+      "city": "Montréal",
+      "id": "280199",
+      "url": "https://jobs.scotiabank.com/JFL/job/Montreal-Portfolio-Administrator%2C-Scotia-Jarislowsky-Fraser-Montreal%2C-QC-QC-H3A2R7/608324117/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "行政助理",
+      "city": "Montréal",
+      "id": "267208",
+      "url": "https://jobs.scotiabank.com/job/Montreal-ScotiaMcLeod-Associ%C3%A9%28e%29-%C3%A0-l'administration-QC-H3A3L6/606247117/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "区域行政专员",
+      "city": "Montréal",
+      "id": "276942",
+      "url": "https://jobs.scotiabank.com/MD/job/Montreal-Regional-Administrative-Specialist%2C-MD-financial-management-Montreal-QC-H3B4W5/607202217/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "行政助理",
+      "city": "Montréal",
+      "id": "270388",
+      "url": "https://jobs.scotiabank.com/job/Montreal-ScotiaMcLeod-Administrative-Support-Assistant-QC-H3A3L6/607048917/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    }
+  ]
+}
