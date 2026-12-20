@@ -24,3 +24,5 @@ market.py 每日检查加拿大政府 Job Bank 开放数据目录，新月报发
 
 ## 商家投稿
 投稿、公开职位和私有审核分别在 /employers、/employer-jobs、/moderation。Cloudflare Access 须对 /moderation 启用仅管理员策略，并把 ACCESS_TEAM（团队域名，不含 https）、ACCESS_AUD（该应用的 Audience）及 OWNER_EMAIL 注入 Worker 运行时。未配置时拒绝开放投稿及审核。测试：npm ci && npm test，以及 python3 -m unittest。部署使用 wrangler.toml 中的 Cloudflare Workers、SQLite Durable Objects 和限流绑定；不要用仅上传静态文件的方式替代部署。
+
+公开表单只收雇主职位，不接收简历和附件。待审与发布默认保留 30 天，拒绝或下架立即删除。Cloudflare 构建仅随代码变动发布；每日四份数据快照继续由原有流程更新，不重新部署。
