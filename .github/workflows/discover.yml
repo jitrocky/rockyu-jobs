@@ -36,7 +36,8 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Report any unavailable indexes
-        run: python3 -c "import json; failed=[k for k,v in json.load(open('discovered.json'))['sources'].items() if v is None]; print('::warning::Unavailable sources: '+', '.join(failed)) if failed else print('All sources OK')"
+        run: |
+          python3 -c "import json; failed=[k for k,v in json.load(open('discovered.json'))['sources'].items() if v is None]; print('::warning::Unavailable sources: '+', '.join(failed)) if failed else print('All sources OK')"
       - name: Find new local employers for review
         if: ${{ always() && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scan_new_employers)) }}
         continue-on-error: true
