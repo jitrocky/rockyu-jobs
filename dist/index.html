@@ -22,14 +22,40 @@
 .posting a{font-weight:bold;font-size:15px}
 #more{margin-top:18px}
 @media(max-width:430px){nav{gap:8px;font-size:13px}strong{font-size:16px}nav i{display:none}}
+
+#local{margin:26px 0 34px;scroll-margin-top:18px}#local h2{margin:0}
+.localHead{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#localInfo,.localHead span,#local p,.ref{font-size:14px;color:#506962}
+#localTabs{gap:6px}#localTabs button{font-size:15px;padding:8px 15px;background:#e3eee7;border-radius:24px}
+#localTabs button[aria-pressed=true]{background:#006653;color:white}
+#localTerm{width:100%;margin:14px 0;border:1px solid #d2e2da;border-radius:12px}
+#localList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:14px}
+.localCard{color:#123f40;background:white;padding:18px;border:1px solid #dce7df;border-radius:16px;display:flex;flex-direction:column;overflow-wrap:anywhere}
+.localCard:hover{border-color:#006653;text-decoration:none}
+.localHead b{color:#006653;background:#d9efe4;padding:2px 10px;border-radius:7px;font-size:14px}
+.localCard h3{margin:12px 0 2px}.ref{margin:4px 0 14px}
+.localCard .localHead:last-child{margin-top:auto;padding-top:10px;border-top:1px solid #e2ece6}
+.localHead strong{font-size:15px;color:#006653;margin:0}#moreLocal{margin:16px 0}
+#figures{display:flex;justify-content:space-around;text-align:center;margin:18px 0}#figures b{display:block;font-size:24px}
+@media(max-width:500px){#localTabs button{font-size:13px;padding:8px 7px}#localTabs{gap:4px}nav{gap:7px}}
 </style>
-<nav><strong><i>M</i> 蒙城就业通</strong><a href="#remote">远程职位</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
+<nav><strong><i>M</i> 蒙城就业通</strong><a href="#local">本地</a><a href="#remote">远程</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
 <header>
 <svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
 <small>MONTRÉAL　/　公益求职导航</small><h1>在蒙特利尔，中文找工作</h1><p>输入职位，选好地区，用英语或法语搜索当地岗位。</p>
 <form id="search"><input id="q" type="search" list="jobs" maxlength="80" placeholder="输入职位，例如仓库、会计" aria-label="职位"><datalist id="jobs"></datalist>
 <select id="city" aria-label="地区"><option value="Montréal">蒙特利尔 Montréal</option><option>Brossard</option><option>Longueuil</option><option>Laval</option><option>La Prairie</option><option>Candiac</option><option>Saint-Lambert</option><option>Dorval</option><option>Saint-Laurent</option><option>Pointe-Claire</option></select><select id="lang" aria-label="搜索语言"><option>法语 FR</option><option>英语 EN</option></select><button class="go">查找职位　→</button></form><div id="quick">常用搜索　</div></header>
-<section id="results"><div class="row"><h2>选择招聘平台</h2><button id="save">☆ 收藏搜索</button></div><p id="words" aria-live="polite"></p><div class="grid" id="links"></div></section>
+<section id="local">
+<div class="localHead"><h2>蒙城本地招聘</h2><span id="localInfo" aria-live="polite">正在加载…</span></div>
+<p>点开卡片直达雇主官网。收录后最多展示 14 天。链接可达仅表示页面能打开，是否仍可申请以雇主页面为准。</p>
+<div id="localTabs" class="row"></div>
+<input id="localTerm" type="search" placeholder="搜本地岗位、雇主、城市或编号" aria-label="筛选本地岗位">
+<div id="localList"></div><button id="moreLocal" class="go" hidden>查看更多本地岗位 ↓</button>
+<details id="market" hidden><summary id="month"></summary><div id="figures"></div>
+本表统计当月首次发布、城市字段为 Montréal 的部分职业记录，按地点记录编号去重，不代表当前空缺人数。分类由本站根据加拿大职业代码整理。
+<a href="https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072" target="_blank" rel="noreferrer">加拿大 Job Bank 开放数据 ↗</a> · <a href="https://open.canada.ca/en/open-government-licence-canada" target="_blank" rel="noreferrer">加拿大开放政府许可</a></details>
+</section><script defer src="/local.js"></script>
+<section id="results"><div class="row"><h2>跨平台搜索</h2><button id="save">☆ 收藏搜索</button></div><p id="words" aria-live="polite"></p><div class="grid" id="links"></div></section>
 <section id="remote">
 <div class="row"><h2>加拿大远程招聘</h2><b id="count" aria-live="polite"></b></div>
 <div id="sync">正在获取职位…</div>
@@ -78,7 +104,17 @@ const roles=`仓库|warehouse worker|commis d’entrepôt
 中文|Mandarin|mandarin
 兼职|part time|temps partiel
 全职|full time|temps plein
-远程|remote|télétravail`.split('\n').map(r=>r.split('|'))
+远程|remote|télétravail
+餐饮|food service|restauration
+零售|retail|commerce de détail
+行政|administrative assistant|adjoint administratif
+分拣|package handler|manutentionnaire
+收货|receiver|réceptionnaire
+仓库管理员|warehouse clerk|commis d’entrepôt
+厨房帮工|kitchen helper|aide de cuisine
+补货|stock clerk|commis au remplissage
+店员|sales associate|commis de magasin
+文员|office clerk|commis de bureau`.split('\n').map(r=>r.split('|'))
 function btn(el,t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;el.append(b)}
 roles.forEach(([z],i)=>{let o=document.createElement('option');o.value=z;$('jobs').append(o);if(i<6)btn($('quick'),z,()=>{q.value=z;show()})})
 function draw(){

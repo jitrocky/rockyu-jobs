@@ -11,3 +11,8 @@ GitHub Actions 每天 10:23 UTC 启动，也可手动运行 Daily Canadian jobs�
 
 ## 发布
 Python 3.12，依赖见 .github/workflows/jobs.yml。执行 python -m unittest。使用 python -m http.server 8000 --directory dist 本地预览。发布前将最新有效 feed.json 复制到 dist/feed.json，使用 npx wrangler deploy。仅使用 rockyu-jobs，不需要数据库或付费翻译接口。网页变更需要部署，日常职位数据更新独立于网页发布。
+
+## 蒙特利尔本地目录
+local.json 仅包含公开雇主链接、地点、编号与自拟中文标签。checked 是人工核对日期，reachable 仅表示 HEAD 返回 HTML 成功。每日 11:41 UTC 使用 GitHub Actions 按 robots 规则检查 Walmart、Compass 和 Scotiabank，跳过 FedEx；不抓取职位正文。404 或 410 移除，跳转、拒绝及超时不续期，满 14 天自动隐藏。新链接需审核后加入。站点优先取根目录清单，网络失败时用发布快照。更新允许域名时同步核查条款和前后端列表。
+
+market.py 每日检查加拿大政府 Job Bank 开放数据目录，新月报发布后按 NOC 2021 部分职业代码、城市和首次发布日期统计。仅作历史参考。数据按 Open Government Licence – Canada 使用。
