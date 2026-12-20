@@ -32,3 +32,19 @@ test('public and protected HTTP routes never return admin records without author
  const closed=await makeApp().request(url+'/moderation',{},env)
  assert.equal(closed.status,403)
 })
+
+test('approved delivery notice is listed, has a share URL, and ends after its publication period',async()=>{
+ const {makeApp}=await import('./submission-app.mjs')
+ const station='https://jobs.rockyu.ca/employer-jobs'
+ const holder={SUBMISSIONS:{getByName:()=>({public:async()=>[]})}}
+ const app=makeApp(undefined,()=>Date.parse('2026-12-20T10:05:00Z'))
+ const list=await (await app.request(station,{},holder)).text()
+ assert.match(list,/href="\/employer-jobs\?job=laogao-delivery"/)
+ const detail=await app.request(station+'?job=laogao-delivery',{},holder)
+ assert.equal(detail.status,200)
+ const html=await detail.text()
+ for(const field of ['老高配送公司','蒙特利尔','Sherbrooke','Granby','Chambly','Farnham','Brossard','全职','兼职','按件计酬','普通汽车驾照','自备车辆','CACN2025']) assert.ok(html.includes(field),field)
+ const expired=makeApp(undefined,()=>Date.parse('2027-01-20T01:00:00Z'))
+ assert.equal((await expired.request(station+'?job=laogao-delivery',{},holder)).status,410)
+ assert.doesNotMatch(await (await expired.request(station,{},holder)).text(),/laogao-delivery|CACN2025/)
+})

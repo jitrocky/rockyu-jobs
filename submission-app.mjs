@@ -3,6 +3,13 @@ import {bodyLimit} from 'hono/body-limit'
 import {createRemoteJWKSet,jwtVerify} from 'jose'
 import {validate,cities,kinds} from './submissions.mjs'
 const SITE='https://jobs.rockyu.ca'
+const deliveryPath='/employer-jobs?job=laogao-delivery'
+const deliveryExpiry=Date.parse('2027-01-19T10:02:00Z')
+const deliveryTitle='老高配送公司｜招聘快递配送司机'
+const deliveryAreas='蒙特利尔、Sherbrooke（舍布鲁克）、Granby、Chambly、Farnham、Brossard（布罗萨尔）'
+function deliveryNotice(){
+ return page(deliveryTitle,'<p><a href="/employer-jobs">← 返回本地商家招聘</a></p><article aria-label="职位详情"><p>老高配送公司承接快递包裹配送业务，现招聘配送司机。</p><dl><dt><strong>配送区域</strong></dt><dd>'+esc(deliveryAreas)+'</dd><dt><strong>工作类型与计酬</strong></dt><dd>全职、兼职均可，按件计酬。</dd><dt><strong>应聘要求</strong></dt><dd>须持有效普通汽车驾照，并自备车辆。</dd></dl><p>报名请加微信 <strong>CACN2025</strong>，备注「应聘配送司机」。</p></article>')
+}
 let teamKeys
 function ready(env){return Boolean(env.ACCESS_AUD&&env.OWNER_EMAIL&&/^[a-z0-9-]+\.cloudflareaccess\.com$/i.test(env.ACCESS_TEAM??''))}
 const esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[x])
@@ -24,7 +31,7 @@ async function isOwner(c) {
   return payload.email===c.env.OWNER_EMAIL
  }catch{return false}
 }
-export function makeApp(auth=isOwner){
+export function makeApp(auth=isOwner,now=Date.now){
  const a=new Hono()
  const book=c=>c.env.SUBMISSIONS.getByName('employer-jobs-v1')
  const rejectOrigin=async(c,n)=>c.req.header('Origin')===SITE?await n():c.text('请求来源无效',403)
@@ -50,9 +57,14 @@ export function makeApp(auth=isOwner){
    return c.redirect('/employers?submitted=1',303)
  })
  a.get('/employer-jobs',async c=>{
+   const open=now()<deliveryExpiry
+   if(c.req.query('job')==='laogao-delivery'){
+    return open?c.html(deliveryNotice()):c.html(page('本帖展示已结束','<p><a href="/employer-jobs">查看其他商家招聘</a></p>'),410)
+   }
+   const pinned=open?'<article><h2>'+esc(deliveryTitle)+'</h2><p class="small">全职或兼职 · 按件计酬</p><p>'+esc(deliveryAreas)+'</p><a href="'+deliveryPath+'">查看详情与报名方式 ↗</a></article>':''
    const jobs=await book(c).public()
-   const list=jobs.map(j=>'<article><h2>'+esc(j.title)+'</h2><b>'+esc(j.company)+'</b>'+attrs(j)+'</article>').join('')
-   return c.html(page('本地商家招聘','<p>以下为审核后发布的雇主投稿。申请请去雇主原站，不要预付费用。</p><p><a href="/employers">我是雇主，提交职位</a></p>'+(list||'<p>暂时没有已发布的商家投稿。</p>')))
+   const list=pinned+jobs.map(j=>'<article><h2>'+esc(j.title)+'</h2><b>'+esc(j.company)+'</b>'+attrs(j)+'</article>').join('')
+   return c.html(page('本地商家招聘','<p>请按各职位注明的方式报名，不要预付费用。</p><p><a href="/employers">我是雇主，提交职位</a></p>'+(list||'<p>暂时没有已发布的商家投稿。</p>')))
  })
  a.use('/moderation',async (c,n)=>{
    if(!await auth(c))return c.text('仅限管理员。',403)
