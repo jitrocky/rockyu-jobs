@@ -91,12 +91,25 @@
 #jobMapCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px;margin-top:10px}
 .map-place{background:#fff;border:1px solid #dce7df;border-radius:12px;padding:12px;overflow-wrap:anywhere}.map-place h3{margin:0 0 3px;font-size:15px}.map-place a{display:block;padding:5px 0;text-decoration:underline;text-underline-offset:2px}
 .job-map-pin{background:#006653;border:2px solid white;border-radius:50%;box-shadow:0 2px 5px #0005;color:white;text-align:center;font:bold 13px/24px system-ui}
+
+.featured-posting{display:grid;gap:3px;margin:14px 0 0;padding:13px 16px;border-color:#acd1bf;background:#f1faf5;color:#123f40}.featured-posting[hidden]{display:none}.featured-posting>small{letter-spacing:0}.featured-posting>b{font-size:18px}.featured-posting-meta{font-size:14px;color:#496764}
+@media(max-width:500px){.featured-posting{padding:12px 14px}}
 </style><script defer src="/wechat-links.js?v=3"></script>
 <nav><strong><i>M</i> 蒙城就业通</strong><a href="#local">本地</a><a href="#remote">远程</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
 <header>
 <svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
 <small>MONTRÉAL　/　公益求职导航</small><h1>在蒙特利尔，中文找工作</h1><p>按类别找附近的工作，直接去雇主原页申请。</p>
 <div class="hero-actions"><a class="go" href="#local">浏览本地岗位 ↓</a><a href="#platform-search">跨平台搜索 ↗</a></div><div class="employer-cta"><div class="employer-cta-copy"><b>本地商家招人？</b><span>免费投稿，审核后上架</span></div><a id="employer-main-cta" href="/employers">免费发布招聘 <span aria-hidden="true">→</span></a></div></header>
+<a class="card featured-posting" id="featuredLocalPosting" href="/employer-jobs?job=laogao-delivery" hidden>
+<small>本地雇主直招</small><b>老高配送公司｜招聘快递配送司机 ↗</b><div class="featured-posting-meta">全职或兼职 · 按件计酬 · 须自备车辆</div>
+</a>
+<script id="featuredLocalPostingScript">
+returnFeatured();
+function returnFeatured(){
+ const card=document.getElementById('featuredLocalPosting')
+ return fetch(card.getAttribute('href'),{method:'HEAD',cache:'no-store'}).then(res=>{if(res.ok)card.hidden=false}).catch(()=>{})
+}
+</script>
 <section id="local">
 <div class="localHead"><h2>蒙城本地招聘</h2><span id="localInfo" aria-live="polite">正在加载…</span></div>
 <p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p><div id="localTabs" class="row" role="group" aria-label="职位分类"><button type="button" data-local-cat="全部" aria-pressed="true">全部</button><button type="button" data-local-cat="仓库" aria-pressed="false">仓库</button><button type="button" data-local-cat="餐饮" aria-pressed="false">餐饮</button><button type="button" data-local-cat="零售" aria-pressed="false">零售</button><button type="button" data-local-cat="行政" aria-pressed="false">行政</button><details class="more-cats"><summary>更多分类</summary><div class="row"><button type="button" data-local-cat="配送" aria-pressed="false">配送</button><button type="button" data-local-cat="物流" aria-pressed="false">物流</button><button type="button" data-local-cat="生产维修" aria-pressed="false">生产维修</button><button type="button" data-local-cat="安保" aria-pressed="false">安保</button></div></details></div>

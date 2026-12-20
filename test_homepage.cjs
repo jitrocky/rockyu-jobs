@@ -32,3 +32,22 @@ controls[0].onclick()
 assert(titles().join(',')==='办公室助理','返回全部时保留搜索')
 return '首页顺序、分类、搜索、职位卡片、原站链接通过'
 })(fs.readFileSync('dist/index.html','utf8'),fs.readFileSync('dist/local.js','utf8')); });
+
+const assertPosting=require('node:assert/strict')
+const filePosting=require('node:fs')
+const {test:postingTest}=require('node:test')
+postingTest('homepage features only an active direct delivery vacancy',async()=>{
+ const html=filePosting.readFileSync('dist/index.html','utf8')
+ assertPosting.match(html,/<a[^>]+id="featuredLocalPosting"[^>]+href="\/employer-jobs\?job=laogao-delivery"[^>]+hidden/)
+ assertPosting.ok(html.indexOf('id="featuredLocalPosting"')<html.indexOf('id="local"'))
+ assertPosting.doesNotMatch(html,/CACN2025/)
+ const feature=html.match(/<script id="featuredLocalPostingScript">([\s\S]*?)<\/script>/)[1]
+ const {makeApp}=await import('./submission-app.mjs')
+ for(const [timestamp,shown] of [['2026-12-20T10:10:00Z',true],['2027-01-20T00:00:00Z',false]]){
+   const app=makeApp(undefined,()=>Date.parse(timestamp))
+   const card={hidden:true,getAttribute:()=>'/employer-jobs?job=laogao-delivery'}
+   const request=(path,options)=>app.request('https://jobs.rockyu.ca'+path,options,{})
+   await new Function('document','fetch',feature.replace('returnFeatured();','return returnFeatured();'))({getElementById:()=>card},request)
+   assertPosting.equal(card.hidden,!shown)
+ }
+})
