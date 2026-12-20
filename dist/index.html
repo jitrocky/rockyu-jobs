@@ -100,15 +100,23 @@
 <svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
 <small>MONTRÉAL　/　公益求职导航</small><h1>在蒙特利尔，中文找工作</h1><p>按类别找附近的工作，直接去雇主原页申请。</p>
 <div class="hero-actions"><a class="go" href="#local">浏览本地岗位 ↓</a><a href="#platform-search">跨平台搜索 ↗</a></div><div class="employer-cta"><div class="employer-cta-copy"><b>本地商家招人？</b><span>免费投稿，审核后上架</span></div><a id="employer-main-cta" href="/employers">免费发布招聘 <span aria-hidden="true">→</span></a></div></header>
-<a class="card featured-posting" id="featuredLocalPosting" href="/employer-jobs?job=laogao-delivery" hidden>
-<small>本地雇主直招</small><b>老高配送公司｜招聘快递配送司机 ↗</b><div class="featured-posting-meta">全职或兼职 · 按件计酬 · 须自备车辆</div>
-</a>
-<script id="featuredLocalPostingScript">
-returnFeatured();
-function returnFeatured(){
- const card=document.getElementById('featuredLocalPosting')
- return fetch(card.getAttribute('href'),{method:'HEAD',cache:'no-store'}).then(res=>{if(res.ok)card.hidden=false}).catch(()=>{})
-}
+<section id="direct-hire" aria-labelledby="directHireTitle" style="margin-top:22px">
+<div class="localHead"><h2 id="directHireTitle">🔥 本地雇主直招</h2><span><a href="/employer-jobs">查看全部 →</a>　<a href="/employers">商家免费投稿</a></span></div>
+<p style="margin:4px 0 12px">华人社区本地商家直接招人，点卡片看详情和报名方式，不要预付费用。</p>
+<div id="directHireGrid" class="grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px"><p>正在加载直招岗位…</p></div>
+</section>
+<script>
+fetch('/api/employer-jobs',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ const g=document.getElementById('directHireGrid');g.textContent='';
+ if(!d.jobs.length){g.innerHTML='<p>暂时没有直招岗位，<a href="/employers">商家可免费投稿</a>。</p>';return}
+ d.jobs.forEach(j=>{
+  const a=document.createElement('a');a.className='card featured-posting';a.href=j.href;a.style.margin='0';a.style.padding='18px';
+  const sm=document.createElement('small');sm.textContent='本地雇主直招';
+  const b=document.createElement('b');b.textContent=j.company+'｜'+j.title+' ↗';b.style.fontSize='20px';
+  const m=document.createElement('div');m.className='featured-posting-meta';m.textContent=[j.city,j.kind,j.pay].filter(Boolean).join(' · ');
+  a.append(sm,b,m);g.append(a);
+ });
+}).catch(()=>{document.getElementById('directHireGrid').innerHTML='<p><a href="/employer-jobs">查看本地商家直招 →</a></p>'});
 </script>
 <section id="local">
 <div class="localHead"><h2>蒙城本地招聘</h2><span id="localInfo" aria-live="polite">正在加载…</span></div>

@@ -56,6 +56,11 @@ export function makeApp(auth=isOwner,now=Date.now){
    if(!await book(c).submit(submission))return c.html(page('暂时不能提交','<p>待审核数量已达上限，请稍后再试。</p>'),503)
    return c.redirect('/employers?submitted=1',303)
  })
+ a.get('/api/employer-jobs',async c=>{
+   const jobs=await book(c).public()
+   const pinned=now()<deliveryExpiry?[{id:'laogao-delivery',company:'老高配送公司',title:'招聘快递配送司机',city:'大蒙特利尔',kind:'全职或兼职',pay:'按件计酬',href:deliveryPath}]:[]
+   return c.json({jobs:[...pinned,...jobs.map(j=>({id:j.id,company:j.company,title:j.title,city:j.city,kind:j.kind,pay:j.pay,href:'/employer-jobs'}))]})
+ })
  a.get('/employer-jobs',async c=>{
    const open=now()<deliveryExpiry
    if(c.req.query('job')==='laogao-delivery'){
