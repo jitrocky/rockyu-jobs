@@ -8,7 +8,7 @@ const allowed=new Set([
  'careers.accor.com','careers.fedex.com','careers.walmart.ca','careers.compass-canada.com','jobs.scotiabank.com',
  'careers.purolator.com','careers.cintas.com','jobs.sephora.com','jobs.rogers.com','jobs.bce.ca',
  'careers.essilorluxottica.com','jobs.garda.com','jobs.cascades.com','jobsearch.alstom.com','jobs.hatch.com',
- 'aramarkcareers.com','jobs.dsv.com','jobs.bombardier.com','jobs.canadalife.com','careers.bureauveritas.com'
+ 'aramarkcareers.com','jobs.dsv.com','jobs.bombardier.com','jobs.canadalife.com','careers.bureauveritas.com','jobs.canadapost.ca','jobs.molsoncoors.com'
 ])
 const node=(tag,text,cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n}
 let rows=[],chosen='全部',limit=6
