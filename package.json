@@ -1,0 +1,1 @@
+{"name":"rockyu-jobs","private":true,"type":"module","scripts":{"test":"node --test test_local.cjs test_wechat_links.cjs test_submission.cjs test_storage.cjs"},"dependencies":{"hono":"4.13.27","jose":"6.3.1"}}

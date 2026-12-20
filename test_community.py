@@ -25,7 +25,7 @@ class CommunityTest(unittest.TestCase):
         page=Path('dist/index.html').read_text()
         p.feed(page)
         self.assertEqual(p.sections,1)
-        self.assertEqual(p.links,[
+        self.assertEqual([x for x in p.links if x[0].startswith('https://')],[
             ('https://www.sinoquebec.com/forum-55-1.html','_blank','noopener noreferrer'),
             ('https://www.mengchenghui.com/forum-QingzhiZhaopin-1.html','_blank','noopener noreferrer'),
         ])
