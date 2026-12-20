@@ -16,3 +16,8 @@ Python 3.12，依赖见 .github/workflows/jobs.yml。执行 python -m unittest�
 local.json 仅包含公开雇主链接、地点、编号与自拟中文标签。checked 是人工核对日期，reachable 仅表示 HEAD 返回 HTML 成功。每日 11:41 UTC 使用 GitHub Actions 按 robots 规则检查 Walmart、Compass 和 Scotiabank，跳过 FedEx；不抓取职位正文。404 或 410 移除，跳转、拒绝及超时不续期，满 14 天自动隐藏。新链接需审核后加入。站点优先取根目录清单，网络失败时用发布快照。更新允许域名时同步核查条款和前后端列表。
 
 market.py 每日检查加拿大政府 Job Bank 开放数据目录，新月报发布后按 NOC 2021 部分职业代码、城市和首次发布日期统计。仅作历史参考。数据按 Open Government Licence – Canada 使用。
+
+## 每日本地发现
+.github/workflows/discover.yml 每天 12:17 UTC 运行，支持手动触发。仅从 Walmart Canada、Accor 和 Scotiabank 的公开站点地图或招聘索引匹配指定城市及职业，使用原创中文分类词，保留原始申请入口。按 robots 规则访问，不复制职位正文。仅收录可识别的索引记录，不能代表完整招聘市场。云端只提交 discovered.json，不需要 Cloudflare 密钥。发布时将根目录最新 JSON 复制到 dist 作为网络异常时的备用数据。
+
+自动记录按雇主域名和编号合并双语条目，与人工列表按编号及链接去重。成功获取索引后移除不再出现的自动条目，单源故障最多保留三天并在 Actions 报告异常。人工链接独立按 14 天及可达性规则处理，自动来源完全失败时不覆盖文件。网站加载及每小时刷新读取 GitHub main 的数据。执行 python3 -m unittest 验证规则，python3 discover.py 可本地同步。
