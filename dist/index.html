@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>蒙城就业通 · Montréal Jobs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#123f40;background:#f6f8f5;font:16px/1.6 system-ui,sans-serif}main,nav{width:min(1100px,92%);margin:auto}nav,form,.row{display:flex;align-items:center;gap:15px}nav{height:80px}strong{font-size:21px;margin-right:auto}i{background:#006b59;color:white;padding:5px 9px;border-radius:10px;font-style:normal}a,button{color:#006555;cursor:pointer;text-decoration:none;font:inherit}button{border:none;background:none;padding:7px}a:hover,button:hover{text-decoration:underline}header{position:relative;background:#d9efe4;overflow:hidden;border-radius:26px;padding:44px}svg{position:absolute;right:0;top:0;width:48%}header>*:not(svg){position:relative}small{font:bold 12px system-ui;letter-spacing:2px;color:#076854}h1{font-size:clamp(28px,4vw,48px);margin:10px 0;letter-spacing:-1px}p{color:#496764;margin:6px 0 22px}form,.card,details{background:white;border:1px solid #dce7df;border-radius:16px}form{padding:9px;box-shadow:0 9px 24px #16463712;gap:4px}input,select{font:inherit;color:inherit;padding:12px;border:none;background:white;min-width:0}input{flex:1}select{border-left:1px solid #ddd}.go{background:#006653;color:white;border-radius:11px;padding:13px 26px;font-weight:bold}#quick{margin-top:12px;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card,details{padding:20px}.card b{display:block;font-size:19px}.card:hover{border-color:#008a70}.card span{float:right}h2{margin:30px 0 15px;font-size:22px}summary{cursor:pointer;font-weight:bold}details{margin:10px 0}footer{font-size:14px;padding:30px 0;color:#57716d}.row{flex-wrap:wrap}#words{overflow-wrap:anywhere}#saved button,#quick button{background:#ffffffa6;border-radius:9px;margin:3px}#calc input{width:100px;background:#edf6f0}#saved{overflow-wrap:anywhere}
+@media(max-width:760px){.grid{grid-template-columns:1fr}header{padding:22px 16px}svg{width:42%;opacity:.22}form{display:grid;grid-template-columns:1fr 1fr}form input,.go{grid-column:1/-1}select{padding:9px;font-size:14px}nav{gap:10px;font-size:14px;height:68px}strong{font-size:18px}header p{font-size:14px}.card{padding:15px}small{letter-spacing:1px}}
+</style>
+<nav><strong><i>M</i> 蒙城就业通</strong><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
+<header>
+<svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
+<small>MONTRÉAL　/　公益求职导航</small><h1>在蒙特利尔，中文找工作</h1><p>输入职位，选好地区，用英语或法语搜索当地岗位。</p>
+<form id="search"><input id="q" type="search" list="jobs" maxlength="80" placeholder="输入职位，例如仓库、会计" aria-label="职位"><datalist id="jobs"></datalist>
+<select id="city" aria-label="地区"><option value="Montréal">蒙特利尔 Montréal</option><option>Brossard</option><option>Longueuil</option><option>Laval</option><option>La Prairie</option><option>Candiac</option><option>Saint-Lambert</option><option>Dorval</option><option>Saint-Laurent</option><option>Pointe-Claire</option></select><select id="lang" aria-label="搜索语言"><option>法语 FR</option><option>英语 EN</option></select><button class="go">查找职位　→</button></form><div id="quick">常用搜索　</div></header>
+<section id="results"><div class="row"><h2>选择招聘平台</h2><button id="save">☆ 收藏搜索</button></div><p id="words" aria-live="polite"></p><div class="grid" id="links"></div></section>
+<h2 id="favorites">我的收藏</h2><div id="saved"></div>
+<h2 id="tools">求职工具</h2>
+<div class="grid"><a class="card" target="_blank" rel="noreferrer" href="https://jobicy.com/job-region/canada"><span>↗</span><b>加拿大远程工作</b>Jobicy · 请核对是否接受魁省居民</a><a class="card" target="_blank" rel="noreferrer" href="https://www.jobbank.gc.ca/trend-analysis"><span>↗</span><b>查工资和职业前景</b>Job Bank · 按职位和地区查询</a><a class="card" target="_blank" rel="noreferrer" href="https://www.quebec.ca/en/education/learn-french"><span>↗</span><b>学习法语</b>魁省政府 · 课程与报名</a></div>
+<details id="calc"><summary>时薪换算成月薪和年薪</summary><div class="row"><label>时薪 $ <input type="number" min="0" value="22"></label><label>每周工时 <input type="number" min="0" max="168" value="40"></label><label>带薪周数 <input type="number" min="0" max="52" value="52"></label></div><output></output></details>
+<details><summary>如何看懂招聘广告里的语言要求？</summary>Français requis / French required 表示要求法语。<br>Un atout / An asset 表示加分项。<br>未写语言要求时，可以询问雇主 “Quel niveau de français faut-il pour ce poste ?”</details>
+<details><summary>英法求职邮件模板</summary><p>请把方括号内容换成自己的信息。</p>Hello, I’m interested in the [position] role. I have experience in [skill]. My résumé is attached. Could we arrange a short call? Thank you, [name].<hr>Bonjour, je souhaite poser ma candidature au poste de [poste]. J’ai de l’expérience en [compétence]. Vous trouverez mon CV en pièce jointe. Merci pour votre temps. [nom]</details>
+<footer>RockYu · 免费使用，无需注册。收藏仅保存在此浏览器。点击平台后会将搜索条件传给对应网站，职位与申请要求以原文为准。请勿在搜索栏输入个人资料。</footer></main>
+<script>
+const $=id=>document.getElementById(id), q=$('q'),city=$('city'),lang=$('lang')
+const roles=`仓库|warehouse worker|commis d’entrepôt
+会计|accountant|comptable
+司机|driver|chauffeur
+清洁|cleaner|entretien ménager
+客服|customer service|service à la clientèle
+厨师|cook|cuisinier
+行政助理|administrative assistant|adjoint administratif
+销售|sales|vente
+护士|nurse|infirmier
+护工|orderly|préposé aux bénéficiaires
+收银员|cashier|caissier
+餐厅服务员|server|serveur
+洗碗工|dishwasher|plongeur
+理货员|stock clerk|commis aux stocks
+叉车司机|forklift operator|cariste
+快递员|delivery driver|livreur
+包装工|packer|emballeur
+工厂|factory worker|journalier de production
+电工|electrician|électricien
+焊工|welder|soudeur
+维修|maintenance technician|technicien de maintenance
+幼教|early childhood educator|éducateur à la petite enfance
+技术支持|IT support|soutien informatique
+程序员|developer|développeur
+数据分析师|data analyst|analyste de données
+保险|insurance|assurance
+银行|banking|banque
+簿记|bookkeeper|tenue de livres
+前台|receptionist|réceptionniste
+中文|Mandarin|mandarin
+兼职|part time|temps partiel
+全职|full time|temps plein
+远程|remote|télétravail`.split('\n').map(r=>r.split('|'))
+function btn(el,t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;el.append(b)}
+roles.forEach(([z],i)=>{let o=document.createElement('option');o.value=z;$('jobs').append(o);if(i<6)btn($('quick'),z,()=>{q.value=z;show()})})
+function draw(){
+let s=q.value.trim(),r=roles.find(a=>a.some(x=>x.toLowerCase()===s.toLowerCase()))||roles.find(a=>s&&a[0].includes(s))
+let k=r?r[lang.selectedIndex?1:2]:s
+$('words').textContent=city.value+'　·　'+(r?'EN '+r[1]+'　/　FR '+r[2]+'　·　搜索用词 '+k:s?'词库未匹配，将按原文搜索 '+s:'查看当地全部职位') 
+let t=encodeURIComponent(k),l=encodeURIComponent(city.value+', QC')
+$('links').replaceChildren()
+for(let [name,desc,url] of [['Job Bank','加拿大政府招聘平台','https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring='+t+'&locationstring='+l],['Indeed','本地全职与兼职','https://ca.indeed.com/jobs?q='+t+'&l='+l],['LinkedIn','专业岗位与企业招聘','https://www.linkedin.com/jobs/search/?keywords='+t+'&location='+l+'%2C%20Canada']]){
+let a=document.createElement('a');a.className='card';a.href=url;a.target='_blank';a.rel='noreferrer';a.innerHTML='<span>↗</span><b>'+name+'</b>'+desc;$('links').append(a)}}
+function show(){draw();$('results').scrollIntoView({block:'center'})}
+$('search').onsubmit=e=>{e.preventDefault();show()};$('search').oninput=draw;draw()
+let list=[]
+try{list=JSON.parse(localStorage.getItem('mtljobs1')||'[]').filter(a=>Array.isArray(a)&&typeof a[0]==='string')}catch{}
+function render(write=false){let box=$('saved');box.textContent=list.length?'':'收藏职位和地区，下次可以直接打开。'
+list.forEach(([s,c,i],n)=>{let d=document.createElement('div');btn(d,(s||'全部')+' · '+c+(i?' EN':' FR'),()=>{q.value=s;city.value=c;lang.selectedIndex=i;show()});btn(d,'删除',()=>{list.splice(n,1);render(true)});box.append(d)})
+if(write)try{localStorage.setItem('mtljobs1',JSON.stringify(list))}catch{box.append('当前浏览器仅支持本次收藏。')}}
+$('save').onclick=()=>{let a=[q.value.trim(),city.value,lang.selectedIndex];list=[a,...list.filter(v=>JSON.stringify(v)!==JSON.stringify(a))];render(true);$('saved').scrollIntoView({block:'center'})};render()
+let calc=$('calc');calc.oninput=()=>{let inputs=[...calc.querySelectorAll('input')],year=inputs.reduce((v,x)=>v*x.valueAsNumber,1);calc.querySelector('output').textContent=inputs.every(x=>x.value&&x.validity.valid)&&Number.isFinite(year)?'税前月均 $'+(year/12).toFixed(2)+' · 年薪 $'+year.toFixed(2)+' CAD（不计加班溢价）':'请检查数值范围'};calc.oninput()
+</script></html>
