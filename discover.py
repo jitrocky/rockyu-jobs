@@ -4,16 +4,20 @@ from pathlib import Path
 from urllib import request,parse,robotparser
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
+from employers import FIRMS, RSS, MAP, extract
+from concurrent.futures import ThreadPoolExecutor
 from check_links import client,ua
 W='careers.walmart.ca'
 A='careers.accor.com'
 S='jobs.scotiabank.com'
 sources={W:'/sitemap.xml',A:'/vacanciessitemap.xml',S:'/sitemap.xml'}
+sources.update({h:'/sitemap.xml' for h in FIRMS})
 today=dt.datetime.now(ZoneInfo('America/Toronto')).date()
-cities='Montréal|Montréal-Est|Laval|Longueuil|Brossard|Dorval|Saint-Laurent|Pointe-Claire|Westmount|Candiac|Boucherville|Terrebonne|Saint-Constant|Saint-Bruno-de-Montarville|La Prairie|Saint-Lambert|Repentigny|Saint-Léonard|Anjou|Kirkland|Châteauguay|Saint-Eustache|Saint-Hubert|Verdun|LaSalle|Boisbriand|Blainville'
+cities='Montréal|Montréal-Est|Laval|Longueuil|Brossard|Dorval|Saint-Laurent|Pointe-Claire|Westmount|Candiac|Boucherville|Terrebonne|Saint-Constant|Saint-Bruno-de-Montarville|La Prairie|Saint-Lambert|Repentigny|Saint-Léonard|Anjou|Kirkland|Châteauguay|Saint-Eustache|Saint-Hubert|Verdun|LaSalle|Boisbriand|Blainville|Mirabel|Lachine|Saint-Bruno|Rosemère|Vaudreuil-Dorion|Baie-d’Urfé|Mont-Royal|Beaconsfield|Kahnawake|Chambly|Saint-Basile-le-Grand|Mercier|Sainte-Julie|Sainte-Thérèse|Delson|Beloeil|Varennes|Senneville|Pincourt|Outremont|Pointe-aux-Trembles|Montréal-Nord|Dollard-des-Ormeaux|Saint-Lazare|Mascouche|Côte-Saint-Luc|Montréal-Ouest|Sainte-Anne-de-Bellevue'
 def key(s):
     return re.sub('[^a-z0-9]+','-',unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()).strip('-')
 places={key(c):c for c in cities.split('|')}
+places['st-laurent']='Saint-Laurent'
 # Own short Chinese labels for selected occupations. Skip unknown role types.
 rules={
  W:[
@@ -111,20 +115,24 @@ def collect(host,fixture=None):
         raw=read(host,sources[host],60000000)
     if b'<!DOCTYPE' in raw or b'<!ENTITY' in raw:raise ValueError('Invalid XML')
     root=ET.fromstring(raw)
-    entries=root.findall('./channel/item' if host==S else '{*}url')
+    entries=root.findall('./channel/item' if host==S or host in RSS else '{*}url')
     if not entries:raise ValueError('Unknown format')
     out={}
     for item in entries:
-        job=candidate(host,item)
-        if job and (not policy or policy.can_fetch(ua,job['url'])):out.setdefault(job['id'],job)
+        job=extract(host,item,places,today) if host in FIRMS else candidate(host,item)
+        if job and (not policy or policy.can_fetch(ua,job['url'])):out.setdefault((job['title'],job['city'],job.get('area','')) if host=='aramarkcareers.com' else job['id'],job)
     return list(out.values())
 def run():
     dest=Path('discovered.json')
     previous=json.loads(dest.read_text())['jobs'] if dest.exists() else []
     result=[];status={}
-    for index,host in enumerate(sources):
+    def task(host):
+        return collect(host)
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        futures={h:pool.submit(task,h) for h in sources}
+    for host in sources:
         try:
-            batch=collect(host,sys.argv[index+1] if len(sys.argv)>1 else None)
+            batch=futures[host].result()
             result.extend(batch)
             status[host]=len(batch)
         except Exception as e:

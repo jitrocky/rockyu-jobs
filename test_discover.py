@@ -15,3 +15,27 @@ class Discovery(unittest.TestCase):
     self.assertIsNone(candidate(S,j))
     j.remove(j.find('expiration_date'))
     self.assertEqual(candidate(S,j)['id'],'123456')
+
+class EmployerIndexes(unittest.TestCase):
+ def rss(self,host,title,city,description):
+    node=ET.Element('item')
+    for k,v in [('title',title),('location',city),('link','https://'+host+'/job/example/111111/'),('description',description)]:
+        ET.SubElement(node,k).text=v
+    return extract(host,node,places,today)
+ def test_bilingual(self):
+    h='careers.cintas.com'
+    a=self.rss(h,'Personne en soutien administratif','Boucherville, QC, CA','No de la demande d’affichage de poste : 242358')
+    b=self.rss(h,'Office Support Professional','Boucherville, QC, CA','Requisition Number : 242358')
+    self.assertEqual(a['id'],b['id'])
+    self.assertEqual(a['category'],'行政')
+ def test_location(self):
+    for place in ('Laval, France','Laval, ON, CA','Ottawa, ON, CA',''):
+        self.assertIsNone(self.rss('jobs.sephora.com','Beauty Advisor',place,''))
+    self.assertIsNone(self.rss('jobs.rogers.com','Store Manager - Future Opportunities','Laval, QC, CA',''))
+    self.assertEqual(self.rss('careers.purolator.com','Manutentionnaire AM','Anjou, Québec, CA','')['category'],'仓库')
+ def test_restaurant(self):
+    host='aramarkcareers.com'
+    item=ET.fromstring('<url><loc>https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Cook-QC-H4N-1X3/12345678/</loc></url>')
+    self.assertEqual(extract(host,item,places,today)['city'],'Montréal')
+    item[0].text=item[0].text.replace('QC','ON')
+    self.assertIsNone(extract(host,item,places,today))

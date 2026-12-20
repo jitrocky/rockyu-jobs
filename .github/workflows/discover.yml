@@ -4,14 +4,14 @@ on:
     - cron: '17 12 * * *'
   workflow_dispatch:
   push:
-    paths: ['.github/workflows/discover.yml', 'discover.py', 'test_discover.py']
+    paths: ['.github/workflows/discover.yml', 'discover.py', 'test_discover.py', 'employers.py']
 permissions:
   contents: write
 concurrency: daily-jobs
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest test_discover && python3 discover.py
