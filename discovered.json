@@ -1024,17 +1024,6 @@
     {
       "category": "零售",
       "company": "Rogers",
-      "title": "店长",
-      "city": "Mont-Royal",
-      "id": "343783",
-      "url": "https://jobs.rogers.com/job/Mont-Royal-Gestionnaire-de-Magasin-centre-Rockland-QC/1430592400/",
-      "checked": "2026-12-20",
-      "auto": true,
-      "until": "2027-01-19"
-    },
-    {
-      "category": "零售",
-      "company": "Rogers",
       "title": "门店销售顾问",
       "city": "LaSalle",
       "id": "342661",
@@ -1072,6 +1061,17 @@
       "city": "Brossard",
       "id": "345943",
       "url": "https://jobs.rogers.com/job/Brossard-Store-Manager-Fido-Mail-Champlain-QC/1457593200/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "零售",
+      "company": "Rogers",
+      "title": "店长",
+      "city": "Mont-Royal",
+      "id": "343783",
+      "url": "https://jobs.rogers.com/job/Mont-Royal-Gestionnaire-de-Magasin-centre-Rockland-QC/1430592400/",
       "checked": "2026-12-20",
       "auto": true,
       "until": "2027-01-19"
