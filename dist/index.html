@@ -84,6 +84,13 @@
 .localCard .localHead:last-child{padding-top:8px}.localHead .local-label{color:#006653;background:#e3eee7;border-radius:5px;padding:1px 7px;font-size:13px}
 #local .listing-note{margin:8px 0 12px;font-size:13px}
 @media(max-width:500px){#local{margin-top:19px}.localCard{padding:14px}}
+
+.job-map-toggle{display:flex;gap:4px;margin:0 0 12px}.job-map-toggle button{min-height:44px;padding:6px 17px;border:1px solid #c7dcd1;background:#fff;border-radius:9px;font-weight:700}.job-map-toggle button[aria-pressed=true]{background:#006653;color:white;border-color:#006653}
+#jobMapToggle[hidden],#localList[hidden],#localMapPanel[hidden],#jobMapCanvas[hidden]{display:none}
+#jobMapStatus{margin:0 0 9px}#jobMapCanvas{height:clamp(280px,48vh,460px);border:1px solid #dce7df;border-radius:14px;background:#e3eee7;isolation:isolate}
+#jobMapCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px;margin-top:10px}
+.map-place{background:#fff;border:1px solid #dce7df;border-radius:12px;padding:12px;overflow-wrap:anywhere}.map-place h3{margin:0 0 3px;font-size:15px}.map-place a{display:block;padding:5px 0;text-decoration:underline;text-underline-offset:2px}
+.job-map-pin{background:#006653;border:2px solid white;border-radius:50%;box-shadow:0 2px 5px #0005;color:white;text-align:center;font:bold 13px/24px system-ui}
 </style><script defer src="/wechat-links.js?v=2"></script>
 <nav><strong><i>M</i> 蒙城就业通</strong><a href="#local">本地</a><a href="#remote">远程</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
 <header>
@@ -94,11 +101,17 @@
 <div class="localHead"><h2>蒙城本地招聘</h2><span id="localInfo" aria-live="polite">正在加载…</span></div>
 <p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p><div id="localTabs" class="row" role="group" aria-label="职位分类"><button type="button" data-local-cat="全部" aria-pressed="true">全部</button><button type="button" data-local-cat="仓库" aria-pressed="false">仓库</button><button type="button" data-local-cat="餐饮" aria-pressed="false">餐饮</button><button type="button" data-local-cat="零售" aria-pressed="false">零售</button><button type="button" data-local-cat="行政" aria-pressed="false">行政</button><details class="more-cats"><summary>更多分类</summary><div class="row"><button type="button" data-local-cat="配送" aria-pressed="false">配送</button><button type="button" data-local-cat="物流" aria-pressed="false">物流</button><button type="button" data-local-cat="生产维修" aria-pressed="false">生产维修</button><button type="button" data-local-cat="安保" aria-pressed="false">安保</button></div></details></div>
 <input id="localTerm" type="search" placeholder="搜本地岗位、雇主、城市或编号" aria-label="筛选本地岗位">
-<div id="localList"></div><noscript><p>请开启 JavaScript 使用筛选，或<a href="/employer-jobs">查看商家发布的岗位</a>。</p></noscript><button id="moreLocal" class="go" hidden>查看更多本地岗位 ↓</button><p class="listing-note">职位详情以雇主原页为准。</p>
+<div class="job-map-toggle" role="group" aria-label="岗位浏览方式" id="jobMapToggle" hidden>
+<button type="button" id="showJobList" aria-pressed="true">列表</button><button type="button" id="showJobMap" aria-pressed="false">地图</button></div>
+<div id="localMapPanel" hidden>
+<p id="jobMapStatus" role="status"></p><div id="jobMapCanvas" role="region" aria-label="招聘工作地点地图" hidden></div>
+<p id="jobMapWarning" role="status" hidden></p>
+<div id="jobMapCards"></div>
+</div><div id="localList"></div><noscript><p>请开启 JavaScript 使用筛选，或<a href="/employer-jobs">查看商家发布的岗位</a>。</p></noscript><button id="moreLocal" class="go" hidden>查看更多本地岗位 ↓</button><p class="listing-note">职位详情以雇主原页为准。</p>
 <details id="market" hidden><summary id="month"></summary><div id="figures"></div>
 本表统计当月首次发布、城市字段为 Montréal 的部分职业记录，按地点记录编号去重，不代表当前空缺人数。分类由本站根据加拿大职业代码整理。
 <a href="https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072" target="_blank" rel="noreferrer">加拿大 Job Bank 开放数据 ↗</a> · <a href="https://open.canada.ca/en/open-government-licence-canada" target="_blank" rel="noreferrer">加拿大开放政府许可</a></details>
-</section><script defer src="/local.js?v=4"></script>
+</section><script defer src="/jobs-map.js?v=1"></script><script defer src="/local.js?v=5"></script>
 <section id="community" aria-labelledby="communityTitle">
 <h2 id="communityTitle">华人社区招聘</h2>
 <p><a href="/employer-jobs">查看本地商家直招</a>　·　<a href="/employers">商家投稿</a></p>
@@ -123,7 +136,7 @@
 <details id="calc"><summary>时薪换算成月薪和年薪</summary><div class="row"><label>时薪 $ <input type="number" min="0" value="22"></label><label>每周工时 <input type="number" min="0" max="168" value="40"></label><label>带薪周数 <input type="number" min="0" max="52" value="52"></label></div><output></output></details>
 <details><summary>如何看懂招聘广告里的语言要求？</summary>Français requis / French required 表示要求法语。<br>Un atout / An asset 表示加分项。<br>未写语言要求时，可以询问雇主 “Quel niveau de français faut-il pour ce poste ?”</details>
 <details><summary>英法求职邮件模板</summary><p>请把方括号内容换成自己的信息。</p>Hello, I’m interested in the [position] role. I have experience in [skill]. My résumé is attached. Could we arrange a short call? Thank you, [name].<hr>Bonjour, je souhaite poser ma candidature au poste de [poste]. J’ai de l’expérience en [compétence]. Vous trouverez mon CV en pièce jointe. Merci pour votre temps. [nom]</details>
-<footer><details><summary>关于本站与隐私</summary><p>RockYu · 免费使用，无需注册。收藏仅保存在此浏览器。加载职位时会连接 GitHub 获取公开数据。点击平台后会将搜索条件传给对应网站，职位与申请要求以原文为准。本站使用 Cloudflare Web Analytics 统计访问量和页面浏览量。请勿在搜索栏输入个人资料。</p></details></footer></main>
+<footer><details><summary>关于本站与隐私</summary><p>RockYu · 免费使用，无需注册。收藏仅保存在此浏览器。加载职位时会连接 GitHub 获取公开数据。点击平台后会将搜索条件传给对应网站，职位与申请要求以原文为准。打开地图时，浏览器会连接 OpenStreetMap 和地图组件 CDN；网站不请求设备定位。本站使用 Cloudflare Web Analytics 统计访问量和页面浏览量。请勿在搜索栏输入个人资料。</p></details></footer></main>
 <script>
 const $=id=>document.getElementById(id), q=$('q'),city=$('city'),lang=$('lang')
 const roles=`仓库|warehouse worker|commis d’entrepôt
