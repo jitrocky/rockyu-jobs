@@ -68,7 +68,8 @@
 .wx-copy-tools{font-size:13px;color:#496764;margin:2px 0 6px;overflow-wrap:anywhere}
 .wx-copy-tools button{font-size:inherit;padding:5px 7px;text-decoration:underline;text-underline-offset:2px}
 .wx-copy-tools input{display:block;width:100%;border:1px solid #cbded3;border-radius:8px;padding:6px}
-</style><script defer src="/wechat-links.js?v=1"></script>
+.community-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+</style><script defer src="/wechat-links.js?v=2"></script>
 <nav><strong><i>M</i> 蒙城就业通</strong><a href="#local">本地</a><a href="#remote">远程</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
 <header>
 <svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
@@ -85,6 +86,14 @@
 本表统计当月首次发布、城市字段为 Montréal 的部分职业记录，按地点记录编号去重，不代表当前空缺人数。分类由本站根据加拿大职业代码整理。
 <a href="https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072" target="_blank" rel="noreferrer">加拿大 Job Bank 开放数据 ↗</a> · <a href="https://open.canada.ca/en/open-government-licence-canada" target="_blank" rel="noreferrer">加拿大开放政府许可</a></details>
 </section><script defer src="/local.js?v=2"></script>
+<section id="community" aria-labelledby="communityTitle">
+<h2 id="communityTitle">华人社区招聘</h2>
+<p>两家蒙特利尔中文招聘版，点开到原站看最新帖子。社区信息未经本站核实，请勿预缴押金或培训费。</p>
+<p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p>
+<div class="grid community-grid" id="communityLinks">
+<a class="card" href="https://www.sinoquebec.com/forum-55-1.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span><b>蒙城华人网</b>蒙城招聘 · 前往原站</a>
+<a class="card" href="https://www.mengchenghui.com/forum-QingzhiZhaopin-1.html" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span><b>蒙城汇</b>求职招聘 · 前往原站</a>
+</div></section>
 <section id="results"><div class="row"><h2>跨平台搜索</h2><button id="save">☆ 收藏搜索</button></div><p id="words" aria-live="polite"></p><p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p><div class="grid" id="links"></div></section>
 <section id="remote">
 <div class="row"><h2>加拿大远程招聘</h2><b id="count" aria-live="polite"></b></div>

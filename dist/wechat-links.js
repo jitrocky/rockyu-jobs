@@ -43,14 +43,14 @@
         }
       }
       sibling.append(button,status)
-      if(['links','localList'].includes(link.parentElement.id)){
+      if(['links','localList','communityLinks'].includes(link.parentElement.id)){
         const row=document.createElement('div')
         row.className='wx-link-row'
         link.before(row);row.append(link,sibling)
       }else{link.after(sibling)}
     }
   }
-  for(const root of document.querySelectorAll('#localList,#links,#feed,#tools')){
+  for(const root of document.querySelectorAll('#localList,#links,#feed,#tools,#communityLinks')){
     scan(root)
     new MutationObserver(()=>scan(root)).observe(root,{subtree:true,childList:true})
   }
