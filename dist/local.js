@@ -1,14 +1,22 @@
 (()=>{
-const get=id=>document.getElementById(id), cats=['仓库','餐饮','零售','行政']
+const get=id=>document.getElementById(id)
+const marketCats=['仓库','餐饮','零售','行政']
+const cats=[...marketCats,'配送','物流','生产维修','安保']
 const root='https://raw.githubusercontent.com/jitrocky/rockyu-jobs/main/'
-const allowed=['careers.accor.com','careers.fedex.com','careers.walmart.ca','careers.compass-canada.com','jobs.scotiabank.com']
+// Keep in sync with discover.py, employers.py and check_links.py.
+const allowed=new Set([
+ 'careers.accor.com','careers.fedex.com','careers.walmart.ca','careers.compass-canada.com','jobs.scotiabank.com',
+ 'careers.purolator.com','careers.cintas.com','jobs.sephora.com','jobs.rogers.com','jobs.bce.ca',
+ 'careers.essilorluxottica.com','jobs.garda.com','jobs.cascades.com','jobsearch.alstom.com','jobs.hatch.com',
+ 'aramarkcareers.com','jobs.dsv.com','jobs.bombardier.com','jobs.canadalife.com','careers.bureauveritas.com'
+])
 const node=(tag,text,cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n}
 let rows=[],chosen='全部',limit=6,backup=false
 function valid(j){
  try{
   const u=new URL(j.url)
   const age=Date.now()-Date.parse(j.checked+'T00:00:00-05:00')
-  return cats.includes(j.category)&&allowed.includes(u.hostname)&&u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&u.pathname.includes('/')&&j.title&&j.city&&j.company&&j.id&&age>=-3600000&&age<(j.auto?3:14)*86400000&&(!j.until||Date.now()<Date.parse(j.until+'T23:59:59-04:00'))
+  return cats.includes(j.category)&&allowed.has(u.hostname)&&u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&u.pathname.includes('/')&&j.title&&j.city&&j.company&&j.id&&age>=-3600000&&age<(j.auto?3:14)*86400000&&(!j.until||Date.now()<Date.parse(j.until+'T23:59:59-04:00'))
  }catch{return false}
 }
 function drawLocal(){
@@ -76,7 +84,7 @@ async function refresh(){
  const market=await read('market.json',true).catch(()=>read('market.json',false)).catch(()=>null)
  if(market?.month&&market.counts){
   get('month').textContent=market.month+' · 蒙特利尔市历史招聘'
-  get('figures').replaceChildren(...cats.map(c=>{
+  get('figures').replaceChildren(...marketCats.filter(c=>Number.isFinite(market.counts[c])).map(c=>{
    const item=node('div',c);item.append(node('b',market.counts[c]));return item
   }))
   get('market').hidden=false

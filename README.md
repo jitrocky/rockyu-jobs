@@ -18,6 +18,6 @@ local.json 仅包含公开雇主链接、地点、编号与自拟中文标签。
 market.py 每日检查加拿大政府 Job Bank 开放数据目录，新月报发布后按 NOC 2021 部分职业代码、城市和首次发布日期统计。仅作历史参考。数据按 Open Government Licence – Canada 使用。
 
 ## 每日本地发现
-.github/workflows/discover.yml 每天 12:17 UTC 运行，支持手动触发。仅从 Walmart Canada、Accor 和 Scotiabank 的公开站点地图或招聘索引匹配指定城市及职业，使用原创中文分类词，保留原始申请入口。按 robots 规则访问，不复制职位正文。仅收录可识别的索引记录，不能代表完整招聘市场。云端只提交 discovered.json，不需要 Cloudflare 密钥。发布时将根目录最新 JSON 复制到 dist 作为网络异常时的备用数据。
+.github/workflows/discover.yml 每天 12:17 UTC 运行，支持手动触发。从 Walmart Canada、Accor、Scotiabank 及 employers.py 列明的 15 个雇主公开站点地图或招聘索引匹配指定城市及职业，使用原创中文分类词，保留原始申请入口。按 robots 规则访问，不复制职位正文。仅收录可识别的索引记录，不能代表完整招聘市场。云端只提交 discovered.json，不需要 Cloudflare 密钥。发布时将根目录最新 JSON 复制到 dist 作为网络异常时的备用数据。
 
-自动记录按雇主域名和编号合并双语条目，与人工列表按编号及链接去重。成功获取索引后移除不再出现的自动条目，单源故障最多保留三天并在 Actions 报告异常。人工链接独立按 14 天及可达性规则处理，自动来源完全失败时不覆盖文件。网站加载及每小时刷新读取 GitHub main 的数据。执行 python3 -m unittest 验证规则，python3 discover.py 可本地同步。
+自动记录按雇主域名和编号合并双语条目，与人工列表按编号及链接去重。成功获取索引后移除不再出现的自动条目，单源故障最多保留三天并在 Actions 报告异常。人工链接独立按 14 天及可达性规则处理，自动来源完全失败时不覆盖文件。网站加载及每小时刷新读取 GitHub main 的数据。本地职位筛选有仓库、餐饮、零售、行政、配送、物流、生产维修和安保八类；Job Bank 历史统计仍仅显示有统计的原四类。执行 python3 -m unittest 和 node --test test_local.cjs 验证规则，python3 discover.py 可本地同步。
