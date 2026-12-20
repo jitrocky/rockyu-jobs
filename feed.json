@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:45:45.850217+00:00",
+ "updated": "2026-12-20T04:49:18.700484+00:00",
  "sourceTime": "2026-12-19T12:18:30+00:00",
  "jobs": [
   {
@@ -12,7 +12,7 @@
    "excerpt": "We're looking for a Senior Developer to join our Machine Identity team.",
    "kind": "Full-Time",
    "zh": "高级开发工程师（机器身份）",
-   "summary": "我们正在寻找一个高级开发者 加入我们的机器身份小组。",
+   "summary": "我们在找一个高级开发师 加入我们的机器身份小组",
    "local": false
   },
   {
@@ -25,7 +25,7 @@
    "excerpt": "We're looking for a Senior Firmware Engineer II to drive low-level embedded execution, security, and hardware integration across Life360's connected devices portfolio.",
    "kind": "Full-Time",
    "zh": "高级固件工程师 II（AI 原生）",
-   "summary": "我们正在寻找一个高级软件工程师II, 驱动低水平的嵌入式执行, 安全,和硬件集成 整个Life360的连接设备组合。",
+   "summary": "我们正在寻找一个高级企业软件工程师二号 来驱动低级内嵌执行 安保和硬件整合 贯穿生命360的连接设备组合",
    "local": false
   },
   {
@@ -38,7 +38,7 @@
    "excerpt": "Lead meaningful early conversations - Qualify opportunities by understanding technical context, risk posture, and business priorities.",
    "kind": "Full-Time",
    "zh": "企业客户业务拓展代表（加拿大）",
-   "summary": "领导有意义的早期对话 -- -- 通过了解技术背景、风险态势和业务优先事项,为机会提供条件。",
+   "summary": "引导有意义的早期对话 -- -- 通过了解技术背景、风险态势和业务优先事项,使机会符合条件。",
    "local": false
   },
   {
@@ -51,7 +51,7 @@
    "excerpt": "In this role, you will set a clear vision for helping establish our Pet offering and pull the levers that drive short-term sales growth.",
    "kind": "Full-Time",
    "zh": "宠物用品零售渠道营销经理",
-   "summary": "在这个角色中,你将设定一个清晰的愿景,帮助建立我们的宠物供货,拉动驱动短期销售增长的杠杆.",
+   "summary": "在此角色中,你将提出一个明确的愿景,帮助建立我们的宠物供品,并拉动推动短期销售增长的杠杆。",
    "local": false
   },
   {
@@ -64,7 +64,7 @@
    "excerpt": "Lead end-to-end product design from discovery through delivery across desktop, mobile, and responsive experiences.",
    "kind": "Full-Time",
    "zh": "高级产品设计师",
-   "summary": "引导端到端产品设计从发现到跨台式、移动和应答体验的交付。",
+   "summary": "铅端对端产品设计,从发现到跨台式、移动和响应性经验的交付。",
    "local": false
   },
   {
@@ -77,7 +77,7 @@
    "excerpt": "About the Role Vantage is looking for its next Full Stack Engineer to join our Product Development Team.",
    "kind": "Full-Time",
    "zh": "全栈工程师",
-   "summary": "关于角色范蒂奇正在寻找它的下一个全堆积工程师 加入我们的产品开发团队。",
+   "summary": "关于角色名人正在寻找 下一个全堆叠工程师 加入我们的产品开发团队。",
    "local": false
   },
   {
@@ -90,7 +90,7 @@
    "excerpt": "As a Staff Engineer, you drive the technical roadmap multiple teams build against, and you're accountable for it landing.",
    "kind": "Full-Time",
    "zh": "资深工程师（Staff）",
-   "summary": "作为一名员工工程师,你驾驶技术路线图 多个团队建立对抗, 你负责它着陆。",
+   "summary": "作为一名工兵,你驾驶技术路线图 多个团队建立起来, 你负责着陆。",
    "local": false
   },
   {
@@ -103,7 +103,7 @@
    "excerpt": "In this role you'll be called on to support multiple product teams to uphold sound architecture, high code quality, and on-time delivery.",
    "kind": "Full-Time",
    "zh": "高级工程师",
-   "summary": "在这个角色中,你将被要求支持多个产品团队维护良好的架构,高码质量,以及实时交付.",
+   "summary": "在这个角色上,你们将被要求 支持多个产品团队 维护健全的结构, 高的代码质量, 和准时交付。",
    "local": false
   },
   {
@@ -116,7 +116,7 @@
    "excerpt": "Design the experience.",
    "kind": "Full-Time",
    "zh": "产品工程师（Nino）",
-   "summary": "设计经验.",
+   "summary": "设计经验。",
    "local": false
   },
   {
@@ -129,7 +129,7 @@
    "excerpt": "As a Senior Customer Support Engineer at Upbound, you won’t just resolve tickets, you'll own the customer experience from first touch to full resolution, setting the standard for what world-class technical support looks like in the cloud-native ecosystem.",
    "kind": "Full-Time",
    "zh": "高级客户支持工程师",
-   "summary": "作为Upbound的资深客户支持工程师,你不仅会解决门票问题,你将拥有从第一次接触到全面解决的客户体验,为云母生态系统的世界级技术支持的外观设定标准.",
+   "summary": "以世界级技术支持在云端生态系统中的样子设定标准。",
    "local": false
   },
   {
@@ -142,7 +142,7 @@
    "excerpt": "We’re looking for dedicated, experienced, and deeply curious individuals to help solve some of the most complex challenges faced by our customers while building the future of post-AGI support alongside us.",
    "kind": "Full-Time",
    "zh": "AI 支持工程师（多伦多）",
-   "summary": "我们正寻找富有献身精神、经验丰富且好奇心的人, 帮助解决客户面临的一些最复杂挑战,",
+   "summary": "帮助解决客户面临的最复杂挑战, 同时也与我们一起建设AGI后支持的未来。",
    "local": false
   },
   {
@@ -155,7 +155,7 @@
    "excerpt": "Develop and own Flex's \"Growth engine\" across \"Infinite wedges\".",
    "kind": "Full-Time",
    "zh": "增长产品负责人",
-   "summary": "开发并拥有Flex的\"Growth engine\"横跨\"无限楔形\".",
+   "summary": "开发并拥有Flex的“增长引擎”,横跨“无限边缘”。",
    "local": false
   },
   {
@@ -168,7 +168,7 @@
    "excerpt": "As a company married to the world of online work, Airtm will go beyond payments to build the necessary infrastructure the online-work economy needs to thrive.",
    "kind": "Full-Time",
    "zh": "高级质量保证工程师",
-   "summary": "Airtm是一家与在线工作世界成婚的公司,将超越支付范围,建设在线工作经济需要繁荣起来的必要基础设施。",
+   "summary": "航空公司与在线工作世界结为夫妻, 将超越支付, 建设在线工作经济需要兴旺发展的必要基础设施。",
    "local": false
   },
   {
@@ -181,7 +181,7 @@
    "excerpt": "Support with purchasing work-related books and materials",
    "kind": "Full-Time",
    "zh": "高级全栈工程师",
-   "summary": "支持购买与工作有关的书籍和材料",
+   "summary": "支持采购与工作有关的书籍和材料",
    "local": false
   },
   {
@@ -194,7 +194,7 @@
    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets.",
    "kind": "Full-Time",
    "zh": "法律顾问（监管合规、产品与隐私）",
-   "summary": "Canonical是全球企业和技术市场开放源代码软件和操作系统的主要提供者。",
+   "summary": "Canical公司是向全球企业和技术市场提供开放源码软件和操作系统的主要供应商。",
    "local": false
   },
   {
@@ -207,7 +207,7 @@
    "excerpt": "We're looking for a Finance Associate who will work deals end to end through Deal Desk, from the first request from Sales or Customer Success to the signed contract.",
    "kind": "Full-Time",
    "zh": "财务专员",
-   "summary": "我们要找一个财务助理 从销售或客户成功的第一个要求到签定的合同 交易结束",
+   "summary": "我们正在寻找一个财务助理 将结束交易 通过交易服务台结束 从销售部或客户成功 的第一个请求到签署的合同。",
    "local": false
   },
   {
@@ -220,7 +220,7 @@
    "excerpt": "Build and establish rapport with multiple levels of buyers",
    "kind": "Full-Time",
    "zh": "销售拓展代表",
-   "summary": "与多层次的买方建立和建立联系",
+   "summary": "与多个层次的买方建立和建立关系",
    "local": false
   },
   {
@@ -233,7 +233,7 @@
    "excerpt": "Develop a dynamic and personalised customer lifecycle experience, tailored to each user’s behaviours.",
    "kind": "Full-Time",
    "zh": "客户生命周期营销经理",
-   "summary": "发展动态的、个性化的客户生命周期经验,适合每个用户的行为。",
+   "summary": "发展一种适应每个用户行为的充满活力和个性化的客户生命周期经验。",
    "local": false
   },
   {
@@ -246,7 +246,7 @@
    "excerpt": "You'll also lead Product Marketing, including our Director, Product Marketing & Editorial, so the story we tell in a TV spot and the story a patient reads on our site, in their inbox and in the app is one story.",
    "kind": "Full-Time",
    "zh": "品牌高级总监",
-   "summary": "你也会领导产品营销,包括我们的产品营销和编辑部的主任, 所以我们在电视现场讲述的故事, 以及病人在我们网站、他们的收件箱和应用程序中读到的故事是一个故事。",
+   "summary": "包括我们的导演、产品营销和编辑, 以及我们在一个电视现场所讲的故事, 以及一位病人在我们的网站上、他们的收件箱和应用程序中读到的故事, 是一个故事。",
    "local": false
   },
   {
@@ -259,7 +259,7 @@
    "excerpt": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences.",
    "kind": "Contract",
    "zh": "德译英专利翻译人员",
-   "summary": "作为值得信赖的全球转型伙伴,Welocalize通过使品牌和公司能够接触、接触和增加国际受众,加快了全球商业旅程。",
+   "summary": "作为受信任的全球转型伙伴,我们使品牌和公司能够接触、接触和增加国际受众,从而将全球商业旅程推向本地,加快全球商业旅程。",
    "local": false
   },
   {
@@ -272,7 +272,7 @@
    "excerpt": "We are seeking an experienced English into Latvian Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client.",
    "kind": "Contract",
    "zh": "英译拉脱维亚语审校负责人（界面、营销与产品内容）",
-   "summary": "我们正在寻找一种经验丰富的英语,输入拉脱维亚评论铅,作为语言质量的拥有者和主要客户语言专家,为全球主要技术客户服务。",
+   "summary": "我们正寻求在拉脱维亚《领头评论》中找到有经验的英语,作为全球主要技术客户的语言质量拥有者和主要客户语言专家。",
    "local": false
   },
   {
@@ -285,7 +285,7 @@
    "excerpt": "Build and maintain process maps, SOPs, templates, and operational playbooks for major People workflows.",
    "kind": "Full-Time",
    "zh": "高级人力资源运营专员",
-   "summary": "为主要人物工作流程构建和维护流程地图,SOP,模板,以及操作游戏本.",
+   "summary": "为主要人口工作流程建立和维护流程图、标准作业程序、模板和业务手册。",
    "local": false
   },
   {
@@ -298,7 +298,7 @@
    "excerpt": "In this role, you'll own growth performance across patient activation, conversion, retention, and lifecycle engagement.",
    "kind": "Full-Time",
    "zh": "增长营销高级经理（电商）",
-   "summary": "在这个角色中,你将拥有生长性能, 包括病人的激活,转换,保留,和生命周期的接触。",
+   "summary": "在这个角色上,你将拥有 病人的成长业绩 包括病人的激活,转换,保留, 和生命周期参与。",
    "local": false
   },
   {
@@ -311,7 +311,7 @@
    "excerpt": "Lead NetSuite module implementations, upgrades and new feature rollouts from discovery through go-live, including testing, training and change management.",
    "kind": "Full-Time",
    "zh": "高级业务系统分析师（NetSuite）",
-   "summary": "领导NetSuite模块的安装、升级和从发现到上线的新功能的推出,包括测试、培训和变革管理。",
+   "summary": "实施、升级和从发现到上线的新功能推出,包括测试、培训和变革管理。",
    "local": false
   },
   {
@@ -324,7 +324,7 @@
    "excerpt": "Create monthly invoices for API platform fees.",
    "kind": "Full-Time",
    "zh": "高级会计师（Q2C）",
-   "summary": "创建API平台收费的月发票.",
+   "summary": "每月开具API平台费发票。",
    "local": false
   },
   {
@@ -337,7 +337,7 @@
    "excerpt": "Develop a deep understanding of our Canadian entity, employee population, compensation structures, benefits offerings and internal systems.",
    "kind": "Full-Time",
    "zh": "高级薪资管理员（加拿大）",
-   "summary": "深入了解我们的加拿大实体、雇员人数、报酬结构、福利提供和内部制度。",
+   "summary": "深入了解加拿大实体、雇员人口、补偿结构、福利提供和内部制度。",
    "local": false
   },
   {
@@ -350,7 +350,7 @@
    "excerpt": "In this role, you’ll support our sales teams as they drive the global growth of our large strategic clients.",
    "kind": "Full-Time",
    "zh": "商业法律顾问",
-   "summary": "支持我们销售团队推动全球战略大客户增长。",
+   "summary": "支持我们的销售团队推动全球大型战略客户的增长。",
    "local": false
   },
   {
@@ -363,7 +363,7 @@
    "excerpt": "Lead strategic client conversations to uncover growth opportunities, drive upsells, and improve service delivery through enhanced tools, processes, and reporting.",
    "kind": "Full-Time",
    "zh": "客户经理（魁北克）",
-   "summary": "领导战略性客户对话,以发现增长机会,推动上市,并通过强化工具、流程和报告改进服务提供。",
+   "summary": "引导客户进行战略对话,以发现增长机会,推动推销,并通过强化工具、流程和报告改善服务提供。",
    "local": true
   },
   {
@@ -376,7 +376,7 @@
    "excerpt": "We're looking for a motivated, experienced Senior Account Executive to join our growing sales team and help drive the next stage of Customer.io's growth.",
    "kind": "Full-Time",
    "zh": "高级客户销售经理（美洲）",
-   "summary": "我们正在寻找一个有积极性,有经验的高级账户执行官 加入我们不断增长的销售团队 帮助推动客户的下一阶段成长",
+   "summary": "我们要找一个有积极性、经验丰富的高级账户执行官 加入我们不断增长的销售团队 帮助推动客户增长的下一阶段",
    "local": false
   },
   {
@@ -389,7 +389,7 @@
    "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love.",
    "kind": "Full-Time",
    "zh": "销售市场拓展业务伙伴总监（增长、效率与 AI 转型）",
-   "summary": "Life360的使命是让人们与所爱的人保持亲近。",
+   "summary": "生活360的使命是让人们接近他们所爱的人。",
    "local": false
   },
   {
@@ -402,7 +402,7 @@
    "excerpt": "Build the consolidated story behind the monthly forecast.",
    "kind": "Full-Time",
    "zh": "企业财务经理（财务规划与分析）",
-   "summary": "构建月度预报背后的综合故事.",
+   "summary": "在月度预报背后构建一个综合故事。",
    "local": false
   },
   {
@@ -415,7 +415,7 @@
    "excerpt": "Your wellbeing, our mission.",
    "kind": "Full-Time",
    "zh": "客户销售总监（加拿大）",
-   "summary": "你的福祉,我们的使命。",
+   "summary": "你的福祉,我们的使命",
    "local": false
   },
   {
@@ -428,7 +428,7 @@
    "excerpt": "You will be part of the founding Enterprise Architecture team, standing up the function end-to-end: the playbooks, the reference architectures, the technical discovery motion, and the deal patterns that every future EA will inherit.",
    "kind": "Full-Time",
    "zh": "企业架构师（售前）",
-   "summary": "你们将成为创始企业架构团队的一部分,站立功能端到端:游戏本,参考架构,技术发现运动,以及每个未来EA将继承的交易模式.",
+   "summary": "你将成为创始企业架构团队的一部分, 支持功能端端到端: 游戏本,参考架构,技术发现运动, 以及每个未来EA将继承的交易模式。",
    "local": false
   },
   {
@@ -441,7 +441,7 @@
    "excerpt": "As a Strategic Finance Analyst, you’ll help 1Password make informed decisions about how it invests in growth.",
    "kind": "Contract",
    "zh": "战略财务分析师（15 个月合同）",
-   "summary": "作为战略金融分析员,你将帮助1Password做出如何投资增长的明智决定。",
+   "summary": "作为战略金融分析师, 您将帮助 1Password 做出关于如何投资增长的知情决定。",
    "local": false
   },
   {
@@ -454,7 +454,7 @@
    "excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening!",
    "kind": "Contract",
    "zh": "AI 技术导师（独立承包，多地区）",
-   "summary": "关于Us Udacity 现在是一个Accenture公司, 令人兴奋的事情正在发生!",
+   "summary": "乌德彦之事,已成常道,已成常道,而令人兴奋的事情正在发生。",
    "local": false
   },
   {
@@ -467,7 +467,7 @@
    "excerpt": "Develop compilation strategies that unify analog compute with digital subsystems while maintaining performance and correctness",
    "kind": "Full-Time",
    "zh": "编译器工程师（算法工作负载编译）",
-   "summary": "制定将模拟计算与数字子系统统一起来的汇编策略,同时保持性能和正确性",
+   "summary": "制定汇编战略,将模拟计算与数字子系统相统一,同时保持性能和正确性",
    "local": false
   },
   {
@@ -480,7 +480,7 @@
    "excerpt": "Role: Math Teacher Job type: Part-Time (12 - 20 hours per week) Location: Remote Intended Start Date: ASAP Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) company to provide K-12…",
    "kind": "Part-Time",
    "zh": "数学课程教师（要求会说普通话）",
-   "summary": "角色:数学教师工作类型:兼职(每周12-20小时) 地点:远程预定起始日期:ASAP Who We are: Think Academy US(www.TheThinkAcademy.com),TAL教育集团(NYSE:TAL)100%拥有的子公司,最近成立的教育技术(Ed-Tech)公司提供K-12......",
+   "summary": "角色:数学教师工作类型:兼职(每周12至20小时) 位置:远程预定起始日期:我们是谁:美国智商学院(www.TheThinkAcademy.com),TAL教育集团(NYSE:TAL)拥有100%的子公司,是最近成立的提供K-12的教育技术公司(Ed-Tech),提供K-12...",
    "local": false
   },
   {
@@ -493,7 +493,7 @@
    "excerpt": "Work to get up to speed with how the organization runs, including how our operational frameworks work.",
    "kind": "Full-Time",
    "zh": "产品高级副总裁",
-   "summary": "努力加快本组织的运作速度,包括我们的业务框架如何运作。",
+   "summary": "努力加快本组织运作的速度,包括我们的业务框架如何运作。",
    "local": false
   },
   {
@@ -506,7 +506,7 @@
    "excerpt": "You will create and own the AI architecture and best practices the rest of the company utilizes.",
    "kind": "Full-Time",
    "zh": "首席技术官",
-   "summary": "你将创造并拥有AI架构 和公司其他部分使用的最佳做法。",
+   "summary": "你将创建并拥有 AI 架构 和最佳实践 公司的其他 使用。",
    "local": false
   },
   {
@@ -519,7 +519,7 @@
    "excerpt": "As a Senior Content Designer at Fueled, you’ll bring clarity to complex product experiences through thoughtful, strategic content design.",
    "kind": "Contract",
    "zh": "高级内容设计师（合同制）",
-   "summary": "作为燃料公司高级内容设计师,您将通过深思熟虑的战略内容设计,使复杂的产品体验清晰明了。",
+   "summary": "透过深思熟虑的战略性内容设计,",
    "local": false
   },
   {
@@ -532,7 +532,7 @@
    "excerpt": "You'll be marketing into two of the most sought-after B2B buyer groups in health tech: payers with long procurement cycles and multiple clinical/financial stakeholders, and providers balancing patient experience against margin pressure.",
    "kind": "Full-Time",
    "zh": "增长营销总监",
-   "summary": "在健康技术领域,你会营销到两个最追求的B2B买家群体: 购买周期较长的付款人和多个临床/财务利益相关者, 供应商平衡病人的经验和利润压力。",
+   "summary": "你会被推销到两个最受欢迎的B2B买家团体 在保健技术中: 支付人 采购周期长 和多个临床/金融利益攸关方, 和提供者 平衡病人的经验 与差额压力。",
    "local": false
   },
   {
@@ -545,7 +545,7 @@
    "excerpt": "As the CSA Team Lead, you will be responsible for both people management and customer outcomes - supporting team execution while developing repeatable best practices across pre-sales discovery, proof-of-value onboarding, and technical success.",
    "kind": "Full-Time",
    "zh": "客户解决方案架构师兼团队负责人",
-   "summary": "作为CSA团队的领导,你将负责人员管理和客户结果——支持团队执行,同时发展可重复的最佳做法,涵盖预售发现、价值证明登机和技术成功。",
+   "summary": "作为加空局小组组长,你将负责人员管理和客户成果 -- -- 支持小组执行,同时制定在预售发现、入职证明和技术成功方面可重复的最佳做法。",
    "local": false
   },
   {
@@ -558,7 +558,7 @@
    "excerpt": "Work with AI coding agents as part of how you build, review, and operate, and help the team raise the bar on how it uses them safely.",
    "kind": "Full-Time",
    "zh": "高级软件工程师（容器技术）",
-   "summary": "与AI编码代理合作,作为你如何构建,审查,操作的一部分,并帮助团队提升关于如何安全使用他们的条条.",
+   "summary": "与 AI 编码代理商合作, 作为您如何构建、审查和运作的一部分, 并帮助团队提高关于安全使用这些代理商的栏杆。",
    "local": false
   },
   {
@@ -571,7 +571,7 @@
    "excerpt": "Support Conversion Rate Optimization: Spot landing page opportunities and work with web and data partners on A/B tests that lower acquisition cost.",
    "kind": "Full-Time",
    "zh": "增长营销高级经理",
-   "summary": "支持转换率优化:点点登陆页面机会,并与网络和数据伙伴合作进行A/B测试,降低获取成本.",
+   "summary": "支助换算率优化:即时着陆网页机会,与网络和数据伙伴合作进行A/B测试,降低购置费用。",
    "local": false
   }
  ]
