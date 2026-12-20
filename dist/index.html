@@ -99,7 +99,7 @@
 <details id="calc"><summary>时薪换算成月薪和年薪</summary><div class="row"><label>时薪 $ <input type="number" min="0" value="22"></label><label>每周工时 <input type="number" min="0" max="168" value="40"></label><label>带薪周数 <input type="number" min="0" max="52" value="52"></label></div><output></output></details>
 <details><summary>如何看懂招聘广告里的语言要求？</summary>Français requis / French required 表示要求法语。<br>Un atout / An asset 表示加分项。<br>未写语言要求时，可以询问雇主 “Quel niveau de français faut-il pour ce poste ?”</details>
 <details><summary>英法求职邮件模板</summary><p>请把方括号内容换成自己的信息。</p>Hello, I’m interested in the [position] role. I have experience in [skill]. My résumé is attached. Could we arrange a short call? Thank you, [name].<hr>Bonjour, je souhaite poser ma candidature au poste de [poste]. J’ai de l’expérience en [compétence]. Vous trouverez mon CV en pièce jointe. Merci pour votre temps. [nom]</details>
-<footer>RockYu · 免费使用，无需注册。收藏仅保存在此浏览器。加载职位时会连接 GitHub 获取公开数据。点击平台后会将搜索条件传给对应网站，职位与申请要求以原文为准。请勿在搜索栏输入个人资料。</footer></main>
+<footer>RockYu · 免费使用，无需注册。收藏仅保存在此浏览器。加载职位时会连接 GitHub 获取公开数据。点击平台后会将搜索条件传给对应网站，职位与申请要求以原文为准。本站使用 Cloudflare Web Analytics 统计访问量和页面浏览量。请勿在搜索栏输入个人资料。</footer></main>
 <script>
 const $=id=>document.getElementById(id), q=$('q'),city=$('city'),lang=$('lang')
 const roles=`仓库|warehouse worker|commis d’entrepôt
@@ -164,4 +164,7 @@ list.forEach(([s,c,i],n)=>{let d=document.createElement('div');btn(d,(s||'全部
 if(write)try{localStorage.setItem('mtljobs1',JSON.stringify(list))}catch{box.append('当前浏览器仅支持本次收藏。')}}
 $('save').onclick=()=>{let a=[q.value.trim(),city.value,lang.selectedIndex];list=[a,...list.filter(v=>JSON.stringify(v)!==JSON.stringify(a))];render(true);$('saved').scrollIntoView({block:'center'})};render()
 let calc=$('calc');calc.oninput=()=>{let inputs=[...calc.querySelectorAll('input')],year=inputs.reduce((v,x)=>v*x.valueAsNumber,1);calc.querySelector('output').textContent=inputs.every(x=>x.value&&x.validity.valid)&&Number.isFinite(year)?'税前月均 $'+(year/12).toFixed(2)+' · 年薪 $'+year.toFixed(2)+' CAD（不计加班溢价）':'请检查数值范围'};calc.oninput()
-</script></html>
+</script>
+<!-- Cloudflare Web Analytics (jobs.rockyu.ca only) -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3e5e0ae0be6c4c449881c8ab7987e130"}'></script>
+</body></html>
