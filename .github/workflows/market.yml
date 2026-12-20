@@ -1,0 +1,22 @@
+name: Montreal Job Bank monthly statistics
+on:
+  schedule:
+    - cron: '41 11 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/market.yml', 'market.py']
+permissions:
+  contents: write
+concurrency: daily-jobs
+jobs:
+  market:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 market.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add market.json
+          git diff --cached --quiet || (git commit -m 'Update Job Bank monthly statistics' && git push origin HEAD:main)
