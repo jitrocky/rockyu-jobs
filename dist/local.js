@@ -45,6 +45,7 @@ function drawLocal(){
   a.append(foot);list.append(a)
  }
  get('moreLocal').hidden=hits.length<=limit
+ globalThis.jobsGeo?.update(hits)
  if(!hits.length)list.append(node('p','暂无符合条件的近期链接，可以清空关键词，或用上方跨平台搜索。'))
 }
 const tabs=[...document.querySelectorAll('#localTabs button[data-local-cat]')]

@@ -1,0 +1,38 @@
+{
+  "https://careers.walmart.ca/job/brossard/can-associe-equipe-de-la-boulangerie-et-de-la-charcuterie/4853/104786998912": {
+    "address": "9000 boul. Leduc, Brossard, QC J4Y 0E6",
+    "latitude": 45.448604,
+    "longitude": -73.439382,
+    "source": "https://www.walmart.ca/fr/store/3007"
+  },
+  "https://careers.walmart.ca/job/pointe-claire/can-leader-d-equipe-alimentation-et-produits-consommables/4853/104775392192": {
+    "address": "195 boul. Hymus, Pointe-Claire, QC H9R 1E9",
+    "latitude": 45.461221,
+    "longitude": -73.821232,
+    "source": "https://www.walmart.ca/fr/store/1202"
+  },
+  "https://careers.walmart.ca/job/laval/can-front-end-team-lead/4853/104720822816": {
+    "address": "5205 boul. Robert-Bourassa, Laval, QC H7E 0A3",
+    "latitude": 45.610692,
+    "longitude": -73.697495,
+    "source": "https://www.walmart.ca/fr/store/1032"
+  },
+  "https://careers.walmart.ca/job/montreal/can-leader-d-equipe-stockage-2/4853/104763468832": {
+    "address": "5400 rue Jean-Talon O, Montréal, QC H4P 2T5",
+    "latitude": 45.492172,
+    "longitude": -73.653374,
+    "source": "https://www.walmart.ca/fr/store/3165"
+  },
+  "https://careers.walmart.ca/job/montreal/can-prepose-au-dechargement/4853/104699014624": {
+    "address": "5400 rue Jean-Talon O, Montréal, QC H4P 2T5",
+    "latitude": 45.492172,
+    "longitude": -73.653374,
+    "source": "https://www.walmart.ca/fr/store/3165"
+  },
+  "https://careers.walmart.ca/job/longueuil/can-associe-au-comptoir-du-service-a-la-clientele/4853/104699006560": {
+    "address": "2877 ch. de Chambly, Longueuil, QC J4L 1M8",
+    "latitude": 45.522278,
+    "longitude": -73.461321,
+    "source": "https://www.walmart.ca/fr/store/1167"
+  }
+}
