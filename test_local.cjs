@@ -25,7 +25,8 @@ async function render(){
 }
 test('current data renders all authorized sources and all eight occupation filters',async()=>{
  const get=await render()
- assert.match(get('autoInfo').textContent,new RegExp('自动发现 '+data.jobs.length+' 条'))
+ assert.equal(get('localInfo').textContent, data.jobs.length+' 个职位')
+ assert.equal(get('autoInfo').textContent, undefined)
  const tabs=get('localTabs').children
  for(const category of ['仓库','餐饮','零售','行政','配送','物流','生产维修','安保']){
    const tab=tabs.find(t=>t.textContent.startsWith(category+' '))

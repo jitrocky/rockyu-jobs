@@ -11,7 +11,7 @@ const allowed=new Set([
  'aramarkcareers.com','jobs.dsv.com','jobs.bombardier.com','jobs.canadalife.com','careers.bureauveritas.com'
 ])
 const node=(tag,text,cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n}
-let rows=[],chosen='全部',limit=6,backup=false
+let rows=[],chosen='全部',limit=6
 function valid(j){
  try{
   const u=new URL(j.url)
@@ -29,14 +29,11 @@ function drawLocal(){
   if(ids.has(key)||ids.has(link))return false
   ids.add(key);ids.add(link);return true
  })
- const count=active.filter(j=>j.auto).length
- const dates=active.filter(j=>j.auto).map(j=>j.checked).sort()
- get('autoInfo').textContent=count?'自动发现 '+count+' 条 · 其他收录 '+(active.length-count)+' 条 · 最近索引 '+dates.at(-1)+(partial?' · 部分来源延迟':''):'自动索引暂时没有可用记录'
  const groups=cats.map(c=>active.filter(j=>j.category===c))
  const mixed=[]
  while(groups.some(g=>g.length))for(const g of groups)if(g.length)mixed.push(g.shift())
  const hits=mixed.filter(j=>(chosen==='全部'||chosen===j.category)&&[j.title,j.company,j.city,j.id,j.category].join(' ').toLowerCase().includes(term))
- get('localInfo').textContent=(backup?'备用清单 · ':'')+hits.length+' 条雇主直达链接'
+ get('localInfo').textContent=hits.length+' 个职位'
  list.replaceChildren()
  get('localTabs').replaceChildren()
  for(const cat of ['全部',...cats]){
@@ -65,17 +62,13 @@ async function read(path,remote){
  if(!r.ok)throw Error('unavailable')
  return r.json()
 }
-let manual=[],found=[],partial=false,loaded=false
+let manual=[],found=[],loaded=false
 async function refresh(){
  async function load(remote){
   const [m,f]=await Promise.all(['local.json','discovered.json'].map(file=>read(file,remote).catch(()=>null)))
   const okM=Array.isArray(m?.jobs),okF=Array.isArray(f?.jobs)
   if(okM)manual=m.jobs
-  if(okF){
-   found=f.jobs
-   partial=Object.values(f.sources||{}).includes(null)
-  }
-  backup=!remote||!okM||!okF
+  if(okF)found=f.jobs
   rows=[...found,...manual]
   drawLocal()
  }
