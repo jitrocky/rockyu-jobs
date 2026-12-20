@@ -35,26 +35,20 @@ function drawLocal(){
  const hits=mixed.filter(j=>(chosen==='全部'||chosen===j.category)&&[j.title,j.company,j.city,j.id,j.category].join(' ').toLowerCase().includes(term))
  get('localInfo').textContent=hits.length+' 个职位'
  list.replaceChildren()
- get('localTabs').replaceChildren()
- for(const cat of ['全部',...cats]){
-  const tab=node('button',cat+' '+active.filter(j=>cat==='全部'||j.category===cat).length)
-  tab.setAttribute('aria-pressed',String(chosen===cat))
-  tab.onclick=()=>{chosen=cat;limit=6;drawLocal()}
-  get('localTabs').append(tab)
- }
+ for(const tab of tabs) tab.setAttribute('aria-pressed',String(chosen===tab.getAttribute('data-local-cat')))
  for(const j of hits.slice(0,limit)){
   const a=node('a','','localCard')
   a.href=j.url;a.target='_blank';a.rel='noopener noreferrer'
-  const head=node('div','','localHead')
-  head.append(node('b',j.category),node('span',j.city))
-  a.append(head,node('h3',j.title),node('div',j.company,'firm'),node('div','编号 '+j.id,'ref'))
+  a.append(node('h3',j.title),node('div',j.city+' · '+j.company,'firm'))
   const foot=node('div','','localHead')
-  foot.append(node('span',j.checked.slice(5)+(j.auto?' 索引发现':' 人工核对')),node('strong','查看原岗 ↗'))
+  foot.append(node('span',j.category,'local-label'),node('strong','查看原岗 ↗'))
   a.append(foot);list.append(a)
  }
  get('moreLocal').hidden=hits.length<=limit
  if(!hits.length)list.append(node('p','暂无符合条件的近期链接，可以清空关键词，或用上方跨平台搜索。'))
 }
+const tabs=[...document.querySelectorAll('#localTabs button[data-local-cat]')]
+for(const tab of tabs)tab.onclick=()=>{chosen=tab.getAttribute('data-local-cat');limit=6;drawLocal()}
 get('moreLocal').onclick=()=>{limit+=6;drawLocal()}
 get('localTerm').oninput=()=>{limit=6;drawLocal()}
 async function read(path,remote){
