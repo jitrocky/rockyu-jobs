@@ -34,7 +34,8 @@ export function makeApp(auth=isOwner){
    await n()
    c.header('X-Content-Type-Options','nosniff')
    c.header('Content-Security-Policy',"default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'")
-   c.header('Referrer-Policy','no-referrer')
+   // Preserve the same-origin POST Origin header while still omitting cross-site referrers.
+   c.header('Referrer-Policy','same-origin')
    c.header('X-Robots-Tag','noindex')
    c.header('Cache-Control','no-store')
  })
