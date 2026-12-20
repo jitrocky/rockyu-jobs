@@ -39,20 +39,38 @@ def run():
     feed=json.loads(raw)
     rows=list(jobs(feed['jobs']))
     if not rows and feed.get('jobCount')!=0:raise ValueError('Feed validation failed')
-    import ctranslate2 as ct,sentencepiece as sp
-    with tempfile.TemporaryDirectory() as tmp:
-        archive=Path(tmp)/'model.zip'
-        if local:archive=Path(sys.argv[2])
-        else:urllib.request.urlretrieve('https://argos-net.com/v1/translate-en_zh-1_9.argosmodel',archive)
+    if local:
+        import ctranslate2 as ct,sentencepiece as sp
+        tmp=tempfile.TemporaryDirectory()
+        archive=Path(sys.argv[2])
         if hashlib.sha256(archive.read_bytes()).hexdigest()!='433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab':raise ValueError('Model hash mismatch')
-        zipfile.ZipFile(archive).extractall(tmp)
-        root=Path(tmp)/'translate-en_zh-1_9'
+        zipfile.ZipFile(archive).extractall(tmp.name)
+        root=Path(tmp.name)/'translate-en_zh-1_9'
         model=ct.Translator(str(root/'model'),compute_type='int8',intra_threads=2)
         tok=sp.SentencePieceProcessor(model_file=str(root/'sentencepiece.model'))
-        for src,dest in [('title','zh'),('excerpt','summary')]:
-            output=model.translate_batch([tok.encode(x[src],out_type=str) for x in rows],beam_size=3,max_batch_size=12,max_decoding_length=160)
-            for item,o in zip(rows,output):
-                item[dest]=tok.decode(o.hypotheses[0]).replace('▁',' ').strip()
+        def translate(texts):
+            output=model.translate_batch([tok.encode(x,out_type=str) for x in texts],beam_size=3,max_batch_size=12,max_decoding_length=160)
+            return [tok.decode(o.hypotheses[0]).replace('▁',' ').strip() for o in output]
+    else:
+        from transformers import MarianMTModel, MarianTokenizer
+        import torch
+        torch.set_num_threads(2)
+        repo='Helsinki-NLP/opus-mt-en-zh'
+        revision='408d9bc410a388e1d9aef112a2daba955b945255'
+        tok=MarianTokenizer.from_pretrained(repo,revision=revision)
+        model=MarianMTModel.from_pretrained(repo,revision=revision).eval()
+        @torch.inference_mode()
+        def translate(texts):
+            out=[]
+            for i in range(0,len(texts),8):
+                batch=tok(texts[i:i+8],return_tensors='pt',padding=True,truncation=True,max_length=256)
+                seq=model.generate(**batch,num_beams=2,max_new_tokens=150)
+                out.extend(tok.batch_decode(seq,skip_special_tokens=True))
+            return out
+    for src,dest in [('title','zh'),('excerpt','summary')]:
+        sub=[x for x in rows if x[src]]
+        for item,value in zip(sub,translate([x[src] for x in sub]),strict=True):
+            item[dest]=value
     glossary=json.loads(Path('titles.json').read_text())
     for x in rows:
         x['zh']=glossary.get(x['title'],x['zh'])
