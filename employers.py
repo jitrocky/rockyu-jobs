@@ -1,7 +1,10 @@
 """Index-only sources. No application pages, employer copy, logos or application data."""
 import re,html,unicodedata,datetime as dt
 from urllib.parse import urlsplit,unquote
+POST='jobs.canadapost.ca'
+MOLSON='jobs.molsoncoors.com'
 RSS={
+ POST:'加拿大邮政', MOLSON:'Molson Coors',
  'careers.purolator.com':'Purolator','careers.cintas.com':'Cintas',
  'jobs.sephora.com':'Sephora','jobs.rogers.com':'Rogers','jobs.bce.ca':'Bell',
  'careers.essilorluxottica.com':'EssilorLuxottica','jobs.garda.com':'GardaWorld',
@@ -67,8 +70,30 @@ labels={
 ('agent-de-prevention-des-pertes','防损专员'),('agent-de-securite|agent-e-de-securite|agent-de-surete','保安员'),
 ('superviseur-de-securite|chef-d-equipe-de-securite','安保主管')]
 }
+targeted={
+ POST:[
+  ('facteur-rural-et-suburbain|rural-and-suburban-mail-carrier','配送','城乡邮递员（替班）'),
+  ('agent-de-livraison-de-colis-de-fin-de-semaine|weekend-parcel-delivery-agent','配送','周末包裹配送员'),
+  ('facteur|letter-carrier|agent-de-livraison-colis|parcel-delivery-agent','配送','邮递与包裹配送'),
+  ('superviseur-traitement-du-courrier|supervisor-mail-processing','物流','邮件分拣主管'),
+  ('adjoint-dans-un-bureau-de-poste|post-office-assistant','行政','邮局柜台助理')],
+ MOLSON:[
+  ('gestionnaire-repartition|transportation-planning-manager','物流','运输调度与规划经理'),
+  ('gestionnaire-distribution|distribution-manager','物流','配送运营经理'),
+  ('responsable-maintenance-entrepot|warehouse-maintenance-manager','生产维修','仓库设备维护主管'),
+  ('gestionnaire-de-la-chaine-d-approvisionnement|supply-chain-manager','物流','供应链经理')]
+}
+def postal_deadline(raw):
+    match=re.search(r'(?:date de cl[oô]ture|closing date)\s*(?:\([^)]{1,16}\))?\s*:\s*(\d{4})[-/](\d{2})[-/](\d{2})',raw,re.I)
+    if match:
+        return dt.date(*(int(v) for v in match.groups()))
+    match=re.search(r'closing date\s*\(MM/DD/YYYY\)\s*:\s*(\d{2})/(\d{2})/(\d{4})',raw,re.I)
+    if match:
+        m,d,y=map(int,match.groups());return dt.date(y,m,d)
 def classify(host,role):
     if re.search('future-opportun|futures-opportun|talent-pool|banque-de-candidatures|ste-foy',role):return
+    for pattern,category,label in targeted.get(host,[]):
+        if re.match('(?:'+pattern+')(?:-|$)',role):return category,label
     for category,patterns in labels.items():
         if category=='餐饮' and host!='aramarkcareers.com':continue
         for pattern,label in patterns:
@@ -89,8 +114,14 @@ def extract(host,item,places,today):
         if city not in places or not classify(host,role):return
         until=(item.findtext('{*}expiration_date') or '')[:10]
         if until and dt.date.fromisoformat(until)<today:return
-        raw=norm(re.sub('<[^>]+>',' ',html.unescape(item.findtext('description') or '')))
-        req=re.search(r'(?:requisition-i-?d|requisition-number|req-id|code-de-demande|numero-d-emploi|numero-de-requisition|identifiant-de-la-demande|identifiant-de-requisition|no-de-la-demande(?:-d-affichage-de-poste)?|job-id)-(\d{5,9})\b',raw)
+        plain=' '.join(re.sub('<[^>]+>',' ',html.unescape(item.findtext('description') or '')).split())
+        raw=norm(plain)
+        req=re.search(r'(?:job-requisition-i-?d|requisition-i-?d|requisition-number|numero-de-la-demande(?:-d-emploi)?|req-id|code-de-demande|numero-d-emploi|numero-de-requisition|identifiant-de-la-demande|identifiant-de-requisition|no-de-la-demande(?:-d-affichage-de-poste)?|job-id)-(\d{5,9})\b',raw)
+        if host==POST:
+            try:closing=postal_deadline(plain)
+            except ValueError:return
+            if not req or closing is None or closing<today:return
+            until=min(until,closing.isoformat()) if until else closing.isoformat()
         if req:code=req[1]
         if len(loc)>3:area=loc[3]
     else:

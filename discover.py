@@ -13,7 +13,7 @@ S='jobs.scotiabank.com'
 sources={W:'/sitemap.xml',A:'/vacanciessitemap.xml',S:'/sitemap.xml'}
 sources.update({h:'/sitemap.xml' for h in FIRMS})
 today=dt.datetime.now(ZoneInfo('America/Toronto')).date()
-cities='Montréal|Montréal-Est|Laval|Longueuil|Brossard|Dorval|Saint-Laurent|Pointe-Claire|Westmount|Candiac|Boucherville|Terrebonne|Saint-Constant|Saint-Bruno-de-Montarville|La Prairie|Saint-Lambert|Repentigny|Saint-Léonard|Anjou|Kirkland|Châteauguay|Saint-Eustache|Saint-Hubert|Verdun|LaSalle|Boisbriand|Blainville|Mirabel|Lachine|Saint-Bruno|Rosemère|Vaudreuil-Dorion|Baie-d’Urfé|Mont-Royal|Beaconsfield|Kahnawake|Chambly|Saint-Basile-le-Grand|Mercier|Sainte-Julie|Sainte-Thérèse|Delson|Beloeil|Varennes|Senneville|Pincourt|Outremont|Pointe-aux-Trembles|Montréal-Nord|Dollard-des-Ormeaux|Saint-Lazare|Mascouche|Côte-Saint-Luc|Montréal-Ouest|Sainte-Anne-de-Bellevue'
+cities='Montréal|Montréal-Est|Laval|Longueuil|Brossard|Dorval|Saint-Laurent|Pointe-Claire|Westmount|Candiac|Boucherville|Terrebonne|Saint-Constant|Saint-Bruno-de-Montarville|La Prairie|Saint-Lambert|Repentigny|Saint-Léonard|Anjou|Kirkland|Châteauguay|Saint-Eustache|Saint-Hubert|Verdun|LaSalle|Boisbriand|Blainville|Mirabel|Lachine|Saint-Bruno|Rosemère|Vaudreuil-Dorion|Baie-d’Urfé|Mont-Royal|Beaconsfield|Kahnawake|Chambly|Saint-Basile-le-Grand|Mercier|Sainte-Julie|Sainte-Thérèse|Delson|Beloeil|Varennes|Senneville|Pincourt|Outremont|Pointe-aux-Trembles|Montréal-Nord|Dollard-des-Ormeaux|Saint-Lazare|Mascouche|Côte-Saint-Luc|Montréal-Ouest|Sainte-Anne-de-Bellevue|Sainte-Catherine|Sainte-Anne-des-Plaines'
 def key(s):
     return re.sub('[^a-z0-9]+','-',unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()).strip('-')
 places={key(c):c for c in cities.split('|')}

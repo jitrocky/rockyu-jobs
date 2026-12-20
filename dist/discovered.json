@@ -18,7 +18,9 @@
     "jobs.dsv.com": null,
     "jobs.bombardier.com": null,
     "jobs.canadalife.com": null,
-    "careers.bureauveritas.com": null
+    "careers.bureauveritas.com": null,
+    "jobs.canadapost.ca": 10,
+    "jobs.molsoncoors.com": 3
   },
   "jobs": [
     {
@@ -1672,6 +1674,149 @@
       "checked": "2026-12-20",
       "auto": true,
       "area": "J7N"
+    },
+    {
+      "category": "行政",
+      "company": "加拿大邮政",
+      "title": "邮局柜台助理",
+      "city": "Sainte-Anne-des-Plaines",
+      "id": "206252",
+      "url": "https://jobs.canadapost.ca/job/Sainte-Anne-des-Plaines-Adjoint-dans-un-bureau-de-poste-QC/609020517/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2026-12-31"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "城乡邮递员（替班）",
+      "city": "Sainte-Catherine",
+      "id": "201166",
+      "url": "https://jobs.canadapost.ca/job/Sainte-Catherine-Facteur-rural-et-suburbain-de-rel%C3%A8ve-en-disponibilit%C3%A9-QC/604899817/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2026-12-31"
+    },
+    {
+      "category": "物流",
+      "company": "加拿大邮政",
+      "title": "邮件分拣主管",
+      "city": "Montréal",
+      "id": "202185",
+      "url": "https://jobs.canadapost.ca/job/Montr%C3%A9al-Superviseur-Traitement-du-courrier-Quart-de-nuit-QC/604309817/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "邮递与包裹配送",
+      "city": "Montréal",
+      "id": "203113",
+      "url": "https://jobs.canadapost.ca/job/Montr%C3%A9al-Facteur-Agent-de-livraison-sur-appel-QC/606228817/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2026-12-31"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "城乡邮递员（替班）",
+      "city": "Laval",
+      "id": "203065",
+      "url": "https://jobs.canadapost.ca/job/Laval-Rural-and-Suburban-Mail-Carrier%2C-On-call-Relief-week-ends-QC/606592617/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "周末包裹配送员",
+      "city": "Montréal",
+      "id": "202593",
+      "url": "https://jobs.canadapost.ca/job/Montr%C3%A9al-Weekend-Parcel-Delivery-Agent-On-Call-QC/604866517/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2026-12-31"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "城乡邮递员（替班）",
+      "city": "Boisbriand",
+      "id": "204595",
+      "url": "https://jobs.canadapost.ca/job/Boisbriand-Facteur-rural-et-suburbain-de-rel%C3%A8ve-en-disponibilit%C3%A9-QC/608413017/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "邮递与包裹配送",
+      "city": "Beloeil",
+      "id": "204590",
+      "url": "https://jobs.canadapost.ca/job/Beloeil-Facteur-Agent-de-livraison-QC/607686317/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "邮递与包裹配送",
+      "city": "Chambly",
+      "id": "204688",
+      "url": "https://jobs.canadapost.ca/job/Chambly-Letter-Carrier-Delivery-Agent-QC/607667217/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "邮递与包裹配送",
+      "city": "Boucherville",
+      "id": "204686",
+      "url": "https://jobs.canadapost.ca/job/Boucherville-Facteur-Agent-de-livraison-QC/607687917/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "物流",
+      "company": "Molson Coors",
+      "title": "配送运营经理",
+      "city": "Longueuil",
+      "id": "40260",
+      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Longueuil-Gestionnaire-Distribution-et-orientation-client-QC/1452162233/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "物流",
+      "company": "Molson Coors",
+      "title": "运输调度与规划经理",
+      "city": "Longueuil",
+      "id": "40259",
+      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Longueuil-Gestionnaire%2C-r%C3%A9partition-et-planification-du-transport-Qu%C3%A9bec-QC/1452180733/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
+    },
+    {
+      "category": "生产维修",
+      "company": "Molson Coors",
+      "title": "仓库设备维护主管",
+      "city": "Montréal",
+      "id": "40595",
+      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Montr%C3%A9al-Responsable-maintenance-entrep%C3%B4t-QC/1458157333/",
+      "checked": "2026-12-20",
+      "auto": true,
+      "until": "2027-01-19"
     }
   ]
 }

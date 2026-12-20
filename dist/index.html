@@ -91,7 +91,7 @@
 #jobMapCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px;margin-top:10px}
 .map-place{background:#fff;border:1px solid #dce7df;border-radius:12px;padding:12px;overflow-wrap:anywhere}.map-place h3{margin:0 0 3px;font-size:15px}.map-place a{display:block;padding:5px 0;text-decoration:underline;text-underline-offset:2px}
 .job-map-pin{background:#006653;border:2px solid white;border-radius:50%;box-shadow:0 2px 5px #0005;color:white;text-align:center;font:bold 13px/24px system-ui}
-</style><script defer src="/wechat-links.js?v=2"></script>
+</style><script defer src="/wechat-links.js?v=3"></script>
 <nav><strong><i>M</i> 蒙城就业通</strong><a href="#local">本地</a><a href="#remote">远程</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
 <header>
 <svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
@@ -111,7 +111,14 @@
 <details id="market" hidden><summary id="month"></summary><div id="figures"></div>
 本表统计当月首次发布、城市字段为 Montréal 的部分职业记录，按地点记录编号去重，不代表当前空缺人数。分类由本站根据加拿大职业代码整理。
 <a href="https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072" target="_blank" rel="noreferrer">加拿大 Job Bank 开放数据 ↗</a> · <a href="https://open.canada.ca/en/open-government-licence-canada" target="_blank" rel="noreferrer">加拿大开放政府许可</a></details>
-</section><script defer src="/jobs-map.js?v=1"></script><script defer src="/local.js?v=5"></script>
+</section><script defer src="/jobs-map.js?v=1"></script><script defer src="/local.js?v=6"></script>
+<section id="official-employers" aria-labelledby="officialEmployerTitle">
+<h2 id="officialEmployerTitle">本地雇主直招入口</h2>
+<p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p>
+<div class="grid community-grid" id="officialCareerLinks">
+<a class="card" href="https://www.marchenewon.com/en/joinus" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span><b>Marché Newon 亚洲超市</b>官方招聘页 · 收银、店员、熟食等</a>
+<a class="card" href="https://ciusss-centresudmtl.gouv.qc.ca/soins-et-services/hopital-chinois-de-montreal-test/carrieres-et-benevolat" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span><b>蒙特利尔华人医院</b>官方职业入口 · 请以雇主公告为准</a>
+</div></section>
 <section id="community" aria-labelledby="communityTitle">
 <h2 id="communityTitle">华人社区招聘</h2>
 <p><a href="/employer-jobs">查看本地商家直招</a>　·　<a href="/employers">商家投稿</a></p>
@@ -166,9 +173,12 @@ const roles=`仓库|warehouse worker|commis d’entrepôt
 数据分析师|data analyst|analyste de données
 保险|insurance|assurance
 银行|banking|banque
-簿记|bookkeeper|tenue de livres
 前台|receptionist|réceptionniste
 中文|Mandarin|mandarin
+普通话|Mandarin|mandarin
+粤语|Cantonese|cantonais
+簿记|bookkeeper|tenue de livres
+诊所前台|medical receptionist|réceptionniste médicale
 兼职|part time|temps partiel
 全职|full time|temps plein
 远程|remote|télétravail
@@ -183,7 +193,7 @@ const roles=`仓库|warehouse worker|commis d’entrepôt
 店员|sales associate|commis de magasin
 文员|office clerk|commis de bureau`.split('\n').map(r=>r.split('|'))
 function btn(el,t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;el.append(b)}
-roles.forEach(([z],i)=>{let o=document.createElement('option');o.value=z;$('jobs').append(o);if(i<6)btn($('quick'),z,()=>{q.value=z;show()})})
+roles.forEach(([z],i)=>{let o=document.createElement('option');o.value=z;$('jobs').append(o);if(i<6||['普通话','粤语','簿记','诊所前台'].includes(z))btn($('quick'),z,()=>{q.value=z;show()})})
 function draw(){
 let s=q.value.trim(),r=roles.find(a=>a.some(x=>x.toLowerCase()===s.toLowerCase()))||roles.find(a=>s&&a[0].includes(s))
 let k=r?r[lang.selectedIndex?1:2]:s
