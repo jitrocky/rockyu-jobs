@@ -61,7 +61,14 @@
 .localHead strong{font-size:15px;color:#006653;margin:0}#moreLocal{margin:16px 0}
 #figures{display:flex;justify-content:space-around;text-align:center;margin:18px 0}#figures b{display:block;font-size:24px}
 @media(max-width:500px){#localTabs button{font-size:13px;padding:8px 7px}#localTabs{gap:4px}nav{gap:7px}}
-</style>
+
+.wx-tip{font-size:13px;color:#496764;background:#e8f1e9;border-radius:8px;padding:6px 10px;margin:4px 0 12px}
+.wx-link-row{display:flex;flex-direction:column;min-width:0}
+.wx-link-row>a{flex:1}
+.wx-copy-tools{font-size:13px;color:#496764;margin:2px 0 6px;overflow-wrap:anywhere}
+.wx-copy-tools button{font-size:inherit;padding:5px 7px;text-decoration:underline;text-underline-offset:2px}
+.wx-copy-tools input{display:block;width:100%;border:1px solid #cbded3;border-radius:8px;padding:6px}
+</style><script defer src="/wechat-links.js?v=1"></script>
 <nav><strong><i>M</i> 蒙城就业通</strong><a href="#local">本地</a><a href="#remote">远程</a><a href="#favorites">收藏</a><a href="#tools">求职工具</a></nav><main>
 <header>
 <svg viewBox="0 0 500 260" aria-hidden="true"><circle cx="342" cy="101" r="72" fill="#ffc560"/><path fill="#99cbb6" d="M0 209Q130 46 255 132T500 90V260H0"/><path stroke="#408b79" stroke-width="4" d="M135 138V86m-13 14h26"/><path fill="#469b8a" d="M76 240v-68h35v-18h32v30h18v-62h41v-16h25v82h32V76h12V63h22v13h11v102h34V97h33v41h30v-21h26v66h73v77Z"/><path fill="#126157" d="M140 260v-66h62v-56h44v60h71v-50h39v76h144v36Z"/><g stroke="#deefe4" fill="none" stroke-width="3"><path d="M275 88v72m11-72v72m-73-10v39m12-39v39m11-39v39"/><circle cx="439" cy="167" r="48"/><path d="M439 119v96m-48-48h96m-82-34 68 68m0-68-68 68M417 230l22-63 22 63"/></g></svg>
@@ -71,20 +78,20 @@
 <section id="local">
 <div class="localHead"><h2>蒙城本地招聘</h2><span id="localInfo" aria-live="polite">正在加载…</span></div>
 <p><b id="autoInfo"></b><br>每天从雇主公开索引匹配岗位。中文标签仅供检索，工作地点、要求和申请状态请以原页为准。</p>
-<div id="localTabs" class="row"></div>
+<p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p><div id="localTabs" class="row"></div>
 <input id="localTerm" type="search" placeholder="搜本地岗位、雇主、城市或编号" aria-label="筛选本地岗位">
 <div id="localList"></div><button id="moreLocal" class="go" hidden>查看更多本地岗位 ↓</button>
 <details id="market" hidden><summary id="month"></summary><div id="figures"></div>
 本表统计当月首次发布、城市字段为 Montréal 的部分职业记录，按地点记录编号去重，不代表当前空缺人数。分类由本站根据加拿大职业代码整理。
 <a href="https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072" target="_blank" rel="noreferrer">加拿大 Job Bank 开放数据 ↗</a> · <a href="https://open.canada.ca/en/open-government-licence-canada" target="_blank" rel="noreferrer">加拿大开放政府许可</a></details>
 </section><script defer src="/local.js?v=2"></script>
-<section id="results"><div class="row"><h2>跨平台搜索</h2><button id="save">☆ 收藏搜索</button></div><p id="words" aria-live="polite"></p><div class="grid" id="links"></div></section>
+<section id="results"><div class="row"><h2>跨平台搜索</h2><button id="save">☆ 收藏搜索</button></div><p id="words" aria-live="polite"></p><p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p><div class="grid" id="links"></div></section>
 <section id="remote">
 <div class="row"><h2>加拿大远程招聘</h2><b id="count" aria-live="polite"></b></div>
 <div id="sync">正在获取职位…</div>
 <p>来源为 <a href="https://jobicy.com/job-region/canada" target="_blank" rel="noreferrer">Jobicy ↗</a>，每天同步。以下岗位独立于上方本地搜索，部分限特定省市。中文为 OPUS-MT 机器翻译及人工校订，请以原文为准。</p>
 <div class="row filters"><input type="search" id="keyword" placeholder="搜中文职位、英文或公司名" aria-label="筛选远程职位"><label><input type="checkbox" id="region"> 标题或地区提及魁省、蒙特利尔</label></div>
-<div id="feed"></div><button hidden id="more" class="go">更多职位</button>
+<p class="wx-tip" data-wechat-tip hidden>外部链接打不开？点右上角「⋯」→「在浏览器打开」，也可以复制链接。</p><div id="feed"></div><button hidden id="more" class="go">更多职位</button>
 </section><script defer src="/board.js"></script>
 <h2 id="favorites">我的收藏</h2><div id="saved"></div>
 <h2 id="tools">求职工具</h2>
