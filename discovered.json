@@ -1,18 +1,18 @@
 {
-  "synced": "2026-12-22",
+  "synced": "2026-12-23",
   "sources": {
-    "careers.walmart.ca": 10,
+    "careers.walmart.ca": 12,
     "careers.accor.com": 8,
     "jobs.scotiabank.com": 6,
-    "jobs.canadapost.ca": 9,
+    "jobs.canadapost.ca": 8,
     "jobs.molsoncoors.com": 3,
     "careers.purolator.com": 16,
-    "careers.cintas.com": 13,
+    "careers.cintas.com": 12,
     "jobs.sephora.com": 15,
     "jobs.rogers.com": 4,
     "jobs.bce.ca": 3,
-    "careers.essilorluxottica.com": 16,
-    "jobs.garda.com": 23,
+    "careers.essilorluxottica.com": 14,
+    "jobs.garda.com": 25,
     "jobs.cascades.com": 4,
     "jobsearch.alstom.com": 7,
     "jobs.hatch.com": 2,
@@ -24,13 +24,63 @@
   },
   "jobs": [
     {
+      "category": "仓库",
+      "company": "Walmart",
+      "title": "卸货员",
+      "city": "Brossard",
+      "id": "104971441568",
+      "url": "https://careers.walmart.ca/job/brossard/can-prepose-au-dechargement/4853/104971441568",
+      "checked": "2026-12-23",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "烘焙与熟食区店员",
+      "city": "Brossard",
+      "id": "104937614000",
+      "url": "https://careers.walmart.ca/job/brossard/can-associe-equipe-de-la-boulangerie-et-de-la-charcuterie/4853/104937614000",
+      "checked": "2026-12-23",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "烘焙与熟食区店员",
+      "city": "Saint-Laurent",
+      "id": "104944644416",
+      "url": "https://careers.walmart.ca/job/saint-laurent/can-leader-d-equipe-boulangerie-et-charcuterie/4853/104944644416",
+      "checked": "2026-12-23",
+      "auto": true
+    },
+    {
+      "category": "仓库",
+      "company": "Walmart",
+      "title": "卸货员",
+      "city": "Longueuil",
+      "id": "104944576464",
+      "url": "https://careers.walmart.ca/job/longueuil/can-prepose-au-dechargement/4853/104944576464",
+      "checked": "2026-12-23",
+      "auto": true
+    },
+    {
+      "category": "零售",
+      "company": "Walmart",
+      "title": "补货岗位",
+      "city": "Saint-Laurent",
+      "id": "104937692496",
+      "url": "https://careers.walmart.ca/job/saint-laurent/can-prepose-au-stockage-fruits-et-legumes/4853/104937692496",
+      "checked": "2026-12-23",
+      "auto": true
+    },
+    {
       "category": "零售",
       "company": "Walmart",
       "title": "补货岗位",
       "city": "Blainville",
       "id": "104896344608",
       "url": "https://careers.walmart.ca/job/blainville/can-associe-d-equipe-stocking-1/4853/104896344608",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -40,7 +90,7 @@
       "city": "Saint-Léonard",
       "id": "104890685008",
       "url": "https://careers.walmart.ca/job/saint-leonard/can-associe-au-comptoir-du-service-a-la-clientele/4853/104890685008",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -50,7 +100,7 @@
       "city": "Saint-Léonard",
       "id": "104890684992",
       "url": "https://careers.walmart.ca/job/saint-leonard/can-associe-equipe-de-l-aire-des-caisses/4853/104890684992",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -60,7 +110,7 @@
       "city": "Kirkland",
       "id": "104890652384",
       "url": "https://careers.walmart.ca/job/kirkland/can-associe-equipe-de-la-boulangerie-et-de-la-charcuterie/4853/104890652384",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -70,17 +120,7 @@
       "city": "Laval",
       "id": "104855429296",
       "url": "https://careers.walmart.ca/job/laval/can-prepose-au-stockage-et-aux-chariots/4853/104855429296",
-      "checked": "2026-12-22",
-      "auto": true
-    },
-    {
-      "category": "零售",
-      "company": "Walmart",
-      "title": "烘焙与熟食区店员",
-      "city": "Brossard",
-      "id": "104786998912",
-      "url": "https://careers.walmart.ca/job/brossard/can-associe-equipe-de-la-boulangerie-et-de-la-charcuterie/4853/104786998912",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -90,7 +130,7 @@
       "city": "Pointe-Claire",
       "id": "104775392192",
       "url": "https://careers.walmart.ca/job/pointe-claire/can-leader-d-equipe-alimentation-et-produits-consommables/4853/104775392192",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -100,27 +140,7 @@
       "city": "Montréal",
       "id": "104763468832",
       "url": "https://careers.walmart.ca/job/montreal/can-leader-d-equipe-stockage-2/4853/104763468832",
-      "checked": "2026-12-22",
-      "auto": true
-    },
-    {
-      "category": "零售",
-      "company": "Walmart",
-      "title": "服饰区店员",
-      "city": "Montréal",
-      "id": "104732943856",
-      "url": "https://careers.walmart.ca/job/montreal/can-associe-des-rayons-de-la-mode/4853/104732943856",
-      "checked": "2026-12-22",
-      "auto": true
-    },
-    {
-      "category": "零售",
-      "company": "Walmart",
-      "title": "收银区组长",
-      "city": "Laval",
-      "id": "104720822816",
-      "url": "https://careers.walmart.ca/job/laval/can-front-end-team-lead/4853/104720822816",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -130,7 +150,7 @@
       "city": "Montréal",
       "id": "115276",
       "url": "https://careers.accor.com/global/en/job/directeur-trice-adjoint-e-de-la-reception-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-115276",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -140,7 +160,7 @@
       "city": "Montréal",
       "id": "115963",
       "url": "https://careers.accor.com/global/en/job/commis-e-debarrasseur-suiteur-temps-plein-in-sofitel-montreal-golden-mile-montreal-canada-jid-115963",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -150,7 +170,7 @@
       "city": "Montréal",
       "id": "116953",
       "url": "https://careers.accor.com/global/en/job/directeur-trice-de-la-restauration-in-sofitel-montreal-golden-mile-montreal-canada-jid-116953",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -160,7 +180,7 @@
       "city": "Montréal",
       "id": "117265",
       "url": "https://careers.accor.com/global/en/job/premier-ere-chef-fe-de-partie-roselys-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-117265",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -170,7 +190,7 @@
       "city": "Montréal",
       "id": "119157",
       "url": "https://careers.accor.com/global/en/job/commis-e-debarrasseur-roselys-temps-partiel-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-119157",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -180,7 +200,7 @@
       "city": "Montréal",
       "id": "119432",
       "url": "https://careers.accor.com/global/en/job/chef-fe-patissier-ere-executif-ve-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-119432",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -190,7 +210,7 @@
       "city": "Montréal",
       "id": "120706",
       "url": "https://careers.accor.com/global/en/job/commis-patissier-ere-temporaire-temps-plein-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-120706",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -200,19 +220,8 @@
       "city": "Montréal",
       "id": "120709",
       "url": "https://careers.accor.com/global/en/job/capitaine-service-aux-chambres-temps-partiel-h-f-d-in-fairmont-the-queen-elizabeth-montreal-canada-jid-120709",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
-    },
-    {
-      "category": "行政",
-      "company": "Scotiabank",
-      "title": "行政助理",
-      "city": "Montréal",
-      "id": "270388",
-      "url": "https://jobs.scotiabank.com/job/Montreal-ScotiaMcLeod-Associ%C3%A9%28e%29-%C3%A0-l'administration-QC-H3A3L6/607049017/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
     },
     {
       "category": "行政",
@@ -221,9 +230,9 @@
       "city": "Montréal",
       "id": "276942",
       "url": "https://jobs.scotiabank.com/MD/job/Montreal-Sp%C3%A9cialiste-de-l'administration-r%C3%A9gionale%2C-Gestion-financi%C3%A8re-MD-Montr%C3%A9al-QC-H3B4W5/607202117/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
@@ -232,9 +241,9 @@
       "city": "Montréal",
       "id": "267208",
       "url": "https://jobs.scotiabank.com/job/Montreal-ScotiaMcLeod-Administrative-Associate-QC-H3A3L6/606247017/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
@@ -243,20 +252,20 @@
       "city": "Laval",
       "id": "277656",
       "url": "https://jobs.scotiabank.com/job/Laval-ScotiaMcLeod-Associ%C3%A9%28e%29-%C3%A0-l'administration-Laval-QC-H7N0H7/607414817/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
       "company": "Scotiabank",
-      "title": "投资组合行政专员",
+      "title": "行政助理",
       "city": "Montréal",
-      "id": "280199",
-      "url": "https://jobs.scotiabank.com/JFL/job/Montreal-Portfolio-Administrator%2C-Scotia-Jarislowsky-Fraser-Montreal%2C-QC-QC-H3A2R7/608324117/",
-      "checked": "2026-12-22",
+      "id": "270388",
+      "url": "https://jobs.scotiabank.com/job/Montreal-ScotiaMcLeod-Administrative-Support-Assistant-QC-H3A3L6/607048917/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
@@ -264,10 +273,21 @@
       "title": "行政助理",
       "city": "Westmount",
       "id": "272195",
-      "url": "https://jobs.scotiabank.com/job/Westmount-ScotiaMcLeod-Associ%C3%A9%28e%29-%C3%A0-l'administration-Westmount%2C-QC-QC-H3Z2A3/608900117/",
-      "checked": "2026-12-22",
+      "url": "https://jobs.scotiabank.com/job/Westmount-ScotiaMcLeod-Administrative-Support-Assistant%2C-Westmount%2CQC-QC-H3Z2A3/608900217/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "行政",
+      "company": "Scotiabank",
+      "title": "投资组合行政专员",
+      "city": "Montréal",
+      "id": "280199",
+      "url": "https://jobs.scotiabank.com/JFL/job/Montreal-Administrateur-de-portefeuille%2C-Scotia-Jarislowsky-Fraser-Montr%C3%A9al%2C-QC-QC-H3A2R7/608324017/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
@@ -276,7 +296,7 @@
       "city": "Sainte-Anne-des-Plaines",
       "id": "206252",
       "url": "https://jobs.canadapost.ca/job/Sainte-Anne-des-Plaines-Adjoint-dans-un-bureau-de-poste-QC/609020517/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "until": "2026-12-31"
     },
@@ -284,10 +304,54 @@
       "category": "配送",
       "company": "加拿大邮政",
       "title": "邮递与包裹配送",
-      "city": "Montréal",
-      "id": "203113",
-      "url": "https://jobs.canadapost.ca/job/Montr%C3%A9al-Letter-Carrier-Delivery-Agent-on-call-QC/606228917/",
-      "checked": "2026-12-22",
+      "city": "Boucherville",
+      "id": "204686",
+      "url": "https://jobs.canadapost.ca/job/Boucherville-Facteur-Agent-de-livraison-QC/607687917/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "邮递与包裹配送",
+      "city": "Chambly",
+      "id": "204688",
+      "url": "https://jobs.canadapost.ca/job/Chambly-Letter-Carrier-Delivery-Agent-QC/607667217/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "邮递与包裹配送",
+      "city": "Beloeil",
+      "id": "204590",
+      "url": "https://jobs.canadapost.ca/job/Beloeil-Facteur-Agent-de-livraison-QC/607686317/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "城乡邮递员（替班）",
+      "city": "Boisbriand",
+      "id": "204595",
+      "url": "https://jobs.canadapost.ca/job/Boisbriand-Facteur-rural-et-suburbain-de-rel%C3%A8ve-en-disponibilit%C3%A9-QC/608413017/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "配送",
+      "company": "加拿大邮政",
+      "title": "城乡邮递员（替班）",
+      "city": "Sainte-Catherine",
+      "id": "201166",
+      "url": "https://jobs.canadapost.ca/job/Sainte-Catherine-Rural-and-Suburban-Mail-Carrier%2C-On-call-Relief-QC/604899717/",
+      "checked": "2026-12-23",
       "auto": true,
       "until": "2026-12-31"
     },
@@ -298,75 +362,20 @@
       "city": "Montréal",
       "id": "202185",
       "url": "https://jobs.canadapost.ca/job/Montr%C3%A9al-Supervisor%2C-Mail-Processing-Night-Shift-QC/604309717/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "配送",
       "company": "加拿大邮政",
-      "title": "城乡邮递员（替班）",
-      "city": "Sainte-Catherine",
-      "id": "201166",
-      "url": "https://jobs.canadapost.ca/job/Sainte-Catherine-Rural-and-Suburban-Mail-Carrier%2C-On-call-Relief-QC/604899717/",
-      "checked": "2026-12-22",
+      "title": "邮递与包裹配送",
+      "city": "Montréal",
+      "id": "203113",
+      "url": "https://jobs.canadapost.ca/job/Montr%C3%A9al-Facteur-Agent-de-livraison-sur-appel-QC/606228817/",
+      "checked": "2026-12-23",
       "auto": true,
       "until": "2026-12-31"
-    },
-    {
-      "category": "配送",
-      "company": "加拿大邮政",
-      "title": "城乡邮递员（替班）",
-      "city": "Laval",
-      "id": "203065",
-      "url": "https://jobs.canadapost.ca/job/Laval-Facteur-rural-et-suburbain-de-rel%C3%A8ve-en-disponibilit%C3%A9-fin-de-semaines-QC/606592517/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "配送",
-      "company": "加拿大邮政",
-      "title": "城乡邮递员（替班）",
-      "city": "Boisbriand",
-      "id": "204595",
-      "url": "https://jobs.canadapost.ca/job/Boisbriand-Facteur-rural-et-suburbain-de-rel%C3%A8ve-en-disponibilit%C3%A9-QC/608413017/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "配送",
-      "company": "加拿大邮政",
-      "title": "邮递与包裹配送",
-      "city": "Beloeil",
-      "id": "204590",
-      "url": "https://jobs.canadapost.ca/job/Beloeil-Letter-Carrier-Delivery-Agent-QC/607686217/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "配送",
-      "company": "加拿大邮政",
-      "title": "邮递与包裹配送",
-      "city": "Boucherville",
-      "id": "204686",
-      "url": "https://jobs.canadapost.ca/job/Boucherville-Facteur-Agent-de-livraison-QC/607687917/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "配送",
-      "company": "加拿大邮政",
-      "title": "邮递与包裹配送",
-      "city": "Chambly",
-      "id": "204688",
-      "url": "https://jobs.canadapost.ca/job/Chambly-Facteur-Agent-de-livraison-QC/607667117/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
     },
     {
       "category": "生产维修",
@@ -374,21 +383,10 @@
       "title": "仓库设备维护主管",
       "city": "Montréal",
       "id": "40595",
-      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Montr%C3%A9al-Responsable-maintenance-entrep%C3%B4t-QC/1458157333/",
-      "checked": "2026-12-22",
+      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Montr%C3%A9al-Responsable-maintenance-Entrep%C3%B4t-QC/1458157233/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "物流",
-      "company": "Molson Coors",
-      "title": "配送运营经理",
-      "city": "Longueuil",
-      "id": "40260",
-      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Longueuil-Gestionnaire-Distribution-et-orientation-client-QC/1452162233/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "物流",
@@ -397,117 +395,20 @@
       "city": "Longueuil",
       "id": "40259",
       "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Longueuil-Gestionnaire%2C-r%C3%A9partition-et-planification-du-transport-Qu%C3%A9bec-QC/1452180833/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
-      "category": "生产维修",
-      "company": "Purolator",
-      "title": "挂车维修技师",
-      "city": "Saint-Laurent",
-      "id": "1450681200",
-      "url": "https://careers.purolator.com/job/Saint-Laurent-M%C3%A9caniciens-de-remorques-Qu%C3%A9b-H4S-2E7/1450681200/",
-      "checked": "2026-12-22",
+      "category": "物流",
+      "company": "Molson Coors",
+      "title": "配送运营经理",
+      "city": "Longueuil",
+      "id": "40260",
+      "url": "https://jobs.molsoncoors.com/MolsonCoors_Canada/job/Longueuil-Gestionnaire-Distribution-et-orientation-client-QC/1452162133/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "H4S"
-    },
-    {
-      "category": "配送",
-      "company": "Purolator",
-      "title": "一级驾照货车司机",
-      "city": "Dorval",
-      "id": "1411956400",
-      "url": "https://careers.purolator.com/job/Dorval-Chauffeur_se-classe-1-%28local%29-Qu%C3%A9b-H9P-2R9/1411956400/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H9P"
-    },
-    {
-      "category": "配送",
-      "company": "Purolator",
-      "title": "配送兼装卸员",
-      "city": "Anjou",
-      "id": "1444297700",
-      "url": "https://careers.purolator.com/job/Anjou-Chauffeur-livreur-et-manutentionnaire-Qu%C3%A9b-H1J-2X9/1444297700/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H1J"
-    },
-    {
-      "category": "仓库",
-      "company": "Purolator",
-      "title": "分拣与搬运员（早班）",
-      "city": "Boucherville",
-      "id": "1451116200",
-      "url": "https://careers.purolator.com/job/Boucherville-Manutentionnaire-AM-Qu%C3%A9b-J4B-6H5/1451116200/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
-    },
-    {
-      "category": "仓库",
-      "company": "Purolator",
-      "title": "分拣与搬运员（早班）",
-      "city": "Boucherville",
-      "id": "1439781400",
-      "url": "https://careers.purolator.com/job/Boucherville-Manutentionnaire-AM-Qu%C3%A9b-J4B-6H5/1439781400/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
-    },
-    {
-      "category": "仓库",
-      "company": "Purolator",
-      "title": "分拣与搬运员（早班）",
-      "city": "Boucherville",
-      "id": "1443123100",
-      "url": "https://careers.purolator.com/job/Boucherville-Manutentionnaire-AM-Qu%C3%A9b-J4B-6H5/1443123100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
-    },
-    {
-      "category": "仓库",
-      "company": "Purolator",
-      "title": "分拣与搬运员（早班）",
-      "city": "Anjou",
-      "id": "1449449100",
-      "url": "https://careers.purolator.com/job/Anjou-Manutentionnaire-AM-Qu%C3%A9b-H1J-2X9/1449449100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H1J"
-    },
-    {
-      "category": "配送",
-      "company": "Purolator",
-      "title": "配送司机",
-      "city": "Saint-Laurent",
-      "id": "1455713400",
-      "url": "https://careers.purolator.com/job/Saint-Laurent-Courier-Utility-524-Qu%C3%A9b-H4R-2A7/1455713400/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4R"
-    },
-    {
-      "category": "仓库",
-      "company": "Purolator",
-      "title": "分拣与搬运员",
-      "city": "Saint-Laurent",
-      "id": "1455532500",
-      "url": "https://careers.purolator.com/job/Saint-Laurent-Sorter-AM-524-Qu%C3%A9b-H4R-2A7/1455532500/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4R"
+      "until": "2027-01-22"
     },
     {
       "category": "仓库",
@@ -516,9 +417,21 @@
       "city": "Saint-Laurent",
       "id": "1454030700",
       "url": "https://careers.purolator.com/job/Saint-Laurent-Sorter-AM-524-Qu%C3%A9b-H4R-2A7/1454030700/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
+      "area": "H4R"
+    },
+    {
+      "category": "配送",
+      "company": "Purolator",
+      "title": "调度员",
+      "city": "Saint-Laurent",
+      "id": "1446555800",
+      "url": "https://careers.purolator.com/job/Saint-Laurent-Agent-%C3%A0-la-r%C3%A9partition-Qu%C3%A9b-H4R-2A7/1446555800/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
       "area": "H4R"
     },
     {
@@ -528,10 +441,70 @@
       "city": "Saint-Laurent",
       "id": "1455715300",
       "url": "https://careers.purolator.com/job/Saint-Laurent-Sorter-PM-524-Qu%C3%A9b-H4R-2A7/1455715300/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H4R"
+    },
+    {
+      "category": "配送",
+      "company": "Purolator",
+      "title": "配送司机",
+      "city": "Saint-Laurent",
+      "id": "1455713400",
+      "url": "https://careers.purolator.com/job/Saint-Laurent-Courier-Utility-524-Qu%C3%A9b-H4R-2A7/1455713400/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H4R"
+    },
+    {
+      "category": "仓库",
+      "company": "Purolator",
+      "title": "分拣与搬运员",
+      "city": "Saint-Laurent",
+      "id": "1455532500",
+      "url": "https://careers.purolator.com/job/Saint-Laurent-Sorter-AM-524-Qu%C3%A9b-H4R-2A7/1455532500/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H4R"
+    },
+    {
+      "category": "配送",
+      "company": "Purolator",
+      "title": "配送兼装卸员",
+      "city": "Anjou",
+      "id": "1444297700",
+      "url": "https://careers.purolator.com/job/Anjou-Chauffeur-livreur-et-manutentionnaire-Qu%C3%A9b-H1J-2X9/1444297700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H1J"
+    },
+    {
+      "category": "仓库",
+      "company": "Purolator",
+      "title": "分拣与搬运员（早班）",
+      "city": "Anjou",
+      "id": "1449449100",
+      "url": "https://careers.purolator.com/job/Anjou-Manutentionnaire-AM-Qu%C3%A9b-H1J-2X9/1449449100/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H1J"
+    },
+    {
+      "category": "仓库",
+      "company": "Purolator",
+      "title": "分拣与搬运员（早班）",
+      "city": "Boucherville",
+      "id": "1439781400",
+      "url": "https://careers.purolator.com/job/Boucherville-Manutentionnaire-AM-Qu%C3%A9b-J4B-6H5/1439781400/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "J4B"
     },
     {
       "category": "配送",
@@ -540,22 +513,46 @@
       "city": "Boucherville",
       "id": "1437904600",
       "url": "https://careers.purolator.com/job/Boucherville-Aide-au-conducteur-Qu%C3%A9b-J4B-6H5/1437904600/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J4B"
     },
     {
       "category": "仓库",
       "company": "Purolator",
       "title": "分拣与搬运员（早班）",
-      "city": "Candiac",
-      "id": "1452966100",
-      "url": "https://careers.purolator.com/job/Candiac-Manutentionnaire-AM-Qu%C3%A9b-J5R-0A1/1452966100/",
-      "checked": "2026-12-22",
+      "city": "Boucherville",
+      "id": "1443123100",
+      "url": "https://careers.purolator.com/job/Boucherville-Manutentionnaire-AM-Qu%C3%A9b-J4B-6H5/1443123100/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "J5R"
+      "until": "2027-01-22",
+      "area": "J4B"
+    },
+    {
+      "category": "仓库",
+      "company": "Purolator",
+      "title": "分拣与搬运员（早班）",
+      "city": "Boucherville",
+      "id": "1451116200",
+      "url": "https://careers.purolator.com/job/Boucherville-Manutentionnaire-AM-Qu%C3%A9b-J4B-6H5/1451116200/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "J4B"
+    },
+    {
+      "category": "生产维修",
+      "company": "Purolator",
+      "title": "挂车维修技师",
+      "city": "Saint-Laurent",
+      "id": "1450681200",
+      "url": "https://careers.purolator.com/job/Saint-Laurent-M%C3%A9caniciens-de-remorques-Qu%C3%A9b-H4S-2E7/1450681200/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H4S"
     },
     {
       "category": "仓库",
@@ -564,22 +561,22 @@
       "city": "Candiac",
       "id": "1452966200",
       "url": "https://careers.purolator.com/job/Candiac-Sorter-AM-Queb-J5R-0A1/1452966200/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J5R"
     },
     {
-      "category": "配送",
+      "category": "仓库",
       "company": "Purolator",
-      "title": "调度员",
-      "city": "Saint-Laurent",
-      "id": "1446555800",
-      "url": "https://careers.purolator.com/job/Saint-Laurent-Agent-%C3%A0-la-r%C3%A9partition-Qu%C3%A9b-H4R-2A7/1446555800/",
-      "checked": "2026-12-22",
+      "title": "分拣与搬运员（早班）",
+      "city": "Candiac",
+      "id": "1452966100",
+      "url": "https://careers.purolator.com/job/Candiac-Manutentionnaire-AM-Qu%C3%A9b-J5R-0A1/1452966100/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "H4R"
+      "until": "2027-01-22",
+      "area": "J5R"
     },
     {
       "category": "仓库",
@@ -588,57 +585,22 @@
       "city": "Laval",
       "id": "1429232500",
       "url": "https://careers.purolator.com/job/Laval-Gestionnaire-des-op%C3%A9rations-de-manutention-Qu%C3%A9b-H7L-5V1/1429232500/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H7L"
     },
     {
-      "category": "生产维修",
-      "company": "Cintas",
-      "title": "地垫生产员",
-      "city": "Montréal",
-      "id": "236366",
-      "url": "https://careers.cintas.com/job/Montreal-Production-Associate-Mat-Roller-3rd-Shift-QC-H1Z-4J3/1435732400/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H1Z"
-    },
-    {
       "category": "配送",
-      "company": "Cintas",
-      "title": "线路服务代表",
-      "city": "Boucherville",
-      "id": "241951",
-      "url": "https://careers.cintas.com/job/Boucherville-Route-Service-Representative-QC-J4B5-H3/1455259100/",
-      "checked": "2026-12-22",
+      "company": "Purolator",
+      "title": "一级驾照货车司机",
+      "city": "Dorval",
+      "id": "1411956400",
+      "url": "https://careers.purolator.com/job/Dorval-Chauffeur_se-classe-1-%28local%29-Qu%C3%A9b-H9P-2R9/1411956400/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "Cintas",
-      "title": "地垫生产员",
-      "city": "Boucherville",
-      "id": "239142",
-      "url": "https://careers.cintas.com/job/Boucherville-Production-Associate-Mat-Roller-QC-J4B-5H3/1442787100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
-    },
-    {
-      "category": "配送",
-      "company": "Cintas",
-      "title": "线路服务代表",
-      "city": "Boucherville",
-      "id": "240543",
-      "url": "https://careers.cintas.com/job/Boucherville-Route-Service-Representative-QC-J4B-5H3/1448914200/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
+      "until": "2027-01-22",
+      "area": "H9P"
     },
     {
       "category": "配送",
@@ -647,9 +609,9 @@
       "city": "Montréal",
       "id": "243240",
       "url": "https://careers.cintas.com/job/Montreal-Route-Service-Representative-%284-Day-Workweek%29-QC-H1Z-4J3/1459662500/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H1Z"
     },
     {
@@ -659,9 +621,21 @@
       "city": "Montréal",
       "id": "243241",
       "url": "https://careers.cintas.com/job/Montreal-Warehouse-Associate-LoaderUnloader-2nd-Shift-QC-H1Z-4J3/1458893500/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
+      "area": "H1Z"
+    },
+    {
+      "category": "生产维修",
+      "company": "Cintas",
+      "title": "地垫生产员",
+      "city": "Montréal",
+      "id": "236366",
+      "url": "https://careers.cintas.com/job/Montreal-Production-Associate-Mat-Roller-3rd-Shift-QC-H1Z-4J3/1435732400/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
       "area": "H1Z"
     },
     {
@@ -671,46 +645,10 @@
       "city": "Montréal",
       "id": "241178",
       "url": "https://careers.cintas.com/job/Montreal-Route-Service-Representative-%284-Day-Workweek%29-QC-H1Z-4J3/1452582700/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H1Z"
-    },
-    {
-      "category": "生产维修",
-      "company": "Cintas",
-      "title": "服装分级生产员",
-      "city": "Boucherville",
-      "id": "243078",
-      "url": "https://careers.cintas.com/job/Boucherville-Op%C3%A9rateur-de-production-gradeur-de-v%C3%AAtements-QC-J4B-5H3/1458085400/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
-    },
-    {
-      "category": "配送",
-      "company": "Cintas",
-      "title": "线路服务代表",
-      "city": "Montréal",
-      "id": "243238",
-      "url": "https://careers.cintas.com/job/Montreal-Route-Service-Representative-%284-Day-Workweek%29-QC-H1Z-4J3/1459661300/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H1Z"
-    },
-    {
-      "category": "行政",
-      "company": "Cintas",
-      "title": "行政支持专员",
-      "city": "Boucherville",
-      "id": "242358",
-      "url": "https://careers.cintas.com/job/Boucherville-Office-Support-Professional-QC-J4B-5H3/1456760000/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "J4B"
     },
     {
       "category": "行政",
@@ -719,9 +657,44 @@
       "city": "Boucherville",
       "id": "238706",
       "url": "https://careers.cintas.com/job/Boucherville-Administrative-Support-Professional-QC-J4B-5H3/1441463800/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
+      "area": "J4B"
+    },
+    {
+      "category": "生产维修",
+      "company": "Cintas",
+      "title": "地垫生产员",
+      "city": "Boucherville",
+      "id": "239142",
+      "url": "https://careers.cintas.com/job/Boucherville-Production-Associate-Mat-Roller-QC-J4B-5H3/1442787100/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "J4B"
+    },
+    {
+      "category": "配送",
+      "company": "Cintas",
+      "title": "线路服务代表",
+      "city": "Boucherville",
+      "id": "241951",
+      "url": "https://careers.cintas.com/job/Boucherville-Repr%C3%A9sentant-de-service-et-vente-QC-J4B5-H3/1455259000/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "行政",
+      "company": "Cintas",
+      "title": "行政支持专员",
+      "city": "Boucherville",
+      "id": "242358",
+      "url": "https://careers.cintas.com/job/Boucherville-Office-Support-Professional-QC-J4B-5H3/1456760000/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
       "area": "J4B"
     },
     {
@@ -731,9 +704,9 @@
       "city": "Boucherville",
       "id": "243405",
       "url": "https://careers.cintas.com/job/Boucherville-Accounts-Receivable-Representative-QC-J4B-5H3/1459601300/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J4B"
     },
     {
@@ -743,9 +716,33 @@
       "city": "Boucherville",
       "id": "243443",
       "url": "https://careers.cintas.com/job/Boucherville-Accounts-Receivable-Representative-QC-J4B-5H3/1459820800/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
+      "area": "J4B"
+    },
+    {
+      "category": "生产维修",
+      "company": "Cintas",
+      "title": "服装分级生产员",
+      "city": "Boucherville",
+      "id": "243078",
+      "url": "https://careers.cintas.com/job/Boucherville-Op%C3%A9rateur-de-production-gradeur-de-v%C3%AAtements-QC-J4B-5H3/1458085400/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "J4B"
+    },
+    {
+      "category": "配送",
+      "company": "Cintas",
+      "title": "线路服务代表",
+      "city": "Boucherville",
+      "id": "240543",
+      "url": "https://careers.cintas.com/job/Boucherville-Repr%C3%A9sentant-de-service-et-vente-QC-J4B-5H3/1448914100/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
       "area": "J4B"
     },
     {
@@ -755,9 +752,9 @@
       "city": "Montréal",
       "id": "299334",
       "url": "https://jobs.sephora.com/Canada/job/Montreal-Membre-du-personnel-saisonnier-QC-H7X-4C9/1376628855/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H7X"
     },
     {
@@ -767,9 +764,9 @@
       "city": "Boucherville",
       "id": "299804",
       "url": "https://jobs.sephora.com/Canada/job/Boucherville-ConseillerConseill%C3%A8re-beaut%C3%A9-Temps-partiel-QC-J4B-5E4/1377844255/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J4B"
     },
     {
@@ -779,9 +776,9 @@
       "city": "Repentigny",
       "id": "300600",
       "url": "https://jobs.sephora.com/Canada/job/Repentigny-Chef-d'%C3%A9quipe-des-op%C3%A9rations-QC-J6A-5N4/1380014155/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J6A"
     },
     {
@@ -791,46 +788,10 @@
       "city": "Repentigny",
       "id": "300601",
       "url": "https://jobs.sephora.com/Canada/job/Repentigny-Chef-d'%C3%A9quipe-exp%C3%A9rience-client-QC-J6A-5N4/1380014255/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J6A"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "美妆顾问（兼职）",
-      "city": "Laval",
-      "id": "299617",
-      "url": "https://jobs.sephora.com/Canada/job/Laval-ConseillerConseill%C3%A8re-beaut%C3%A9-Temps-partiel-QC-H7T-1C8/1377348355/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H7T"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "美妆顾问（兼职）",
-      "city": "Montréal",
-      "id": "300389",
-      "url": "https://jobs.sephora.com/Canada/job/Montreal-ConseillerConseill%C3%A8re-beaut%C3%A9-services-payants-Temps-partiel-QC-H4P-2N2/1380174755/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4P"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "美妆顾问",
-      "city": "Laval",
-      "id": "299750",
-      "url": "https://jobs.sephora.com/Canada/job/Laval-ConseillerConseill%C3%A8re-beaut%C3%A9-Horaire-souple-QC-H7T-1C8/1377668555/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H7T"
     },
     {
       "category": "零售",
@@ -839,58 +800,10 @@
       "city": "Laval",
       "id": "299748",
       "url": "https://jobs.sephora.com/Canada/job/Laval-Consultant-Consultante-en-operations%C2%A0Temps-partiel-QC-H7T-1C8/1377666955/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H7T"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "门店服务组长",
-      "city": "Pointe-Claire",
-      "id": "299828",
-      "url": "https://jobs.sephora.com/Canada/job/Pointe-Claire-Chef-d'%C3%A9quipe-des-services%2C-magasin-QC-H9R-1C4/1377865655/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H9R"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "美妆顾问",
-      "city": "Montréal",
-      "id": "299711",
-      "url": "https://jobs.sephora.com/Canada/job/Montreal-ConseillerConseill%C3%A8re-beaut%C3%A9-Temps-plein-QC-H3B-5K4/1377553255/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H3B"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "香氛专员",
-      "city": "Montréal",
-      "id": "1377678555",
-      "url": "https://jobs.sephora.com/Canada/job/Montreal-Sp%C3%A9cialiste-Fragrance-Luxe-Temps-Plein-QC-H3B-5K4/1377678555/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H3B"
-    },
-    {
-      "category": "零售",
-      "company": "Sephora",
-      "title": "顾客体验组长",
-      "city": "Montréal",
-      "id": "299826",
-      "url": "https://jobs.sephora.com/Canada/job/Montreal-Chef-d'%C3%A9quipe-exp%C3%A9rience-client-QC-H3B-5K4/1377864555/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H3B"
     },
     {
       "category": "零售",
@@ -899,10 +812,46 @@
       "city": "Montréal",
       "id": "281327",
       "url": "https://jobs.sephora.com/Canada/job/Montreal-ConseillerConseill%C3%A8re-beaut%C3%A9-Temps-partiel-QC-H3B-5K4/1338205255/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H3B"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "门店服务组长",
+      "city": "Pointe-Claire",
+      "id": "299828",
+      "url": "https://jobs.sephora.com/Canada/job/Pointe-Claire-Chef-d'%C3%A9quipe-des-services%2C-magasin-QC-H9R-1C4/1377865655/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H9R"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "香氛专员",
+      "city": "Montréal",
+      "id": "1377678555",
+      "url": "https://jobs.sephora.com/Canada/job/Montreal-Sp%C3%A9cialiste-Fragrance-Luxe-Temps-Plein-QC-H3B-5K4/1377678555/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H3B"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "美妆顾问（兼职）",
+      "city": "Laval",
+      "id": "299617",
+      "url": "https://jobs.sephora.com/Canada/job/Laval-ConseillerConseill%C3%A8re-beaut%C3%A9-Temps-partiel-QC-H7T-1C8/1377348355/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H7T"
     },
     {
       "category": "零售",
@@ -911,9 +860,9 @@
       "city": "Brossard",
       "id": "293117",
       "url": "https://jobs.sephora.com/Canada/job/Brossard-ConseillerConseill%C3%A8re-beaut%C3%A9-Horaire-souple-QC-J4Y-0L1/1363598155/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J4Y"
     },
     {
@@ -923,9 +872,57 @@
       "city": "Montréal",
       "id": "296069",
       "url": "https://jobs.sephora.com/Canada/job/Montreal-Chef-d'%C3%A9quipe-des-services%2C-magasin-QC-H3B-5K4/1368664855/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
+      "area": "H3B"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "美妆顾问",
+      "city": "Montréal",
+      "id": "299711",
+      "url": "https://jobs.sephora.com/Canada/job/Montreal-ConseillerConseill%C3%A8re-beaut%C3%A9-Temps-plein-QC-H3B-5K4/1377553255/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H3B"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "美妆顾问",
+      "city": "Laval",
+      "id": "299750",
+      "url": "https://jobs.sephora.com/Canada/job/Laval-ConseillerConseill%C3%A8re-beaut%C3%A9-Horaire-souple-QC-H7T-1C8/1377668555/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H7T"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "美妆顾问（兼职）",
+      "city": "Montréal",
+      "id": "300389",
+      "url": "https://jobs.sephora.com/Canada/job/Montreal-ConseillerConseill%C3%A8re-beaut%C3%A9-services-payants-Temps-partiel-QC-H4P-2N2/1380174755/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H4P"
+    },
+    {
+      "category": "零售",
+      "company": "Sephora",
+      "title": "顾客体验组长",
+      "city": "Montréal",
+      "id": "299826",
+      "url": "https://jobs.sephora.com/Canada/job/Montreal-Chef-d'%C3%A9quipe-exp%C3%A9rience-client-QC-H3B-5K4/1377864555/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
       "area": "H3B"
     },
     {
@@ -934,32 +931,10 @@
       "title": "门店销售顾问",
       "city": "LaSalle",
       "id": "342661",
-      "url": "https://jobs.rogers.com/job/Lasalle-Sp%C3%A9cialiste-des-Ventes-Carrefour-Angrignon-QC/1452320100/",
-      "checked": "2026-12-22",
+      "url": "https://jobs.rogers.com/job/Lasalle-Sales-Associate-Carrefour-Angrignon-QC/1452320200/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "物流",
-      "company": "Rogers",
-      "title": "物流协调员",
-      "city": "Montréal",
-      "id": "343865",
-      "url": "https://jobs.rogers.com/job/Montreal-Coordonnateur%28trice%29-logistique-R%C3%A9seaux-d'acc%C3%A8s-Atlantique-QC/1455769600/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "零售",
-      "company": "Rogers",
-      "title": "店长",
-      "city": "Brossard",
-      "id": "345943",
-      "url": "https://jobs.rogers.com/job/Brossard-Gestionnaire-de-magasin-Fido-Mail-Champlain-QC/1457593100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "零售",
@@ -968,20 +943,31 @@
       "city": "Mont-Royal",
       "id": "343783",
       "url": "https://jobs.rogers.com/job/Mont-Royal-Gestionnaire-de-Magasin-centre-Rockland-QC/1430592400/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "零售",
-      "company": "Bell",
-      "title": "门店销售顾问",
-      "city": "Saint-Bruno-de-Montarville",
-      "id": "433941",
-      "url": "https://jobs.bce.ca/bell/job/Saint-Bruno-de-Montarville-Retail-Sales-Associate%2C-Promenades-Saint-Bruno-QC/1459495500/",
-      "checked": "2026-12-22",
+      "company": "Rogers",
+      "title": "店长",
+      "city": "Brossard",
+      "id": "345943",
+      "url": "https://jobs.rogers.com/job/Brossard-Gestionnaire-de-magasin-Fido-Mail-Champlain-QC/1457593100/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "物流",
+      "company": "Rogers",
+      "title": "物流协调员",
+      "city": "Montréal",
+      "id": "343865",
+      "url": "https://jobs.rogers.com/job/Montreal-Logistic-Coordinator-QC/1455769700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
@@ -990,9 +976,20 @@
       "city": "Montréal",
       "id": "433484",
       "url": "https://jobs.bce.ca/bell/job/Montreal-Account-Service-Coordinator%2C-Bell-Mobility-QC/1459481000/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "零售",
+      "company": "Bell",
+      "title": "门店销售顾问",
+      "city": "Saint-Bruno-de-Montarville",
+      "id": "433941",
+      "url": "https://jobs.bce.ca/bell/job/Saint-Bruno-de-Montarville-Repr%C3%A9sentant-vente-au-d%C3%A9tail%2C-Promenades-Saint-Bruno-QC/1459495600/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "零售",
@@ -1000,46 +997,22 @@
       "title": "门店销售顾问",
       "city": "Laval",
       "id": "433962",
-      "url": "https://jobs.bce.ca/Best-Buy-Express/job/Laval-Repr%C3%A9sentant-vente-au-d%C3%A9tail%2C-Carrefour-Laval-QC/1460250900/",
-      "checked": "2026-12-22",
+      "url": "https://jobs.bce.ca/Best-Buy-Express/job/Laval-Retail-Sales-Associate%2C-Carrefour-Laval-QC/1460250800/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "零售",
       "company": "EssilorLuxottica",
       "title": "门店销售顾问",
-      "city": "Saint-Bruno",
-      "id": "958565",
-      "url": "https://careers.essilorluxottica.com/job/Saint-Bruno-Sales-Associate-QC-J3V-5K1/1465114133/",
-      "checked": "2026-12-22",
+      "city": "Montréal",
+      "id": "957228",
+      "url": "https://careers.essilorluxottica.com/job/Montreal-Sales-Associate-QC-H3B-4G5/1461550733/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "J3V"
-    },
-    {
-      "category": "仓库",
-      "company": "EssilorLuxottica",
-      "title": "配送中心组长",
-      "city": "Saint-Laurent",
-      "id": "959348",
-      "url": "https://careers.essilorluxottica.com/job/Saint-Laurent-Team-Lead-Distribution-QC-H4N-1W2/1467935333/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4N"
-    },
-    {
-      "category": "仓库",
-      "company": "EssilorLuxottica",
-      "title": "配送中心组长",
-      "city": "Saint-Laurent",
-      "id": "959344",
-      "url": "https://careers.essilorluxottica.com/job/Saint-Laurent-Team-Lead-Distribution-QC-H4N-1W2/1467934133/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4N"
+      "until": "2027-01-22",
+      "area": "H3B"
     },
     {
       "category": "零售",
@@ -1048,22 +1021,34 @@
       "city": "Mirabel",
       "id": "959020",
       "url": "https://careers.essilorluxottica.com/job/Mirabel-Sales-Associate-QC-J7J-0T1/1465250533/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J7J"
+    },
+    {
+      "category": "仓库",
+      "company": "EssilorLuxottica",
+      "title": "配送中心组长",
+      "city": "Saint-Laurent",
+      "id": "959344",
+      "url": "https://careers.essilorluxottica.com/job/Saint-Laurent-Team-Lead-Distribution-QC-H4N-1W2/1467934133/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H4N"
     },
     {
       "category": "零售",
       "company": "EssilorLuxottica",
-      "title": "持证配镜师",
-      "city": "Pointe-Claire",
-      "id": "936707",
-      "url": "https://careers.essilorluxottica.com/job/Pointe-Claire-Opticien-Agree-Pt_-Claire%2C-QC-LensCrafters-QC-H9R-5J2/1416963933/",
-      "checked": "2026-12-22",
+      "title": "门店销售顾问",
+      "city": "Dorval",
+      "id": "954805",
+      "url": "https://careers.essilorluxottica.com/job/Dorval-Sales-Associate-QC-H4Y-1H1/1456210733/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "H9R"
+      "until": "2027-01-22",
+      "area": "H4Y"
     },
     {
       "category": "零售",
@@ -1071,23 +1056,11 @@
       "title": "眼镜服务顾问",
       "city": "Montréal",
       "id": "953406",
-      "url": "https://careers.essilorluxottica.com/job/Montreal-EyeCare-Advisor-QC-H3B-4G5/1454061133/",
-      "checked": "2026-12-22",
+      "url": "https://careers.essilorluxottica.com/job/Montreal-EyeCare-Advisor-QC-H3B-4G5/1454061033/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H3B"
-    },
-    {
-      "category": "零售",
-      "company": "EssilorLuxottica",
-      "title": "门店销售顾问",
-      "city": "Montréal",
-      "id": "951601",
-      "url": "https://careers.essilorluxottica.com/job/Montreal-Sales-Associate-QC-H4P-1Z8/1450937833/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4P"
     },
     {
       "category": "零售",
@@ -1096,9 +1069,33 @@
       "city": "Montréal",
       "id": "954264",
       "url": "https://careers.essilorluxottica.com/job/Montreal-Sales-Associate-QC-H3B-1B9/1455393033/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
+      "area": "H3B"
+    },
+    {
+      "category": "零售",
+      "company": "EssilorLuxottica",
+      "title": "持证配镜师",
+      "city": "Pointe-Claire",
+      "id": "936707",
+      "url": "https://careers.essilorluxottica.com/job/Pointe-Claire-Opticien-Agree-Pt_-Claire%2C-QC-LensCrafters-QC-H9R-5J2/1416963933/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H9R"
+    },
+    {
+      "category": "零售",
+      "company": "EssilorLuxottica",
+      "title": "持证配镜师",
+      "city": "Montréal",
+      "id": "948183",
+      "url": "https://careers.essilorluxottica.com/job/Montreal-Opticien-Agree-Montreal%2C-QC-LensCrafters-QC-H3B-1B9/1444378033/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
       "area": "H3B"
     },
     {
@@ -1108,46 +1105,22 @@
       "city": "Anjou",
       "id": "940383",
       "url": "https://careers.essilorluxottica.com/job/Anjou-Opticien-agr%C3%A9%C3%A9-Anjou%2C-QC-LensCrafters-QC-H1M-1W9/1425750633/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H1M"
     },
     {
       "category": "零售",
       "company": "EssilorLuxottica",
       "title": "门店销售顾问",
-      "city": "Montréal",
-      "id": "957209",
-      "url": "https://careers.essilorluxottica.com/job/Montreal-Sales-Associate-QC-H4P-1Z8/1460844033/",
-      "checked": "2026-12-22",
+      "city": "Saint-Bruno",
+      "id": "958565",
+      "url": "https://careers.essilorluxottica.com/job/Saint-Bruno-Sales-Associate-QC-J3V-5K1/1465114133/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "H4P"
-    },
-    {
-      "category": "零售",
-      "company": "EssilorLuxottica",
-      "title": "门店销售顾问",
-      "city": "Dorval",
-      "id": "954805",
-      "url": "https://careers.essilorluxottica.com/job/Dorval-Sales-Associate-QC-H4Y-1H1/1456210733/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H4Y"
-    },
-    {
-      "category": "零售",
-      "company": "EssilorLuxottica",
-      "title": "门店销售顾问",
-      "city": "Montréal",
-      "id": "957228",
-      "url": "https://careers.essilorluxottica.com/job/Montreal-Sales-Associate-QC-H3B-4G5/1461550633/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H3B"
+      "until": "2027-01-22",
+      "area": "J3V"
     },
     {
       "category": "零售",
@@ -1156,34 +1129,10 @@
       "city": "Saint-Bruno",
       "id": "956899",
       "url": "https://careers.essilorluxottica.com/job/Saint-Bruno-Sales-Associate-QC-J3V-5J5/1462350633/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J3V"
-    },
-    {
-      "category": "零售",
-      "company": "EssilorLuxottica",
-      "title": "门店销售顾问",
-      "city": "Anjou",
-      "id": "959847",
-      "url": "https://careers.essilorluxottica.com/job/Anjou-Sales-Associate-QC-H1M-1W9/1467975333/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H1M"
-    },
-    {
-      "category": "零售",
-      "company": "EssilorLuxottica",
-      "title": "持证配镜师",
-      "city": "Montréal",
-      "id": "948183",
-      "url": "https://careers.essilorluxottica.com/job/Montreal-Opticien-Agree-Montreal%2C-QC-LensCrafters-QC-H3B-1B9/1444378033/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
-      "area": "H3B"
     },
     {
       "category": "零售",
@@ -1192,142 +1141,56 @@
       "city": "Laval",
       "id": "956852",
       "url": "https://careers.essilorluxottica.com/job/Laval-Opticien-Agree-Laval%2C-QC-LensCrafters-QC-H7T-1C8/1459899433/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H7T"
     },
     {
-      "category": "行政",
-      "company": "GardaWorld",
-      "title": "薪资事务专员",
-      "city": "Montréal",
-      "id": "1458065100",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Techniciens%28nes%29-%C3%A0-la-paie-Qu%C3%A9b/1458065100/",
-      "checked": "2026-12-22",
+      "category": "零售",
+      "company": "EssilorLuxottica",
+      "title": "门店销售顾问",
+      "city": "Anjou",
+      "id": "959847",
+      "url": "https://careers.essilorluxottica.com/job/Anjou-Sales-Associate-QC-H1M-1W9/1467975333/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22",
+      "area": "H1M"
+    },
+    {
+      "category": "仓库",
+      "company": "EssilorLuxottica",
+      "title": "配送中心组长",
+      "city": "Saint-Laurent",
+      "id": "959348",
+      "url": "https://careers.essilorluxottica.com/job/Saint-Laurent-Team-Lead-Distribution-QC-H4N-1W2/1467935333/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H4N"
     },
     {
       "category": "安保",
       "company": "GardaWorld",
       "title": "保安员",
       "city": "Montréal",
-      "id": "1459110500",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-Charles-River-Qu%C3%A9b/1459110500/",
-      "checked": "2026-12-22",
+      "id": "1460037500",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent-de-s%C3%A9curit%C3%A9-Purolator-r%C3%A9serviste-247-Qu%C3%A9b/1460037500/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "安保",
       "company": "GardaWorld",
       "title": "保安员",
-      "city": "Montréal",
-      "id": "1424533500",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-polyvalent%28e%29-Qu%C3%A9b/1424533500/",
-      "checked": "2026-12-22",
+      "city": "Chambly",
+      "id": "1436362000",
+      "url": "https://jobs.garda.com/job/Chambly-Agent%28e%29-de-S%C3%A9curit%C3%A9-Chambly-Fin-De-Semaine-Nuit-Qu%C3%A9b/1436362000/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "行政",
-      "company": "GardaWorld",
-      "title": "档案管理员",
-      "city": "Montréal",
-      "id": "1426087000",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Pr%C3%A9pos%C3%A9e-aux-archives-Qu%C3%A9b/1426087000/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Laval",
-      "id": "1419670500",
-      "url": "https://jobs.garda.com/job/Laval-Agent%28e%29-de-s%C3%A9curit%C3%A9-Rive-Nord-Qu%C3%A9b/1419670500/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Montréal",
-      "id": "1457362600",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9r%C3%A9partiteur%28trice%29-FDS-nuit-%28MTL%29-Qu%C3%A9b/1457362600/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "登机前安检员",
-      "city": "Montréal",
-      "id": "1452767200",
-      "url": "https://jobs.garda.com/job/Montreal-Agent%28e%29-de-contr%C3%B4le-pr%C3%A9embarquement-Qu%C3%A9b/1452767200/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Mirabel",
-      "id": "1422420000",
-      "url": "https://jobs.garda.com/job/Mirabel-Agent%28e%29-de-s%C3%A9curit%C3%A9-Accueil-et-service-%C3%A0-la-client%C3%A8le-Airbus-Mirabel-Qu%C3%A9b/1422420000/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "安保主管",
-      "city": "Montréal",
-      "id": "1438956300",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Chef-d'%C3%A9quipe-de-s%C3%A9curit%C3%A9-Secteur-corporatif-Fin-de-semaine%2C-jour-Qu%C3%A9b/1438956300/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "GardaWorld",
-      "title": "重型车辆维修技师",
-      "city": "Montréal",
-      "id": "1438803200",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-M%C3%A9canicien%2C-v%C3%A9hicules-lourds-Qu%C3%A9b/1438803200/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Brossard",
-      "id": "1458922700",
-      "url": "https://jobs.garda.com/job/Brossard-Agent%28e%29-de-s%C3%A9curit%C3%A9-Quartier-DIX30-Brossard-Qu%C3%A9b/1458922700/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Montréal",
-      "id": "1427259400",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-Google-Centre-ville-de-Montr%C3%A9al-Qu%C3%A9b/1427259400/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "安保",
@@ -1336,86 +1199,9 @@
       "city": "Montréal",
       "id": "765319100",
       "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent-de-s%C3%A9curit%C3%A9-exp%C3%A9riment%C3%A9-S%C3%A9curit%C3%A9-consulaire-et-diplomatique-Qu%C3%A9b/765319100/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Montréal",
-      "id": "1451947700",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent-de-s%C3%BBret%C3%A9-247-et-poste-fixe-samedi-de-6ham-11ham-Montr%C3%A9al-Qu%C3%A9b/1451947700/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "防损专员",
-      "city": "Brossard",
-      "id": "1459716300",
-      "url": "https://jobs.garda.com/job/Brossard-Agent-de-pr%C3%A9vention-des-pertes-Rive-Sud-Qu%C3%A9b/1459716300/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Montréal",
-      "id": "1457554300",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent-de-s%C3%A9curit%C3%A9-Patrouille-Garda-Montr%C3%A9al-Horaires-de-fins-de-semaine-Qu%C3%A9b/1457554300/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "防损专员",
-      "city": "Laval",
-      "id": "1399490600",
-      "url": "https://jobs.garda.com/job/Laval-Agent-de-pr%C3%A9vention-des-pertes-Montr%C3%A9al-Qu%C3%A9b/1399490600/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "登机前安检员",
-      "city": "Montréal",
-      "id": "1452767100",
-      "url": "https://jobs.garda.com/job/Montreal-Pre-Board-Screening-Officer-Queb/1452767100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Montréal",
-      "id": "1427109300",
-      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-Gare-Centrale-Qu%C3%A9b/1427109300/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "安保",
-      "company": "GardaWorld",
-      "title": "保安员",
-      "city": "Dorval",
-      "id": "1395938200",
-      "url": "https://jobs.garda.com/job/Dorval-Agent-de-s%C3%A9curit%C3%A9-YUL-Patrouille-%C3%A0-Pied-Qu%C3%A9b/1395938200/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "安保",
@@ -1424,20 +1210,119 @@
       "city": "Montréal",
       "id": "1443416200",
       "url": "https://jobs.garda.com/job/Montr%C3%A9al-Superviseur-de-s%C3%A9curit%C3%A9-Complexe-Desjardins-Week-end-de-nuit-Qu%C3%A9b/1443416200/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Laval",
+      "id": "1419670500",
+      "url": "https://jobs.garda.com/job/Laval-Agent%28e%29-de-s%C3%A9curit%C3%A9-Rive-Nord-Qu%C3%A9b/1419670500/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Mirabel",
+      "id": "1422420000",
+      "url": "https://jobs.garda.com/job/Mirabel-Agent%28e%29-de-s%C3%A9curit%C3%A9-Accueil-et-service-%C3%A0-la-client%C3%A8le-Airbus-Mirabel-Qu%C3%A9b/1422420000/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "行政",
+      "company": "GardaWorld",
+      "title": "档案管理员",
+      "city": "Montréal",
+      "id": "1426087000",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Pr%C3%A9pos%C3%A9e-aux-archives-Qu%C3%A9b/1426087000/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1427259400",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-Google-Centre-ville-de-Montr%C3%A9al-Qu%C3%A9b/1427259400/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1424533500",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-polyvalent%28e%29-Qu%C3%A9b/1424533500/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "安保主管",
+      "city": "Montréal",
+      "id": "1438956300",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Chef-d'%C3%A9quipe-de-s%C3%A9curit%C3%A9-Secteur-corporatif-Fin-de-semaine%2C-jour-Qu%C3%A9b/1438956300/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "生产维修",
+      "company": "GardaWorld",
+      "title": "重型车辆维修技师",
+      "city": "Montréal",
+      "id": "1438803200",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-M%C3%A9canicien%2C-v%C3%A9hicules-lourds-Qu%C3%A9b/1438803200/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1451947700",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent-de-s%C3%BBret%C3%A9-247-et-poste-fixe-samedi-de-6ham-11ham-Montr%C3%A9al-Qu%C3%A9b/1451947700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "安保",
       "company": "GardaWorld",
       "title": "登机前安检员",
-      "city": "Dorval",
-      "id": "1452874200",
-      "url": "https://jobs.garda.com/job/Dorval-Agent%28e%29-de-contr%C3%B4le-pr%C3%A9embarquement-Qu%C3%A9b/1452874200/",
-      "checked": "2026-12-22",
+      "city": "Montréal",
+      "id": "1452767100",
+      "url": "https://jobs.garda.com/job/Montreal-Pre-Board-Screening-Officer-Queb/1452767100/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "防损专员",
+      "city": "Brossard",
+      "id": "1459716300",
+      "url": "https://jobs.garda.com/job/Brossard-Agent-de-pr%C3%A9vention-des-pertes-Rive-Sud-Qu%C3%A9b/1459716300/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "安保",
@@ -1446,9 +1331,131 @@
       "city": "Dorval",
       "id": "1452874100",
       "url": "https://jobs.garda.com/job/Dorval-Pre-Board-Screening-Officer-Queb/1452874100/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "登机前安检员",
+      "city": "Dorval",
+      "id": "1452874200",
+      "url": "https://jobs.garda.com/job/Dorval-Agent%28e%29-de-contr%C3%B4le-pr%C3%A9embarquement-Qu%C3%A9b/1452874200/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "登机前安检员",
+      "city": "Montréal",
+      "id": "1452767200",
+      "url": "https://jobs.garda.com/job/Montreal-Agent%28e%29-de-contr%C3%B4le-pr%C3%A9embarquement-Qu%C3%A9b/1452767200/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1457554300",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent-de-s%C3%A9curit%C3%A9-Patrouille-Garda-Montr%C3%A9al-Horaires-de-fins-de-semaine-Qu%C3%A9b/1457554300/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1457362600",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9r%C3%A9partiteur%28trice%29-FDS-nuit-%28MTL%29-Qu%C3%A9b/1457362600/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "防损专员",
+      "city": "Laval",
+      "id": "1399490600",
+      "url": "https://jobs.garda.com/job/Laval-Agent-de-pr%C3%A9vention-des-pertes-Montr%C3%A9al-Qu%C3%A9b/1399490600/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Dorval",
+      "id": "1395938200",
+      "url": "https://jobs.garda.com/job/Dorval-Agent-de-s%C3%A9curit%C3%A9-YUL-Patrouille-%C3%A0-Pied-Qu%C3%A9b/1395938200/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1459110500",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-Charles-River-Qu%C3%A9b/1459110500/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Brossard",
+      "id": "1458922700",
+      "url": "https://jobs.garda.com/job/Brossard-Agent%28e%29-de-s%C3%A9curit%C3%A9-Quartier-DIX30-Brossard-Qu%C3%A9b/1458922700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "行政",
+      "company": "GardaWorld",
+      "title": "薪资事务专员",
+      "city": "Montréal",
+      "id": "1458065100",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Techniciens%28nes%29-%C3%A0-la-paie-Qu%C3%A9b/1458065100/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "安保",
+      "company": "GardaWorld",
+      "title": "保安员",
+      "city": "Montréal",
+      "id": "1427109300",
+      "url": "https://jobs.garda.com/job/Montr%C3%A9al-Agent%28e%29-de-s%C3%A9curit%C3%A9-Gare-Centrale-Qu%C3%A9b/1427109300/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "行政",
+      "company": "Cascades",
+      "title": "人力资源顾问",
+      "city": "Montréal",
+      "id": "1459185600",
+      "url": "https://jobs.cascades.com/job/MONTREAL-Conseiller%28%C3%A8re%29-en-ressources-humaines-%28contrat-de-14-mois%29-Qu%C3%A9b-H1V-3J4/1459185600/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22",
+      "area": "H1V"
     },
     {
       "category": "生产维修",
@@ -1457,9 +1464,9 @@
       "city": "Candiac",
       "id": "1453788400",
       "url": "https://jobs.cascades.com/job/CANDIAC-Superviseur%28e%29-de-quart-%28horaire-rotatif%29-Qu%C3%A9b-J5R-1C2/1453788400/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "J5R"
     },
     {
@@ -1469,21 +1476,9 @@
       "city": "Montréal",
       "id": "1454440400",
       "url": "https://jobs.cascades.com/job/MONTREAL-Op%C3%A9rateur-support-aux-presses-Qu%C3%A9b-H1V-3J4/1454440400/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
-      "area": "H1V"
-    },
-    {
-      "category": "行政",
-      "company": "Cascades",
-      "title": "人力资源顾问",
-      "city": "Montréal",
-      "id": "1459185600",
-      "url": "https://jobs.cascades.com/job/MONTREAL-Conseiller%28%C3%A8re%29-en-ressources-humaines-%28contrat-de-14-mois%29-Qu%C3%A9b-H1V-3J4/1459185600/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H1V"
     },
     {
@@ -1493,9 +1488,9 @@
       "city": "Montréal",
       "id": "1453234200",
       "url": "https://jobs.cascades.com/job/MONTREAL-Camionneur-localClasse-1-Soir-Terminal-Viau-Qu%C3%A9b-H1V-3J1/1453234200/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21",
+      "until": "2027-01-22",
       "area": "H1V"
     },
     {
@@ -1505,64 +1500,9 @@
       "city": "Montréal",
       "id": "1405282833",
       "url": "https://jobsearch.alstom.com/job/Montreal-Acheteur-Projet-QC/1405282833/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "Alstom",
-      "title": "维修工",
-      "city": "Montréal",
-      "id": "1442919133",
-      "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1442919133/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "Alstom",
-      "title": "维修工",
-      "city": "Montréal",
-      "id": "1442919333",
-      "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1442919333/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "Alstom",
-      "title": "维修工",
-      "city": "Montréal",
-      "id": "1442919733",
-      "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1442919733/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "Alstom",
-      "title": "机械或电气技工",
-      "city": "Montréal",
-      "id": "1424892833",
-      "url": "https://jobsearch.alstom.com/job/Montreal-M%C3%A9canicien-ou-%C3%89lectriciens-A-QC/1424892833/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
-    },
-    {
-      "category": "生产维修",
-      "company": "Alstom",
-      "title": "维修主管",
-      "city": "Montréal",
-      "id": "535304",
-      "url": "https://jobsearch.alstom.com/job/Montreal-Superviseur-maintenance-QC/1463963133/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
       "category": "生产维修",
@@ -1571,20 +1511,64 @@
       "city": "Montréal",
       "id": "1434051033",
       "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1434051033/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
     },
     {
-      "category": "行政",
-      "company": "Hatch",
-      "title": "项目信息管理员",
+      "category": "生产维修",
+      "company": "Alstom",
+      "title": "维修工",
       "city": "Montréal",
-      "id": "99968",
-      "url": "https://jobs.hatch.com/job/Montr%C3%A9al-Gestionnaire-de-l'information-de-projet-QC/1441781400/",
-      "checked": "2026-12-22",
+      "id": "1442919133",
+      "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1442919133/",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "生产维修",
+      "company": "Alstom",
+      "title": "维修工",
+      "city": "Montréal",
+      "id": "1442919333",
+      "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1442919333/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "生产维修",
+      "company": "Alstom",
+      "title": "维修主管",
+      "city": "Montréal",
+      "id": "535304",
+      "url": "https://jobsearch.alstom.com/job/Montreal-Superviseur-maintenance-QC/1463963133/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "生产维修",
+      "company": "Alstom",
+      "title": "机械或电气技工",
+      "city": "Montréal",
+      "id": "1424892833",
+      "url": "https://jobsearch.alstom.com/job/Montreal-M%C3%A9canicien-ou-%C3%89lectriciens-A-QC/1424892833/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
+    },
+    {
+      "category": "生产维修",
+      "company": "Alstom",
+      "title": "维修工",
+      "city": "Montréal",
+      "id": "1442919733",
+      "url": "https://jobsearch.alstom.com/job/Montreal-Ouvrier-Entretien-QC/1442919733/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "行政",
@@ -1593,20 +1577,31 @@
       "city": "Montréal",
       "id": "102429",
       "url": "https://jobs.hatch.com/job/Montreal-Contr%C3%B4leur%28euse%29-de-projets-QC/1441570300/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
-      "until": "2027-01-21"
+      "until": "2027-01-22"
+    },
+    {
+      "category": "行政",
+      "company": "Hatch",
+      "title": "项目信息管理员",
+      "city": "Montréal",
+      "id": "99968",
+      "url": "https://jobs.hatch.com/job/Montr%C3%A9al-Gestionnaire-de-l'information-de-projet-QC/1441781400/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "until": "2027-01-22"
     },
     {
       "category": "餐饮",
       "company": "Aramark",
       "title": "厨师",
-      "city": "Saint-Laurent",
-      "id": "1456098000",
-      "url": "https://aramarkcareers.com/Canada/job/Saint-Laurent-Cuisinier-%C3%A8re-QC-H4S-1Z1/1456098000/",
-      "checked": "2026-12-22",
+      "city": "Montréal",
+      "id": "1452641100",
+      "url": "https://aramarkcareers.com/Canada/job/montr%C3%A9al-Cuisinier-%C3%A8re-QC-H3C-1B3/1452641100/",
+      "checked": "2026-12-23",
       "auto": true,
-      "area": "H4S"
+      "area": "H3C"
     },
     {
       "category": "餐饮",
@@ -1615,20 +1610,20 @@
       "city": "Dorval",
       "id": "1451870200",
       "url": "https://aramarkcareers.com/Canada/job/Dorval-Cuisinier-%C3%A8re-QC-H4S-1Y9/1451870200/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4S"
     },
     {
       "category": "餐饮",
       "company": "Aramark",
-      "title": "行政总厨",
-      "city": "Mirabel",
-      "id": "1458444000",
-      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Executive-Chef-QC-J7N-3C6/1458444000/",
-      "checked": "2026-12-22",
+      "title": "厨师",
+      "city": "Montréal",
+      "id": "1436371200",
+      "url": "https://aramarkcareers.com/Canada/job/Montreal-Cook-QC-h3h-2l4/1436371200/",
+      "checked": "2026-12-23",
       "auto": true,
-      "area": "J7N"
+      "area": "H3H"
     },
     {
       "category": "餐饮",
@@ -1637,64 +1632,53 @@
       "city": "Montréal",
       "id": "1456571400",
       "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Aide-g%C3%A9n%C3%A9ral-QC-H4K-1C3/1456571400/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4K"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "领班厨师",
-      "city": "Mirabel",
-      "id": "1458409800",
-      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Cuisinier-%C3%A8re-principal-e-QC-J7j-1R4/1458409800/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "J7J"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "厨房经理",
-      "city": "Laval",
-      "id": "1459199600",
-      "url": "https://aramarkcareers.com/Canada/job/Laval-Chef-Gestionnaire-QC-H7V-4A2/1459199600/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H7V"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "餐饮后勤帮工",
-      "city": "Mirabel",
-      "id": "1459238500",
-      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Aide-g%C3%A9n%C3%A9ral-QC-J7j-1R4/1459238500/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "J7J"
     },
     {
       "category": "餐饮",
       "company": "Aramark",
       "title": "厨师",
       "city": "Montréal",
-      "id": "1458393900",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Cook-QC-H4K-1C3/1458393900/",
-      "checked": "2026-12-22",
+      "id": "1458393800",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Cuisinier-%C3%A8re-QC-H4K-1C3/1458393800/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4K"
     },
     {
       "category": "餐饮",
       "company": "Aramark",
-      "title": "餐饮后勤帮工",
-      "city": "Montréal",
-      "id": "1447228400",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Plongeur-se-QC-H3C-1A3/1447228400/",
-      "checked": "2026-12-22",
+      "title": "厨师",
+      "city": "Laval",
+      "id": "1454824700",
+      "url": "https://aramarkcareers.com/Canada/job/Laval-Cook-QC-H7V-4A2/1454824700/",
+      "checked": "2026-12-23",
       "auto": true,
-      "area": "H3C"
+      "area": "H7V"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "厨房经理",
+      "city": "Laval",
+      "id": "1459199500",
+      "url": "https://aramarkcareers.com/Canada/job/Laval-Chef-Manager-QC-H7V-4A2/1459199500/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H7V"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "厨房备餐员",
+      "city": "Montréal",
+      "id": "1456099700",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Aide-cuisinier-%C3%A8re-QC-H4N-2M3/1456099700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4N"
     },
     {
       "category": "餐饮",
@@ -1703,7 +1687,7 @@
       "city": "Dorval",
       "id": "1446871600",
       "url": "https://aramarkcareers.com/Canada/job/Dorval-Aide-g%C3%A9n%C3%A9ral-QC-H9P-1G1/1446871600/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H9P"
     },
@@ -1712,9 +1696,20 @@
       "company": "Aramark",
       "title": "厨师",
       "city": "Sainte-Anne-de-Bellevue",
-      "id": "1449113800",
-      "url": "https://aramarkcareers.com/Canada/job/Sainte-Anne-de-Bellevue-Cook-QC-H9X-3L9/1449113800/",
-      "checked": "2026-12-22",
+      "id": "1449113700",
+      "url": "https://aramarkcareers.com/Canada/job/Sainte-Anne-de-Bellevue-Cuisinier-%C3%A8re-QC-H9X-3L9/1449113700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H9X"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "餐饮后勤帮工",
+      "city": "Sainte-Anne-de-Bellevue",
+      "id": "1444131000",
+      "url": "https://aramarkcareers.com/Canada/job/Sainte-Anne-de-Bellevue-Aide-g%C3%A9n%C3%A9ral-QC-H9X-3L9/1444131000/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H9X"
     },
@@ -1722,32 +1717,65 @@
       "category": "餐饮",
       "company": "Aramark",
       "title": "厨师",
+      "city": "Saint-Laurent",
+      "id": "1456098000",
+      "url": "https://aramarkcareers.com/Canada/job/Saint-Laurent-Cuisinier-%C3%A8re-QC-H4S-1Z1/1456098000/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4S"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "厨房经理",
+      "city": "Boisbriand",
+      "id": "1449099700",
+      "url": "https://aramarkcareers.com/Canada/job/Boisbriand-Chef-Gestionnaire-QC-J7R-6A7/1449099700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "J7R"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "餐饮后勤帮工",
       "city": "Montréal",
-      "id": "1452641200",
-      "url": "https://aramarkcareers.com/Canada/job/montr%C3%A9al-Cook-QC-H3C-1B3/1452641200/",
-      "checked": "2026-12-22",
+      "id": "1444054700",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Aide-g%C3%A9n%C3%A9ral-QC-H3A-3E6/1444054700/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H3A"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "餐饮收银员",
+      "city": "Montréal",
+      "id": "1443652800",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Cashier-QC-H3C-1A3/1443652800/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H3C"
     },
     {
       "category": "餐饮",
       "company": "Aramark",
-      "title": "厨房备餐员",
+      "title": "餐厅服务员",
       "city": "Montréal",
-      "id": "1456099800",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Food-Prep-Worker-QC-H4N-2M3/1456099800/",
-      "checked": "2026-12-22",
+      "id": "1444672700",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Serveur-se-QC-H3C-1A3/1444672700/",
+      "checked": "2026-12-23",
       "auto": true,
-      "area": "H4N"
+      "area": "H3C"
     },
     {
       "category": "餐饮",
       "company": "Aramark",
-      "title": "咖啡师",
+      "title": "餐饮后勤帮工",
       "city": "Montréal",
-      "id": "1452240700",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Barista-QC-H3C-1A3/1452240700/",
-      "checked": "2026-12-22",
+      "id": "1447228500",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-General-Utility-Worker-QC-H3C-1A3/1447228500/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H3C"
     },
@@ -1758,7 +1786,18 @@
       "city": "Montréal",
       "id": "1450506200",
       "url": "https://aramarkcareers.com/Canada/job/Montreal-Coordonnateur%28trice%29-traiteur-et-soutien-aux-op%C3%A9rations-culinaires-QC-H3C-1A3/1450506200/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H3C"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "咖啡师",
+      "city": "Montréal",
+      "id": "1452240600",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Barista-QC-H3C-1A3/1452240600/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H3C"
     },
@@ -1767,75 +1806,9 @@
       "company": "Aramark",
       "title": "厨房备餐员",
       "city": "Montréal",
-      "id": "1452660000",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Food-Prep-Worker-QC-H3C-1A3/1452660000/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H3C"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "厨房经理",
-      "city": "Boisbriand",
-      "id": "1449099700",
-      "url": "https://aramarkcareers.com/Canada/job/Boisbriand-Chef-Gestionnaire-QC-J7R-6A7/1449099700/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "J7R"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "厨师",
-      "city": "Laval",
-      "id": "1454824600",
-      "url": "https://aramarkcareers.com/Canada/job/Laval-Cuisinier-%C3%A8re-QC-H7V-4A2/1454824600/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H7V"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "餐饮后勤帮工",
-      "city": "Montréal",
-      "id": "1444054800",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-General-Utility-Worker-QC-H3A-3E6/1444054800/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H3A"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "餐饮后勤帮工",
-      "city": "Sainte-Anne-de-Bellevue",
-      "id": "1444131100",
-      "url": "https://aramarkcareers.com/Canada/job/Sainte-Anne-de-Bellevue-General-Utility-Worker-QC-H9X-3L9/1444131100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H9X"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "厨师",
-      "city": "Montréal",
-      "id": "1436371200",
-      "url": "https://aramarkcareers.com/Canada/job/Montreal-Cook-QC-h3h-2l4/1436371200/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H3H"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "餐饮收银员",
-      "city": "Montréal",
-      "id": "1443652800",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Cashier-QC-H3C-1A3/1443652800/",
-      "checked": "2026-12-22",
+      "id": "1452659900",
+      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Aide-cuisinier-%C3%A8re-QC-H3C-1A3/1452659900/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H3C"
     },
@@ -1844,31 +1817,9 @@
       "company": "Aramark",
       "title": "餐饮后勤帮工",
       "city": "Mirabel",
-      "id": "1442913100",
-      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Plongeur-se-QC-J7N-3C6/1442913100/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "J7N"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "餐厅服务员",
-      "city": "Montréal",
-      "id": "1444672700",
-      "url": "https://aramarkcareers.com/Canada/job/Montr%C3%A9al-Serveur-se-QC-H3C-1A3/1444672700/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H3C"
-    },
-    {
-      "category": "餐饮",
-      "company": "Aramark",
-      "title": "副主厨",
-      "city": "Mirabel",
-      "id": "1458480600",
-      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Sous-Chef-QC-J7J-1R4/1458480600/",
-      "checked": "2026-12-22",
+      "id": "1459238500",
+      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Aide-g%C3%A9n%C3%A9ral-QC-J7j-1R4/1459238500/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "J7J"
     },
@@ -1879,7 +1830,29 @@
       "city": "Mirabel",
       "id": "1458438800",
       "url": "https://aramarkcareers.com/Canada/job/Mirabel-Aide-cuisinier-%C3%A8re-QC-J7j-1R4/1458438800/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "J7J"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "副主厨",
+      "city": "Mirabel",
+      "id": "1458480600",
+      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Sous-Chef-QC-J7J-1R4/1458480600/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "J7J"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "领班厨师",
+      "city": "Mirabel",
+      "id": "1458409800",
+      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Cuisinier-%C3%A8re-principal-e-QC-J7j-1R4/1458409800/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "J7J"
     },
@@ -1890,20 +1863,31 @@
       "city": "Mirabel",
       "id": "1458438900",
       "url": "https://aramarkcareers.com/Canada/job/Mirabel-Food-Service-Worker-QC-J7j-1R4/1458438900/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "J7J"
     },
     {
-      "category": "物流",
-      "company": "DSV",
-      "title": "医药空运专员",
-      "city": "Saint-Laurent",
-      "id": "1167551701",
-      "url": "https://jobs.dsv.com/job/Saint-Laurent-Operations%2C-Pharma-Specialist%2C-Air-Freight-Queb-H4R-0S1/1167551701/",
-      "checked": "2026-12-22",
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "行政总厨",
+      "city": "Mirabel",
+      "id": "1458444000",
+      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Executive-Chef-QC-J7N-3C6/1458444000/",
+      "checked": "2026-12-23",
       "auto": true,
-      "area": "H4R"
+      "area": "J7N"
+    },
+    {
+      "category": "餐饮",
+      "company": "Aramark",
+      "title": "餐饮后勤帮工",
+      "city": "Mirabel",
+      "id": "1442913100",
+      "url": "https://aramarkcareers.com/Canada/job/Mirabel-Plongeur-se-QC-J7N-3C6/1442913100/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "J7N"
     },
     {
       "category": "物流",
@@ -1912,29 +1896,18 @@
       "city": "Saint-Laurent",
       "id": "1371792533",
       "url": "https://jobs.dsv.com/job/Saint-Laurent-Customs-Specialist-Queb-H4R-0S1/1371792533/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4R"
     },
     {
       "category": "物流",
       "company": "DSV",
-      "title": "物流协调员",
+      "title": "空运进口操作员",
       "city": "Saint-Laurent",
-      "id": "1454435133",
-      "url": "https://jobs.dsv.com/job/Saint-Laurent-Logistics-Coordinator-Bilingual-%28EnglishFrench-Required%29-Queb-H4T-4L6/1454435133/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4T"
-    },
-    {
-      "category": "行政",
-      "company": "DSV",
-      "title": "前台接待",
-      "city": "Saint-Laurent",
-      "id": "1456573133",
-      "url": "https://jobs.dsv.com/job/Saint-Laurent-Receptionist-Queb-H4R-0S1/1456573133/",
-      "checked": "2026-12-22",
+      "id": "1445847633",
+      "url": "https://jobs.dsv.com/job/Saint-Laurent-Operations%2C-Air-Import-Queb-H4R-0S1/1445847633/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4R"
     },
@@ -1945,7 +1918,7 @@
       "city": "Saint-Laurent",
       "id": "1276046201",
       "url": "https://jobs.dsv.com/job/Saint-Laurent-Operations%2C-Trainee-Queb-H4R-0S1/1276046201/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4R"
     },
@@ -1956,18 +1929,40 @@
       "city": "Vaudreuil-Dorion",
       "id": "1456619133",
       "url": "https://jobs.dsv.com/job/Vaudreuil-Dorion-Material-Handler-Equipment-Operator-Queb-J7V-5V5/1456619133/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "J7V"
     },
     {
       "category": "物流",
       "company": "DSV",
-      "title": "空运进口操作员",
+      "title": "物流协调员",
       "city": "Saint-Laurent",
-      "id": "1445847633",
-      "url": "https://jobs.dsv.com/job/Saint-Laurent-Operations%2C-Air-Import-Queb-H4R-0S1/1445847633/",
-      "checked": "2026-12-22",
+      "id": "1454435133",
+      "url": "https://jobs.dsv.com/job/Saint-Laurent-Logistics-Coordinator-Bilingual-%28EnglishFrench-Required%29-Queb-H4T-4L6/1454435133/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4T"
+    },
+    {
+      "category": "行政",
+      "company": "DSV",
+      "title": "前台接待",
+      "city": "Saint-Laurent",
+      "id": "1456573133",
+      "url": "https://jobs.dsv.com/job/Saint-Laurent-Receptionist-Queb-H4R-0S1/1456573133/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4R"
+    },
+    {
+      "category": "物流",
+      "company": "DSV",
+      "title": "医药空运专员",
+      "city": "Saint-Laurent",
+      "id": "1167551701",
+      "url": "https://jobs.dsv.com/job/Saint-Laurent-Operations%2C-Pharma-Specialist%2C-Air-Freight-Queb-H4R-0S1/1167551701/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4R"
     },
@@ -1976,20 +1971,9 @@
       "company": "Bombardier",
       "title": "物料物流专员",
       "city": "Saint-Laurent",
-      "id": "1272441901",
-      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1272441901/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4R"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物料物流专员",
-      "city": "Saint-Laurent",
-      "id": "1435289033",
-      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1435289033/",
-      "checked": "2026-12-22",
+      "id": "1394242333",
+      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1394242333/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4R"
     },
@@ -2000,84 +1984,7 @@
       "city": "Dorval",
       "id": "1435320033",
       "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-2A3/1435320033/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4S"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物料物流专员",
-      "city": "Dorval",
-      "id": "1467029933",
-      "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-1Y9/1467029933/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4S"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物流实习生",
-      "city": "Dorval",
-      "id": "1449627133",
-      "url": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Logistics%2C-Operations-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1449627133/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4S"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物流实习生",
-      "city": "Dorval",
-      "id": "1446252433",
-      "url": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Logistics-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1446252433/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4S"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物料物流专员",
-      "city": "Saint-Laurent",
-      "id": "1394242333",
-      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1394242333/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4R"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物料物流专员（晚班）",
-      "city": "Saint-Laurent",
-      "id": "1438208533",
-      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-%28Evening-Shift%29-Qu%C3%A9b-H4R-1K2/1438208533/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4R"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物料物流专员",
-      "city": "Dorval",
-      "id": "1444500933",
-      "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-2A3/1444500933/",
-      "checked": "2026-12-22",
-      "auto": true,
-      "area": "H4S"
-    },
-    {
-      "category": "物流",
-      "company": "Bombardier",
-      "title": "物料物流专员",
-      "city": "Dorval",
-      "id": "1444773633",
-      "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-2A3/1444773633/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4S"
     },
@@ -2088,7 +1995,84 @@
       "city": "Dorval",
       "id": "1444513633",
       "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-1Y9/1444513633/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4S"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物料物流专员",
+      "city": "Saint-Laurent",
+      "id": "1272441901",
+      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1272441901/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4R"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物料物流专员（晚班）",
+      "city": "Saint-Laurent",
+      "id": "1438208533",
+      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-%28Evening-Shift%29-Qu%C3%A9b-H4R-1K2/1438208533/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4R"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物料物流专员",
+      "city": "Saint-Laurent",
+      "id": "1435289033",
+      "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1435289033/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4R"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物料物流专员",
+      "city": "Dorval",
+      "id": "1467029933",
+      "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-1Y9/1467029933/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4S"
+    },
+    {
+      "category": "生产维修",
+      "company": "Bombardier",
+      "title": "维修协调员",
+      "city": "Dorval",
+      "id": "1425702033",
+      "url": "https://jobs.bombardier.com/job/Dorval-Maintenance-Coordinator%2C-Equipment-&-building-Qu%C3%A9b-H4S-2A3/1425702033/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4S"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物料物流专员",
+      "city": "Dorval",
+      "id": "1444500933",
+      "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-2A3/1444500933/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4S"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物料物流专员",
+      "city": "Dorval",
+      "id": "1444773633",
+      "url": "https://jobs.bombardier.com/job/Dorval-Material-Logistics-Agent-Qu%C3%A9b-H4S-2A3/1444773633/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4S"
     },
@@ -2099,18 +2083,29 @@
       "city": "Saint-Laurent",
       "id": "1449182333",
       "url": "https://jobs.bombardier.com/job/St-Laurent-Material-Logistics-Agent-Qu%C3%A9b-H4R-1K2/1449182333/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4R"
     },
     {
-      "category": "生产维修",
+      "category": "物流",
       "company": "Bombardier",
-      "title": "维修协调员",
+      "title": "物流实习生",
       "city": "Dorval",
-      "id": "1425702033",
-      "url": "https://jobs.bombardier.com/job/Dorval-Maintenance-Coordinator%2C-Equipment-&-building-Qu%C3%A9b-H4S-2A3/1425702033/",
-      "checked": "2026-12-22",
+      "id": "1449627133",
+      "url": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Logistics%2C-Operations-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1449627133/",
+      "checked": "2026-12-23",
+      "auto": true,
+      "area": "H4S"
+    },
+    {
+      "category": "物流",
+      "company": "Bombardier",
+      "title": "物流实习生",
+      "city": "Dorval",
+      "id": "1446252433",
+      "url": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Logistics-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1446252433/",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4S"
     },
@@ -2121,18 +2116,18 @@
       "city": "Dorval",
       "id": "1460036933",
       "url": "https://jobs.bombardier.com/job/Dorval-Administrative-Assistant%2C-Senior-Qu%C3%A9b-H4S-1Y9/1460036933/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true,
       "area": "H4S"
     },
     {
       "category": "行政",
       "company": "Canada Life",
-      "title": "团体保险电子登记分析员",
+      "title": "理赔审核主管",
       "city": "Montréal",
-      "id": "1458193333",
-      "url": "https://jobs.canadalife.com/job/Montreal-Analyst%2C-Group-Electronic-Enrolment-%28Bilingual%29-Queb/1458193333/",
-      "checked": "2026-12-22",
+      "id": "1466962733",
+      "url": "https://jobs.canadalife.com/job/Montreal-Supervisor%2C-Claims-Review-%28Bilingual%29-Queb/1466962733/",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -2142,17 +2137,17 @@
       "city": "Montréal",
       "id": "1443990633",
       "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-%28FrEn%29-Human-Resources-Manager-Queb/1443990633/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
       "category": "行政",
       "company": "Canada Life",
-      "title": "理赔审核主管",
+      "title": "团体保险电子登记分析员",
       "city": "Montréal",
-      "id": "1466962733",
-      "url": "https://jobs.canadalife.com/job/Montreal-Supervisor%2C-Claims-Review-%28Bilingual%29-Queb/1466962733/",
-      "checked": "2026-12-22",
+      "id": "1458193333",
+      "url": "https://jobs.canadalife.com/job/Montreal-Analyst%2C-Group-Electronic-Enrolment-%28Bilingual%29-Queb/1458193333/",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -2162,17 +2157,7 @@
       "city": "Montréal",
       "id": "1466052233",
       "url": "https://jobs.canadalife.com/job/Montreal-Bilingual-Disability-Claims-Administrator-Creditor-Queb/1466052233/",
-      "checked": "2026-12-22",
-      "auto": true
-    },
-    {
-      "category": "行政",
-      "company": "Bureau Veritas",
-      "title": "设施协调员",
-      "city": "Saint-Laurent",
-      "id": "1467446233",
-      "url": "https://careers.bureauveritas.com/job/St-Laurent-Facilities-Coordinator-QC/1467446233/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "auto": true
     },
     {
@@ -2182,7 +2167,17 @@
       "city": "Montréal",
       "id": "1465211833",
       "url": "https://careers.bureauveritas.com/job/Montreal-Laboratory-Technician-Petroleum-Laboratory-QC/1465211833/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
+      "auto": true
+    },
+    {
+      "category": "行政",
+      "company": "Bureau Veritas",
+      "title": "设施协调员",
+      "city": "Saint-Laurent",
+      "id": "1467446233",
+      "url": "https://careers.bureauveritas.com/job/St-Laurent-Facilities-Coordinator-QC/1467446233/",
+      "checked": "2026-12-23",
       "auto": true
     }
   ]
