@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-28T20:57:23.707330+00:00",
- "sourceTime": "2026-12-28T15:33:02+00:00",
+ "updated": "2026-12-29T18:11:30.452571+00:00",
+ "sourceTime": "2026-12-29T11:51:35+00:00",
  "jobs": [
+  {
+   "title": "Senior Application Security Engineer",
+   "company": "RevenueCat",
+   "url": "https://jobicy.com/jobs/173103-senior-application-security-engineer",
+   "geo": "EMEA, LATAM, Canada, USA",
+   "pub": "2026-12-29T11:51:35+00:00",
+   "end": "2027-01-28T23:59:59+00:00",
+   "excerpt": "Support the Bug Bounty program, helping teams on triaging, prioritizing and fixing issues, learning the common issues and using that information to improve the foundations.",
+   "kind": "Full-Time",
+   "zh": "高级应用软件安保工程师",
+   "summary": "支持 \" 虫穴 \" 方案,帮助处理、优先处理和解决问题小组,学习共同问题,并利用这些信息改善基金会。",
+   "local": false
+  },
+  {
+   "title": "Senior Medical School Admissions Consultant",
+   "company": "Inspira Education",
+   "url": "https://jobicy.com/jobs/173059-senior-medical-school-admissions-consultant",
+   "geo": "Canada, USA",
+   "pub": "2026-12-29T08:26:18+00:00",
+   "end": "2027-01-28T23:59:59+00:00",
+   "excerpt": "As the world’s leading network of top admissions coaches in medical, legal, business, and college studies, we’re building software and services in one place—disrupting long-entrenched application processes with products and experiences that strive to provide an equal platform for candidates from diverse…",
+   "kind": "Contract",
+   "zh": "高级医学院入学顾问",
+   "summary": "我们作为世界医学、法律、商业和大学研究中最顶尖的入学教练网, 在一个地方建设软件和服务,",
+   "local": false
+  },
+  {
+   "title": "Senior Demand Generation Manager, Post Sales - Q42026 - 730",
+   "company": "Customer.io",
+   "url": "https://jobicy.com/jobs/173033-senior-demand-generation-manager-post-sales-q42026-730",
+   "geo": "LATAM, Canada, USA",
+   "pub": "2026-12-29T07:36:53+00:00",
+   "end": "2027-01-28T23:59:59+00:00",
+   "excerpt": "We're looking for a Demand Gen Manager to build and own our expansion marketing motion for our existing customer base.",
+   "kind": "Full-Time",
+   "zh": "高级需求生成经理,销售后销售-Q42026-730",
+   "summary": "我们正在寻找一个需求总经理 来建立和拥有我们的扩张营销动议 我们现有的客户基础。",
+   "local": false
+  },
+  {
+   "title": "Sales Strategy & Operations Analyst",
+   "company": "Ashby",
+   "url": "https://jobicy.com/jobs/172894-sales-strategy-operations-analyst",
+   "geo": "Canada, Ireland, UK, USA",
+   "pub": "2026-12-28T23:26:55+00:00",
+   "end": "2027-01-27T23:59:59+00:00",
+   "excerpt": "You’ll join Strategy & Operations inside Revenue Operations and work closely with our Sales Strategy & Operations lead.",
+   "kind": "Full-Time",
+   "zh": "销售战略和业务分析员",
+   "summary": "与我们的销售战略与业务领导密切合作。",
+   "local": false
+  },
   {
    "title": "Lead, Vertical & Performance Solutions",
    "company": "StackAdapt",
@@ -572,45 +624,6 @@
    "kind": "Full-Time",
    "zh": "社区和所属伙伴",
    "summary": "建立和运行发展方案,如辅导和赞助方案,并与人才管理与发展团队成员建立伙伴关系,以形成其他课程。",
-   "local": false
-  },
-  {
-   "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-   "company": "Welo Global",
-   "url": "https://jobicy.com/jobs/171475-english-to-belarusian-review-lead-for-ui-marketing-product-content-2",
-   "geo": "Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam",
-   "pub": "2026-12-25T10:12:18+00:00",
-   "end": "2027-01-24T23:59:59+00:00",
-   "excerpt": "We are seeking an experienced English into Belarusian Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client.",
-   "kind": "Contract",
-   "zh": "英文至白俄罗斯文 UI、营销和产品内容的英文至白俄罗斯文审查铅",
-   "summary": "我们正寻求在白俄罗斯《领头评论》中找到有经验的英语,作为全球主要技术客户的语言质量拥有者和主要客户语言专家。",
-   "local": false
-  },
-  {
-   "title": "Contracts Manager",
-   "company": "StackAdapt",
-   "url": "https://jobicy.com/jobs/171464-contracts-manager-2",
-   "geo": "Canada, USA",
-   "pub": "2026-12-25T09:11:23+00:00",
-   "end": "2027-01-24T23:59:59+00:00",
-   "excerpt": "Work within established templates, playbooks, and approval parameters, proposing practical fallbacks and documenting any deviations from approved positions.",
-   "kind": "Full-Time",
-   "zh": "合同管理人",
-   "summary": "在既定模板、剧本和批准参数范围内开展工作,提出实际的后备措施,并记录任何偏离核定职位的情况。",
-   "local": false
-  },
-  {
-   "title": "Senior Site Reliability Engineer - Public Cloud",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
-   "geo": "EMEA, LATAM, Canada, USA",
-   "pub": "2026-12-25T08:22:06+00:00",
-   "end": "2027-01-24T23:59:59+00:00",
-   "excerpt": "In this role, you will own the public cloud team’s operational practice, working hand-in-hand with both internal and external stakeholders to establish approaches to deployment, testing, monitoring and alert response that maximize the availability, efficiency, and quality of the image delivery system and…",
-   "kind": "Full-Time",
-   "zh": "高级现场可靠性工程师-公共云",
-   "summary": "在此角色下,您将拥有公共云层团队的业务实践,与内部和外部利益攸关方携手合作,制定部署、测试、监测和警报反应办法,最大限度地提高图像传送系统的可用性、效率和质量,以及...",
    "local": false
   }
  ]
